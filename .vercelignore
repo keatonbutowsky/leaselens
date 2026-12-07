@@ -1,0 +1,4 @@
+scripts/
+smoke.mjs
+eval/
+*.log

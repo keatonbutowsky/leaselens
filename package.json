@@ -1,0 +1,13 @@
+{
+  "name": "leaselens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LeaseLens: cited lease abstracts for small commercial landlords (ITOM 6216 final project)",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
