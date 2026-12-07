@@ -1,0 +1,104 @@
+{
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "fields": {
+    "landlord": {
+      "value": "615 – 5th street, corp.",
+      "quote": "615 – 5th street, corp., a Florida for-profit corporation (“Landlord”)",
+      "section": "Preamble",
+      "note": "Name as written, with en dash."
+    },
+    "tenant": {
+      "value": "LMP Finance LLC (DBA LMP Rentals)",
+      "quote": "LMP Finance LLC. DBA LMP Rentals Delaware Corporation (“Tenant”)",
+      "section": "Preamble",
+      "note": "Preamble calls it a Delaware Corporation although named LLC; signature block says 'A Delaware Corporation'."
+    },
+    "rentable_sf": {
+      "value": 651,
+      "quote": "containing approximately 651 square feet, which amount shall be deemed conclusive for all purposes under this Lease",
+      "section": "Section 1.01",
+      "note": "Summary item j calls it 'Gross Useable Area' of 651; Shopping Center total approx 14,000 SF."
+    },
+    "term_months": {
+      "value": 12,
+      "quote": "Lease Commencement Date: April 12, 2018 ... Lease Expiration Date: April 30, 2019",
+      "section": "Lease Summary (f), (g)",
+      "note": "Rent runs May 1, 2018 (Rent Commencement) through April 30, 2019 = 12 months of rent; the full term from April 12, 2018 is about 12.6 months (12 months plus a stub of 19 days). One 1-year renewal."
+    },
+    "year1_base_rent_annual": {
+      "value": 45600.0,
+      "quote": "Initial Term: Lease Year 1: 2018 - 2019: $3,800.00 per month",
+      "section": "Lease Summary (l)",
+      "note": "12 x $3,800 = 45,600. No abatement stated. Renewal year $4,000/month."
+    },
+    "security_deposit_amount": {
+      "value": null,
+      "quote": "",
+      "section": "",
+      "note": "Section 23.10 refers to 'the full Security Deposit' and Section 11.02 to 'security given by Tenant' but no amount is stated anywhere."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "Tenant shall have one (1) renewal option for a period of one (1) year.",
+      "section": "Article XXII",
+      "note": "Renewal rent $4,000/month (Summary i, n)."
+    },
+    "renewal_option_years_each": {
+      "value": 1,
+      "quote": "one (1) renewal option for a period of one (1) year",
+      "section": "Article XXII",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "Section 1.07 says neither party may terminate except as specifically set forth; only casualty, condemnation and default rights found."
+    },
+    "holdover_pct": {
+      "value": 200,
+      "quote": "at a monthly rent equal to the lesser of (a) two hundred percent (200%) of the Monthly Base Rent payable during the last month of the Lease term; or (b) the maximum holdover rent allowed by law",
+      "section": "Section 20.01",
+      "note": "Lesser of 200% or legal maximum; month-to-month at Landlord's option plus operating costs. 200 is the stated cap."
+    }
+  },
+  "questions": [
+    {
+      "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+      "answerable": true,
+      "answer": "No. Assignment, transfer, subletting or granting any right of occupancy requires the landlord's prior written consent in each instance. The clause says the landlord may refuse with or without cause and without stating reasons, but then adds that consent shall not be unreasonably withheld, so the standard is internally mixed (effectively reasonableness). An administrative fee of $15,000 applies, and the tenant stays liable.",
+      "key_points": [
+        "Landlord prior written consent required for each assignment or sublease",
+        "Text says landlord may refuse with or without cause, yet 'consent shall not be unreasonably withheld'",
+        "$15,000 administrative fee",
+        "Tenant remains fully liable after assignment",
+        "Includes assignment by operation of law, bankruptcy"
+      ],
+      "quote": "however such consent shall not be unreasonably withheld",
+      "section": "Section 11.01(a)-(b)"
+    },
+    {
+      "q": "What rent does the tenant owe if it holds over after the lease expires?",
+      "answerable": true,
+      "answer": "At the landlord's option the tenant is a month-to-month tenant paying monthly rent equal to the lesser of 200% of the Monthly Base Rent for the last month of the term or the maximum holdover rent allowed by law, plus the monthly Shopping Center operating costs. Other lease terms apply as applicable to a month-to-month tenancy.",
+      "key_points": [
+        "Lesser of 200% of last month's Monthly Base Rent or maximum allowed by law",
+        "Month-to-month at Landlord's option",
+        "Plus monthly Shopping Center operating costs"
+      ],
+      "quote": "the lesser of (a) two hundred percent (200%) of the Monthly Base Rent payable during the last month of the Lease term; or (b) the maximum holdover rent allowed by law",
+      "section": "Section 20.01"
+    },
+    {
+      "q": "What price did the landlord pay to acquire the property?",
+      "answerable": false,
+      "answer": "The lease does not say.",
+      "key_points": [
+        "Searched purchase, price, acquire, acquisition: no landlord acquisition price",
+        "Only 'purchaser' hits concern landlord's future sale/transfer (11.02, 20.2) and showing to prospective purchasers"
+      ],
+      "quote": "",
+      "section": ""
+    }
+  ]
+}

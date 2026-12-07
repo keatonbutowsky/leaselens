@@ -1,0 +1,66 @@
+{
+  "id": "retail-body-and-mind-las-vegas-2017",
+  "fields": {
+    "landlord": {
+      "value": "Resort Holdings 5, LLC",
+      "quote": "Landlord”: Resort Holdings 5, LLC, a Nevada limited liability company.",
+      "section": "1(A)",
+      "note": "Nevada limited liability company"
+    },
+    "tenant": {
+      "value": "Nevada Medical Group, LLC",
+      "quote": "Tenant”: Nevada Medical Group, LLC, a Nevada limited liability company.",
+      "section": "1(B)",
+      "note": "Nevada limited liability company. Permitted use is marijuana production and cultivation."
+    },
+    "rentable_sf": {
+      "value": null,
+      "quote": "",
+      "section": "",
+      "note": "Lease does not state the square footage. Section 1(C) lists only the address (3375 Pepper Lane, Suite 101) and 2(B) says the square footage in 1(C) is approximate, but no figure appears anywhere. Searched square feet, sq ft, rentable."
+    },
+    "term_months": {
+      "value": 123,
+      "quote": "One Hundred Twenty-Three months (123) months, plus four (4) five (5) year options to extend.",
+      "section": "1(E)",
+      "note": "Term Commencement Date October 1, 2017 (1(G))."
+    },
+    "year1_base_rent_annual": {
+      "value": 120000.0,
+      "quote": "Initial Guaranteed Minimum Monthly Rent (“GMMR”): Ten Thousand and 00/100 Dollars ($10,000.00).",
+      "section": "1(K); 4(A)",
+      "note": "Computed 10,000 x 12 = 120,000 per section 4(A)(I) (first year GMMR is the 1(K) figure). Caution: the 4(A)(IV) schedule steps rent 10/01/2017-12/31/2017 $10,000 then $12,500 for 2018, so rent actually paid over the first 12 months (Oct 2017 to Sep 2018) is 3x10,000 + 9x12,500 = 142,500. Plus CAM (est. $2,500/mo). Section 4(A)(I) states year-1 rent as the 1(K) amount, hence 120,000."
+    },
+    "security_deposit_amount": {
+      "value": null,
+      "quote": "Security Deposit”: N/A",
+      "section": "1(P)",
+      "note": "Basic terms say N/A. Section 4(E) contains generic security deposit language (never less than current GMMR) but refers to a 1(O) amount, which is Prepaid Rent N/A, so no amount is stated."
+    },
+    "renewal_option_count": {
+      "value": 4,
+      "quote": "Option(s) to extend: Four (4) options for five (5) years each.",
+      "section": "1(H); 3(D)",
+      "note": "Option rent is the higher of scheduled 2% annual escalation or fair market; notice 180 to 90 days before expiry; personal to original tenant."
+    },
+    "renewal_option_years_each": {
+      "value": 5,
+      "quote": "Option(s) to extend: Four (4) options for five (5) years each.",
+      "section": "1(H)",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No tenant elective termination right. Landlord may terminate if it cannot deliver possession in 12 months (3(F)); casualty, condemnation, default, and assignment recapture rights are landlord-side or excluded."
+    },
+    "holdover_pct": {
+      "value": 125,
+      "quote": "the GMMR shall be increased to the greater of (i) one hundred twenty-five percent (125%) of the GMMR during the last year of the Lease Term",
+      "section": "29",
+      "note": "Greater of 125% of last-year GMMR or 125% of fair market rental value (landlord election, tenant at will). Stated as 125 on the GMMR basis."
+    }
+  },
+  "questions": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "office-ethos-san-francisco-2024",
+  "fields": {
+    "landlord": {
+      "value": "90 New Montgomery Partners, a California limited partnership",
+      "quote": "90 NEW MONTGOMERY PARTNERS, A CALIFORNIA LIMITED PARTNERSHIP, a California limited partnership",
+      "section": "Summary item 2",
+      "note": "Lease preamble also names it; Exhibit E rider uses the same name."
+    },
+    "tenant": {
+      "value": "Ethos Technologies Inc., a Delaware corporation",
+      "quote": "ETHOS TECHNOLOGIES INC., a Delaware corporation",
+      "section": "Summary item 4",
+      "note": ""
+    },
+    "rentable_sf": {
+      "value": 9079,
+      "quote": "Approximately 9,079 rentable square feet of space, commonly known as Suite 1500",
+      "section": "Summary item 6",
+      "note": "Suite 1500, 15th floor, 90 New Montgomery St, San Francisco."
+    },
+    "term_months": {
+      "value": 50,
+      "quote": "The four (4) year and two (2) month period commencing on the Lease Commencement Date",
+      "section": "Summary item 7.1",
+      "note": "Commencement Oct 1, 2024; expiration Nov 30, 2028 (fixed dates in Summary 7.2 and 7.3). 4 years 2 months = 50 months."
+    },
+    "year1_base_rent_annual": {
+      "value": 499345.0,
+      "quote": "499,345.00",
+      "section": "Summary item 8 (Base Rent table, 10/1/24 - 9/30/25)",
+      "note": "Scheduled annual base rent for first lease year: $55.00/RSF x 9,079 RSF = $499,345 (monthly $41,612.08 x 12). Year 1 is subject to an abatement (amount and duration redacted as [***]) under Section 3.2, so actual cash rent in year 1 is lower and unknown."
+    },
+    "security_deposit_amount": {
+      "value": 140497.53,
+      "quote": "$140,497.53, subject to reduction pursuant to Article 20 of the Office Lease.",
+      "section": "Summary item 10; Article 20",
+      "note": "Reduces by $70,248.77 on first day of 25th month if conditions met (no default, no draw, positive net operating income for prior 2 years)."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "Landlord hereby grants Tenant one (1) option to extend the Lease Term for a period of three (3) years",
+      "section": "Exhibit E, Extension Option Rider, Section 1",
+      "note": "Personal to Original Tenant; rent at Fair Market Rental Rate; interest notice 14-15 months before expiration."
+    },
+    "renewal_option_years_each": {
+      "value": 3,
+      "quote": "one (1) option to extend the Lease Term for a period of three (3) years",
+      "section": "Exhibit E, Extension Option Rider, Section 1",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No elective tenant or mutual termination right found. Only termination rights are landlord casualty (Art. 11), condemnation (Art. 12), default (Art. 19), and landlord recapture on a proposed transfer (Art. 14). Searched terminate, cancel, contraction."
+    },
+    "holdover_pct": {
+      "value": 150,
+      "quote": "in such case Base Rent shall be payable at a monthly rate equal to one hundred fifty percent (150%) of the greater of (i) the Base Rent applicable during",
+      "section": "Article 16",
+      "note": "150% of the greater of (i) last-period Base Rent or (ii) fair market rental rate at start of holdover. Month-to-month tenancy."
+    }
+  },
+  "questions": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "industrial-rayzebio-indianapolis-2021",
+  "fields": {
+    "landlord": {
+      "value": "PLDAB LLC",
+      "quote": "b) Landlord: PLDAB LLC",
+      "section": "1(b)",
+      "note": "Prologis entity (notice address Prologis); legal name per lease is PLDAB LLC. State of organization not stated."
+    },
+    "tenant": {
+      "value": "RayzeBio, Inc.",
+      "quote": "d) Tenant: RayzeBio, Inc.",
+      "section": "1(d)",
+      "note": ""
+    },
+    "rentable_sf": {
+      "value": 63000,
+      "quote": "All of the interior of the Building containing approximately 63,000 rentable square feet as shown on Exhibit A.",
+      "section": "1(f)",
+      "note": ""
+    },
+    "term_months": {
+      "value": 122,
+      "quote": "ending on the day which is 122 full calendar months following the Commencement Date",
+      "section": "1(k)",
+      "note": "Commencement Date 03/01/2022 (1(l)); rent schedule runs through 04/30/2032."
+    },
+    "year1_base_rent_annual": {
+      "value": 333900.0,
+      "quote": "06/01/2022 through 02/28/2023 USD$27,825.00",
+      "section": "1(m)",
+      "note": "Monthly Base Rent schedule is 27,825.00 for 03/01/2022 to 02/28/2023 (split into rows 03/01-03/31, 04/01-05/31 abated, 06/01-02/28) (first lease year); x 12 = 333,900. Base rent is abated 04/01/2022-05/31/2022 (two months, marked *), so cash payable in year 1 is 10 x 27,825 = 278,250. Rent escalates about 3% annually thereafter."
+    },
+    "security_deposit_amount": {
+      "value": 150000.0,
+      "quote": "o) Security Deposit: USD$150,000.00 in the form of Letter of Credit",
+      "section": "1(o)",
+      "note": "Held as a letter of credit, not cash."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "Tenant shall have the right to extend the Lease Term for an additional term of 60 months",
+      "section": "Exhibit F",
+      "note": "One renewal option at market (Exhibit F). Notice 9 to 12 months before expiration; rent is greater of last-year base rent and market; conditional on original tenant occupying all premises and no default."
+    },
+    "renewal_option_years_each": {
+      "value": 5,
+      "quote": "Tenant shall have the right to extend the Lease Term for an additional term of 60 months",
+      "section": "Exhibit F",
+      "note": "60 months = 5 years."
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No elective tenant termination right. Termination only for casualty (restoration over 6 months; last-year damage), condemnation, default, and landlord recapture right on proposed assignment/sublease."
+    },
+    "holdover_pct": {
+      "value": 150,
+      "quote": "Base Rent for the holdover period shall be 150% the then-effective Base Rent",
+      "section": "22",
+      "note": "Holding Over paragraph 22. Plus all other amounts continue and tenant liable for landlord damages."
+    }
+  },
+  "questions": []
+}

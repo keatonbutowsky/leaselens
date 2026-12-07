@@ -1,0 +1,28 @@
+{
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "fields": {
+    "landlord": {"value": "ProLogis Texas II (2) LLC", "quote": "Landlord: | ProLogis Texas II (2) LLC, a Delaware limited liability company", "section": "1(b)", "note": "Signature block spells PROLOGIS TEXAS II (2) LLC."},
+    "tenant": {"value": "Priority Fulfillment Services, Inc.", "quote": "Tenant: | Priority Fulfillment Services, Inc., a Delaware corporation", "section": "1(d)", "note": ""},
+    "rentable_sf": {"value": 57400, "quote": "That portion of the Building containing approximately 57,400 rentable square feet as shown on Exhibit A.", "section": "1(f)", "note": ""},
+    "term_months": {"value": 64, "quote": "ending on the day which is 64 full calendar months following the Commencement Date", "section": "1(j)", "note": "Commencement Date is the later of 08/15/2020 or Substantial Completion of Initial Improvements (1(k))."},
+    "year1_base_rent_annual": {"value": 373100.04, "quote": "Month 5 | through | Month 13 | USD$31,091.67", "section": "1(l)", "note": "Computed as 12 x $31,091.67 monthly (months 1-13 all at 31,091.67). Months 1-4 are abated (asterisk: 'Monthly Base Rent is abated during this period'), so cash rent actually paid in first 12 months is 8 x 31,091.67 = 248,733.36 if abatement is applied. Scheduled rent given per brief."},
+    "security_deposit_amount": {"value": 49000.0, "quote": "USD$49,000.00 in the form of Cash", "section": "1(p)", "note": ""},
+    "renewal_option_count": {"value": 1, "quote": "Exhibit D - One Renewal Option at Market", "section": "1(s) Exhibits list", "note": "Only the exhibit title appears; the text of Exhibit D is not in the file, so length of renewal term is not stated."},
+    "renewal_option_years_each": {"value": null, "quote": "", "section": "", "note": "Exhibit D text absent from the lease file; renewal term length not stated anywhere. Rent is 'at Market' per exhibit title."},
+    "has_early_termination": {"value": false, "quote": "", "section": "", "note": "Only casualty (15), condemnation (16) and default remedies (24) termination rights. Landlord may recapture on a sublease/assignment request (17) but tenant has no elective early termination right."},
+    "holdover_pct": {"value": 150, "quote": "Monthly Base Rent for the holdover period shall be 150% of the Monthly Base Rent in effect immediately prior to the holdover period", "section": "22. Holding Over", "note": "Landlord may also recover damages if tenant holds over after 30 days' notice that another tenant is under contract."}
+  },
+  "questions": [
+    {"q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?", "answerable": true,
+     "answer": "Generally no: assignment, sublease or mortgage requires the landlord's prior written consent, which may not be unreasonably withheld, conditioned or delayed (landlord may consider impact on other tenants and its ability to lease other space). Exceptions without consent: assignment to a merger/consolidation successor or purchaser of substantially all assets meeting stated conditions (Permitted Transfer), and assignment or sublet to a Tenant Affiliate with prior written notice. A change of controlling ownership (unless publicly traded) counts as an assignment. On a request, the landlord may terminate the lease as to the affected space.",
+     "key_points": ["Landlord prior written consent required", "Consent not to be unreasonably withheld, conditioned or delayed", "No consent needed for Permitted Transfer (merger, sale of substantially all assets, with conditions and 30 days notice)", "No consent needed for Tenant Affiliate transfer with prior written notice", "Landlord may terminate as to the space on notice of desire to assign/sublet (30 days), tenant may withdraw", "50% of sublease profit to Landlord; Tenant remains liable"],
+     "quote": "without Landlord’s prior written consent, which shall not be unreasonably withheld, conditioned or delayed, except as provided below", "section": "17. Assignment and Subletting"},
+    {"q": "What rent does the tenant owe if it holds over after the lease expires?", "answerable": true,
+     "answer": "Monthly Base Rent for the holdover period is 150% of the Monthly Base Rent in effect immediately before the holdover; all other lease terms continue to apply (so Monthly FOE and Taxes continue), and renewal/expansion options become void. If tenant continues to hold over after 30 days' notice that the landlord has another tenant under contract, tenant is liable for all landlord's damages from the holdover.",
+     "key_points": ["150% of Monthly Base Rent in effect immediately prior", "Other lease terms still apply", "Options null and void", "Damages if holdover continues after 30 days notice of another tenant under contract", "Holdover does not extend term"],
+     "quote": "Monthly Base Rent for the holdover period shall be 150% of the Monthly Base Rent in effect immediately prior to the holdover period", "section": "22. Holding Over"},
+    {"q": "What price did the landlord pay to acquire the property?", "answerable": false, "answer": "The lease does not say.",
+     "key_points": ["Searched purchase, price, acquire, acquisition: no landlord acquisition price", "Only 'purchase' hit is 'purchase in lieu' of condemnation (16) and 'prospective buyers' access (19)"],
+     "quote": "", "section": ""}
+  ]
+}

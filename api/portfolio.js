@@ -41,7 +41,7 @@ function portfolioTable() {
 export default async function handler(req, res) {
   if (req.method !== "POST") return sendJson(res, 405, { error: "Use POST." });
   if (!process.env.ANTHROPIC_API_KEY) return sendJson(res, 503, { error: "The AI service is not configured on this deployment yet." });
-  if (!rateLimit(req, "portfolio", 40, 10 * 60 * 1000)) return sendJson(res, 429, { error: "Too many questions in a short time. Please wait a few minutes." });
+  if (!rateLimit(req, "portfolio", 150, 10 * 60 * 1000)) return sendJson(res, 429, { error: "Too many questions in a short time. Please wait a few minutes." });
 
   const body = await readBody(req);
   const question = String(body.question || "").trim().slice(0, 800);

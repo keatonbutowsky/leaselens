@@ -1,0 +1,28 @@
+{
+  "id": "office-republic-bank-louisville-2020",
+  "fields": {
+    "landlord": {"value": "Jaytee Properties II SPE, LLC", "quote": "by and between Jaytee Properties II SPE, LLC, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called \"Landlord\")", "section": "Preamble", "note": ""},
+    "tenant": {"value": "Republic Bank & Trust Company", "quote": "Republic Bank & Trust Company, a Kentucky banking corporation, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called “Tenant”)", "section": "Preamble", "note": ""},
+    "rentable_sf": {"value": 80469, "quote": "The Premises shall be comprised of approximately 80,469 square feet of rentable office space", "section": "1. Demised Premises", "note": "Section 2 also states Rentable Square Footage is 80,469."},
+    "term_months": {"value": 120, "quote": "shall expire one hundred twenty (120) months thereafter unless otherwise extended or terminated", "section": "2. Term", "note": "Commencement Date is stated as January 1, 2021; Exhibit B shows Jan 1, 2021 to Dec 31, 2030."},
+    "year1_base_rent_annual": {"value": 988964.01, "quote": "an amount equal to Nine Hundred Eighty Eight Thousand Nine Hundred Sixty Four and 01/100 Dollars ($988,964.01), which is calculated by multiplying the Square Footage by Twelve Dollars and 29/100 ($12.29)", "section": "3.1 Base Rent", "note": "Stated annual figure ($12.29/SF x 80,469 = 988,964.01; monthly $82,413.67). Rent steps to $12.71/SF beginning June 1, 2021 (3.2), so the first lease year is not a flat 988,964.01; initial rate is the figure given. Additional Rent (CAM) est. $602,712.81 is separate."},
+    "security_deposit_amount": {"value": null, "quote": "", "section": "", "note": "No security deposit provision; searched deposit (only hazardous-substance 'deposit' hits)."},
+    "renewal_option_count": {"value": 2, "quote": "option to renew this Lease with respect to all or any portion of the Premises for two (2) additional terms of five (5) years each", "section": "14.1 Option to Extend", "note": ""},
+    "renewal_option_years_each": {"value": 5, "quote": "for two (2) additional terms of five (5) years each", "section": "14.1 Option to Extend", "note": "180 days notice, time of the essence. Renewal rent adjusts annually by CPI."},
+    "has_early_termination": {"value": true, "quote": "then either party has the right to terminate this Lease effective as of the end of the then current Lease Year", "section": "3.8", "note": "AMBIGUOUS. Either party may terminate if actual CAM expenses rise more than 5% per year for two consecutive Lease Years and good-faith renegotiation fails by July 31; tenant loses right if it does not engage in renegotiation timely. Elective, not casualty/condemnation/default, but conditional on a CAM trigger. No other elective termination right."},
+    "holdover_pct": {"value": 150, "quote": "shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\") payable immediately preceding the expiration or earlier termination of the Lease Term", "section": "12.13 Holding Over", "note": "At Landlord's option, plus all Additional Rent."}
+  },
+  "questions": [
+    {"q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?", "answerable": true,
+     "answer": "No. Assignment or subletting needs the landlord's prior written consent, which the landlord may not unreasonably withhold, condition or delay. The landlord first has a right to recapture the space, and proposed assignees/subtenants must meet financial tests (net income of 3x annual rent, acceptable net worth). One exception: if Tenant itself is sold, it may assign to the purchaser without consent (8.3). Section 15.1 also imposes a reasonableness standard on landlord discretion generally.",
+     "key_points": ["Landlord prior written consent required", "Not to be unreasonably withheld, conditioned or delayed", "Landlord recapture right and financial eligibility tests (3x net income)", "Exception: assignment to purchaser of Tenant needs no consent (8.3)", "Increased consideration shared 50/50", "Tenant not released"],
+     "quote": "without Landlord's prior written consent, which Landlord shall not unreasonably withhold, condition or delay", "section": "8.1 and 8.3"},
+    {"q": "What rent does the tenant owe if it holds over after the lease expires?", "answerable": true,
+     "answer": "At the landlord's option, 150% of the Base Rent payable immediately before expiration or termination (the Hold Over Rate), calculated as monthly rent, plus all Additional Rent that would otherwise be payable. Acceptance does not waive the default, and holding over is an unlawful holdover.",
+     "key_points": ["150% of Base Rent", "Based on Base Rent immediately preceding expiration", "Plus all Additional Rent", "At Landlord's option", "Does not waive default"],
+     "quote": "shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\")", "section": "12.13 Holding Over"},
+    {"q": "What price did the landlord pay to acquire the property?", "answerable": false, "answer": "The lease does not say.",
+     "key_points": ["Searched purchase, price, acquire, acquisition, purchase price: no landlord acquisition price stated", "Only 'purchaser' references are Tenant sale (8.3) and prospective purchasers touring (12.21)"],
+     "quote": "", "section": ""}
+  ]
+}

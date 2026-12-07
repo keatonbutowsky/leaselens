@@ -207,7 +207,7 @@ function leaseDocBlock(text, title) {
   return { type: "document", source: { type: "text", media_type: "text/plain", data: text }, title: title || "Lease", cache_control: { type: "ephemeral" } };
 }
 
-async function runStructured(call, text, title, effort) {
+async function runStructured(call, text, title, effort, onStarted = null) {
   const schema = call === "C" ? metricsSchema : fieldsSchemaFor(call);
   const system = [
     { type: "text", text: ABSTRACT_SYSTEM },
@@ -221,6 +221,11 @@ async function runStructured(call, text, title, effort) {
     system,
     messages: [{ role: "user", content: [leaseDocBlock(text, title), { type: "text", text: callInstruction(call) }] }],
   });
+  // First content block means the prompt has been read and its cache entry written.
+  if (onStarted) {
+    let fired = false;
+    stream.on("streamEvent", (ev) => { if (!fired && ev.type === "content_block_start") { fired = true; onStarted(); } });
+  }
   const msg = await stream.finalMessage();
   if (msg.stop_reason === "refusal") throw new Error("The model declined to process this document.");
   if (msg.stop_reason === "max_tokens") throw new Error("The abstract was cut off (output limit).");
@@ -288,10 +293,21 @@ export function locateQuote(text, quote) {
 }
 
 // ---------- full abstraction pipeline ----------
-export async function abstractLease(text, title, effort = "low", onProgress = null) {
+export async function abstractLease(text, title, effort = "low", onProgress = null, { stagger = true } = {}) {
   const t0 = Date.now();
-  const run = (call) => runStructured(call, text, title, effort).then((r) => { if (onProgress) onProgress(call); return r; });
-  const [a, b, c] = await Promise.all([run("A"), run("B"), run("C")]);
+  const run = (call, onStarted) => runStructured(call, text, title, effort, onStarted).then((r) => { if (onProgress) onProgress(call); return r; });
+  let a, b, c;
+  if (stagger) {
+    // Start call A alone; start B and C once A has begun answering, so they can read the lease from A's prompt cache.
+    let release;
+    const gate = new Promise((r) => { release = r; });
+    const pa = run("A", () => release());
+    pa.catch(() => release());
+    await gate;
+    [a, b, c] = await Promise.all([pa, run("B"), run("C")]);
+  } else {
+    [a, b, c] = await Promise.all([run("A"), run("B"), run("C")]);
+  }
   const fields = ALL_FIELDS.map((f) => {
     const src = (f.call === "A" ? a.data : b.data)[f.key] || { value: "Not stated in lease", found: false, quote: "", section: "" };
     const loc = src.found ? locateQuote(text, src.quote) : null;

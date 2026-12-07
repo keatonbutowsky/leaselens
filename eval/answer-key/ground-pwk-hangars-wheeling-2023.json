@@ -1,0 +1,104 @@
+{
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "fields": {
+    "landlord": {
+      "value": "Chicago Executive Airport",
+      "quote": "the Chicago Executive Airport, an Illinois Municipal Corporation having offices at 1020 South Plant Road, Wheeling, IL 60090 (hereinafter “Lessor”)",
+      "section": "Preamble",
+      "note": "Called Lessor in the lease."
+    },
+    "tenant": {
+      "value": "PWK Hangars LLC",
+      "quote": "PWK Hangars LLC a Delaware Limited Liability Company having offices at 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (hereinafter “Lessee”)",
+      "section": "Preamble",
+      "note": "Called Lessee. Effective date is blank ('__ day of __, 2023')."
+    },
+    "rentable_sf": {
+      "value": 652701,
+      "quote": "The Phase 1 Parcel is approximately 652,701 square feet, and the Phase 2 Parcel is approximately 441,293 square feet",
+      "section": "1(d) Parcel Sizes",
+      "note": "Ground lease of land, not building. Phase 1 land = 652,701 SF (the parcel that carries the initial rent). Phase 2 (441,293 SF) is granted only at Lessor's sole discretion; total both phases about 1,093,994 SF = approximately 25.11 acres."
+    },
+    "term_months": {
+      "value": 600,
+      "quote": "ending six hundred (600) months thereafter (“Term”), unless sooner terminated pursuant hereto",
+      "section": "1(c) Term",
+      "note": "50 years from Commencement Date, which is the date the parties agree on the Phase 1 location by survey (not a fixed date)."
+    },
+    "year1_base_rent_annual": {
+      "value": 685336.05,
+      "quote": "as annual rent for the Phase 1 Parcel, $685,336.05 (“Annual Base Rent”), at a current rate of $1.05 per square foot, payable in equal monthly installments of $57,111.33",
+      "section": "7(a)(i)",
+      "note": "Phase 1 Parcel only (652,701 SF x $1.05 = 685,336.05; monthly 57,111.33 x 12 = 685,335.96). Rent does not start until a Certificate of Occupancy or TCO for Phase 1 improvements, so no rent is payable in the early period. Phase 2 adds $463,357.65 per year if granted (7(a)(ii)). CPI escalations annually and market rent reset every 6 years."
+    },
+    "security_deposit_amount": {
+      "value": 0.0,
+      "quote": "Security Deposit. Waived.",
+      "section": "7(g)",
+      "note": "Deposit expressly waived, so zero (not merely unstated)."
+    },
+    "renewal_option_count": {
+      "value": 0,
+      "quote": "",
+      "section": "",
+      "note": "No renewal or extension option found (searched renew, extension, option to extend). Single 50-year term."
+    },
+    "renewal_option_years_each": {
+      "value": null,
+      "quote": "",
+      "section": "",
+      "note": "No renewal option."
+    },
+    "has_early_termination": {
+      "value": true,
+      "quote": "Lessee shall have the right to either remedy the condition or to terminate this Lease.",
+      "section": "6 Condition of Premises (also 4(d) Due Diligence)",
+      "note": "AMBIGUOUS. Tenant may exit during the Phase 1 / Phase 2 due diligence periods (4(d): if Premises unsuitable and Lessor declines to remedy, Lessee may 'be relieved of any further responsibilities'; 6: environmental/soil conditions unsatisfactory, Lessee may terminate). These are conditional pre-development outs, not casualty, condemnation or default. Section 9(f) also relieves Lessee of building improvements if permits/approvals fail. No general elective termination right during the operating term. Also Lessor termination for failure to meet construction milestones (4(a)(v)) is default-like."
+    },
+    "holdover_pct": {
+      "value": null,
+      "quote": "",
+      "section": "",
+      "note": "No holdover provision in the lease; searched holdover, holding over, hold over, month-to-month, after expiration, remain in possession. Section 29 only requires surrender at expiration or termination."
+    }
+  },
+  "questions": [
+    {
+      "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+      "answerable": true,
+      "answer": "Generally no. Assignment, sublease, mortgage or pledge requires the Lessor's prior written consent, not to be unreasonably withheld or delayed. The Lessor is deemed not unreasonable if the proposed assignee or sublessee is not reputable or lacks experience and financial capacity, if its use is not substantially similar to Lessee's, or if Lessee does not reimburse legal costs. Exceptions without consent: assignment or sublet to a Lessee Affiliate (merger/consolidation party, parent or subsidiary) with notice within 30 days, and partial subletting (less than substantially all) to Lessee's hangar tenants while not in default. A change in control (beneficial owners below 51%) counts as an assignment unless to an affiliate.",
+      "key_points": [
+        "Lessor prior written consent required, not to be unreasonably withheld or delayed",
+        "Lessor not unreasonable if assignee fails reputation/experience/financial capacity test, or use not substantially similar, or costs not reimbursed",
+        "No consent needed for assignment or sublease to a Lessee Affiliate (notice within 30 days)",
+        "Lessee may sublet portions (less than substantially all) to its hangar tenants if not in default",
+        "Change in control below 51% is an assignment",
+        "Improper assignment is void and lets Lessor terminate"
+      ],
+      "quote": "will not without the prior written consent of Lessor, which consent shall not be unreasonably withheld or delayed; sell, convey, transfer or assign",
+      "section": "17(a)-(c), 17(e)-(f)"
+    },
+    {
+      "q": "What rent does the tenant owe if it holds over after the lease expires?",
+      "answerable": false,
+      "answer": "The lease does not say.",
+      "key_points": [
+        "Searched holdover, holding over, hold over, month-to-month, after expiration, remain in possession: no holdover rent provision",
+        "Section 29 (Surrender) only requires surrender at expiration; no rent rate for holding over"
+      ],
+      "quote": "",
+      "section": ""
+    },
+    {
+      "q": "What price did the landlord pay to acquire the property?",
+      "answerable": false,
+      "answer": "The lease does not say.",
+      "key_points": [
+        "Searched purchase, price, acquire, acquisition: no landlord acquisition price stated",
+        "Landlord is the airport (municipal corporation); lease only sets ground rent of $1.05 per SF"
+      ],
+      "quote": "",
+      "section": ""
+    }
+  ]
+}

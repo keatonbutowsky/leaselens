@@ -1,0 +1,66 @@
+{
+  "id": "office-eastside-distilling-portland-2019",
+  "fields": {
+    "landlord": {
+      "value": "Eastbank Commerce Center, LLC",
+      "quote": "C. LANDLORD: Eastbank Commerce Center, LLC, an Oregon limited liability company",
+      "section": "Basic Lease Terms C",
+      "note": "Oregon limited liability company"
+    },
+    "tenant": {
+      "value": "Eastside Distilling Inc",
+      "quote": "B. TENANT: Eastside Distilling Inc, a Nevada corporation",
+      "section": "Basic Lease Terms B",
+      "note": "Nevada corporation"
+    },
+    "rentable_sf": {
+      "value": 3050,
+      "quote": "Approximately 3,050 rentable square feet with an address of 1001 SE Water Avenue, Suite 390",
+      "section": "Basic Lease Terms D",
+      "note": "Suite 390; building is approx 55,274 RSF; proportionate share 5.52%."
+    },
+    "term_months": {
+      "value": 26,
+      "quote": "Expiration Date: Last day of the month that is twenty-six (26) months after the Commencement Date",
+      "section": "Basic Lease Terms I",
+      "note": "Commencement Date is when Landlord's Work is substantially completed (anticipated Oct 15, 2017); term is 26 months after that, running to end of that month, so the actual length is 26 months plus any partial month."
+    },
+    "year1_base_rent_annual": {
+      "value": 68625.0,
+      "quote": "J. INITIAL MONTHLY BASE RENT: $5,718.75.",
+      "section": "Basic Lease Terms J, K",
+      "note": "Computed 5,718.75 x 12 = 68,625.00 for months 3-12 scheduled rate. Months 1-2 are abated (Free Rent Period, section 2.2, aggregate abatement $11,437.50), so cash base rent actually payable in year 1 is 10 x 5,718.75 = 57,187.50. Months 13-24 are $5,890.31/mo; 25-26 are $6,067.02/mo."
+    },
+    "security_deposit_amount": {
+      "value": 6067.02,
+      "quote": "M. SECURITY DEPOSIT: $6,067.02.",
+      "section": "Basic Lease Terms M",
+      "note": "Prepaid rent of $5,718.75 is separate (applies to month 3)."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "the right to extend the Term of the Lease for one (I) additional period of three (3) years",
+      "section": "1.4",
+      "note": "OCR shows (I) for (1). Notice at least 6 months before expiry; rent at fair market, not less than prior month; option is personal to original tenant."
+    },
+    "renewal_option_years_each": {
+      "value": 3,
+      "quote": "the right to extend the Term of the Lease for one (I) additional period of three (3) years",
+      "section": "1.4",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No tenant elective termination right found. Only casualty (8.1, either party if repair exceeds 270 days) and default remedies. Landlord has a termination option on proposed sublet (section 10) and early-access suspension; these are not tenant rights. Right of first offer (1.5) is not a termination right."
+    },
+    "holdover_pct": {
+      "value": 125,
+      "quote": "rent shall be one-and-one-quarter times the total rent being charged when the Lease term expired",
+      "section": "12",
+      "note": "Month-to-month at 125% of total rent charged at expiration (landlord election). Option and expansion rights end."
+    }
+  },
+  "questions": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "retail-prime-meridian-tallahassee-2018",
+  "fields": {
+    "landlord": {
+      "value": "LG Tallahassee Market Square, LLC, a Texas limited liability company",
+      "quote": "LG Tallahassee Market Square, LLC, a Texas limited liability company (“Landlord”)",
+      "section": "Preamble",
+      "note": ""
+    },
+    "tenant": {
+      "value": "Prime Meridian Bank, a Florida banking corporation",
+      "quote": "Prime Meridian Bank, a Florida banking corporation (“Tenant”)",
+      "section": "Preamble",
+      "note": ""
+    },
+    "rentable_sf": {
+      "value": 14727,
+      "quote": "Approximately 14,727 square foot building",
+      "section": "Section 1 (Gross Building Area); Section 2(a)",
+      "note": "Lease states Gross Building Area (stipulated), not rentable SF. Minimum rent figures imply 14,700 SF ($294,000 / $20.00), a small inconsistency in the lease. Premises may be expanded by a lot-line adjustment (land only)."
+    },
+    "term_months": {
+      "value": 180,
+      "quote": "Fifteen (15) Lease Years",
+      "section": "Section 1 (Term); Section 3(a)",
+      "note": "Primary Term runs from the Delivery Date; fifteen Lease Years counted from the Rent Commencement Date (120 days after Delivery Date). Dates depend on landlord's delivery; no fixed calendar dates."
+    },
+    "year1_base_rent_annual": {
+      "value": 294000.0,
+      "quote": "294,000.00",
+      "section": "Section 1 (Minimum Annual Rent table, Lease Years 1-5)",
+      "note": "Stated annual figure for Lease Years 1-5: $20.00 PSF, annual $294,000.00, monthly $24,500.00 (24,500 x 12 = 294,000). Note $20.00 x 14,727 = $294,540, so the lease's stated annual figure was used. Years 6-10 $323,400; years 11-15 $355,740. Rent starts at the Rent Commencement Date; existing leases govern before then."
+    },
+    "security_deposit_amount": {
+      "value": null,
+      "quote": "",
+      "section": "",
+      "note": "The lease does not require a security deposit from Tenant. Searched 'security deposit' and 'deposit'; only mentions are a deposit required if a bankruptcy trustee/assignee assumes the lease (6 months of Monthly Rent), a lender non-liability clause ('security deposits, if any'), and forfeiture of any security deposit if landlord terminates for construction delay. No amount stated."
+    },
+    "renewal_option_count": {
+      "value": 4,
+      "quote": "to renew the Term of the Lease for four (4) consecutive Five (5) year renewal terms",
+      "section": "Section 3(c); Section 1 (Option Term)",
+      "note": "Renewal rent is 110 percent of the last Lease Year or Renewal Term rent. 180 days prior written notice. Valid only for the original Tenant or successor by merger/acquisition of the branch."
+    },
+    "renewal_option_years_each": {
+      "value": 5,
+      "quote": "to renew the Term of the Lease for four (4) consecutive Five (5) year renewal terms",
+      "section": "Section 3(c)",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No general elective right for either party to end the Lease early (no termination for convenience). Contingent rights exist, tied to pre-commencement or performance events: Tenant may terminate if the City rejects or fails to approve the lot line adjustment within 120 days (Section 2(d)), and Tenant may terminate if delivery is delayed past the stated outside date (Section 6); Landlord may terminate for Tenant construction delays, failure to open (Section 8(c)), casualty/condemnation, default. AMBIGUOUS: a grader who treats the Section 2(d) lot-adjustment contingency as an elective right would answer true; false was chosen because it is a one-time condition-based exit before the term begins."
+    },
+    "holdover_pct": {
+      "value": 150,
+      "quote": "and in such case Rent shall be payable at a rental in the amount of one hundred fifty percent (150%)",
+      "section": "Section 22(b) Holding Over",
+      "note": "150% of the Rent in effect for the last month of the Term. Tenancy at sufferance per lease text."
+    }
+  },
+  "questions": []
+}

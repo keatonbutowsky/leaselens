@@ -1,0 +1,55 @@
+{
+ "correct": 0,
+ "total": 0,
+ "accuracy": null,
+ "byField": {
+  "landlord": {
+   "correct": 0,
+   "total": 0
+  },
+  "tenant": {
+   "correct": 0,
+   "total": 0
+  },
+  "rentable_sf": {
+   "correct": 0,
+   "total": 0
+  },
+  "term_months": {
+   "correct": 0,
+   "total": 0
+  },
+  "year1_base_rent_annual": {
+   "correct": 0,
+   "total": 0
+  },
+  "security_deposit_amount": {
+   "correct": 0,
+   "total": 0
+  },
+  "renewal_option_count": {
+   "correct": 0,
+   "total": 0
+  },
+  "renewal_option_years_each": {
+   "correct": 0,
+   "total": 0
+  },
+  "has_early_termination": {
+   "correct": 0,
+   "total": 0
+  },
+  "holdover_pct": {
+   "correct": 0,
+   "total": 0
+  }
+ },
+ "quotes": {
+  "exact": 0,
+  "partial": 0,
+  "none": 0,
+  "total": 0
+ },
+ "misses": [],
+ "rows": []
+}

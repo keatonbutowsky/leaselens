@@ -1,0 +1,66 @@
+{
+  "id": "office-inogen-cleveland-2018",
+  "fields": {
+    "landlord": {
+      "value": "Cleveland American, LLC and Holdings Cleveland American, LLC (collectively Landlord), each a Delaware limited liability company",
+      "quote": "CLEVELAND AMERICAN, LLC, a Delaware limited liability company, and HOLDINGS CLEVELAND AMERICAN, LLC, a Delaware limited liability company (collectively, “Landlord”)",
+      "section": "Preamble",
+      "note": "Two co-landlord entities defined collectively as Landlord. Lease dated May 31, 2017."
+    },
+    "tenant": {
+      "value": "Inogen, Inc., a Delaware corporation",
+      "quote": "INOGEN, INC., a Delaware corporation (“Tenant”)",
+      "section": "Preamble",
+      "note": ""
+    },
+    "rentable_sf": {
+      "value": 22100,
+      "quote": "approximately 22,100 rentable square feet of office space on the second floor of the Building",
+      "section": "Lease Summary item B; Para 1.2 and 5.1.P",
+      "note": "Initial Premises only. Tenant also has options to expand into Office Increments (min 5,000 RSF) and a 15,425 RSF Warehouse Space; those are not part of the base premises. Building: 1 American Road, Cleveland (Brooklyn), Ohio."
+    },
+    "term_months": {
+      "value": 84,
+      "quote": "expire on the day immediately preceding the seventh (7th) anniversary of the Commencement Date",
+      "section": "Para 2.1",
+      "note": "Seven years = 84 months measured from the Commencement Date. The Initial Term itself starts on the Occupancy Date, which can precede the Commencement Date by up to 90 days (Commencement = later of 90 days after Occupancy Date or Aug 1, 2017), and is extended to the last day of a calendar month. No fixed calendar dates stated."
+    },
+    "year1_base_rent_annual": {
+      "value": 264095.0,
+      "quote": "Months 1-6 of Lease Year 1: $5,975.00 per month",
+      "section": "Para 3.1 (Base Rent schedule)",
+      "note": "Schedule lists Lease Year 1 at $11.95 per RSF per annum; 22,100 RSF x $11.95 = $264,095. BUT the lease then states a partial reduction: months 1-6 of year 1 at $5,975.00/month and months 7-12 at $11,950.00/month, so base rent actually payable in year 1 = $107,550 (6 x 5,975 + 6 x 11,950). A grader should accept 264,095 (scheduled) and may also accept 107,550 if the tool reports the reduced payable amount with explanation."
+    },
+    "security_deposit_amount": {
+      "value": 24788.83,
+      "quote": "Security Deposit initially means $24,788.83, based on one month’s Base Rent.",
+      "section": "Lease Summary item G; Para 4",
+      "note": "Para 4 requires the deposit to be topped up within 10 days after any Base Rent increase to equal the then-current monthly Base Rent. The stated amount equals the year 7 monthly rent."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "Tenant shall have one (1) Option to Extend the Term for five (5) additional years.",
+      "section": "Lease Summary item M; Para 34.1",
+      "note": "Rent in option term escalates 2.5 percent over prior 12 months, then 2.5 percent annually (34.2). Notice at least 9 months before expiration. Separate conditional right in Para 1.3.C to extend the Initial Term to 5 years after an Office Increment Commencement Date if Tenant expands; that is tied to expansion, not counted as a renewal option."
+    },
+    "renewal_option_years_each": {
+      "value": 5,
+      "quote": "Tenant shall have one (1) Option to Extend the Term for five (5) additional years.",
+      "section": "Lease Summary item M; Para 34.1",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "No elective tenant or mutual termination right found. Terminations only for destruction (Para 19), eminent domain (Para 20), and default (Para 22). Searched terminat, cancel, early, contraction."
+    },
+    "holdover_pct": {
+      "value": 150,
+      "quote": "Base Rent during the hold-over period shall be equal to one hundred fifty percent (150%) of the Base Rent for the last month of the Term",
+      "section": "Para 24",
+      "note": "The first 30 days of holdover are at 100 percent, then 150 percent. Month-to-month, terminable by either party."
+    }
+  },
+  "questions": []
+}

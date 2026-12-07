@@ -7,7 +7,7 @@ const MAX_CHARS = 400_000;
 export default async function handler(req, res) {
   if (req.method !== "POST") return sendJson(res, 405, { error: "Use POST." });
   if (!process.env.ANTHROPIC_API_KEY) return sendJson(res, 503, { error: "The AI service is not configured on this deployment yet." });
-  if (!rateLimit(req, "abstract", 6, 60 * 60 * 1000)) {
+  if (!rateLimit(req, "abstract", 25, 60 * 60 * 1000)) {
     return sendJson(res, 429, { error: "Upload limit reached for this pilot (6 per hour). Please try again later or explore the sample library." });
   }
   const body = await readBody(req);

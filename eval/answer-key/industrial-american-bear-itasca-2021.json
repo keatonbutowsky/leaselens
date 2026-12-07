@@ -1,0 +1,66 @@
+{
+  "id": "industrial-american-bear-itasca-2021",
+  "fields": {
+    "landlord": {
+      "value": "Prologis Targeted U.S. Logistics Fund, L.P.",
+      "quote": "Prologis Targeted U.S. Logistics Fund, L.P., a Delaware limited partnership",
+      "section": "1(b)",
+      "note": ""
+    },
+    "tenant": {
+      "value": "American Bear Logistics Corp.",
+      "quote": "American Bear Logistics Corp., an Illinois S Corporation",
+      "section": "1(d)",
+      "note": "Line breaks in source text split the name."
+    },
+    "rentable_sf": {
+      "value": 57143,
+      "quote": "That portion of the Building containing approximately 57,143 rentable square feet as shown on Exhibit A.",
+      "section": "1(f)",
+      "note": ""
+    },
+    "term_months": {
+      "value": 61,
+      "quote": "ending on the day which is 61 full calendar months following the Commencement Date",
+      "section": "1(j)",
+      "note": "Commencement Date April 1, 2021 (1(k)); rent schedule ends 04/30/2026."
+    },
+    "year1_base_rent_annual": {
+      "value": 614287.2,
+      "quote": "05/01/2021 through 03/31/2022 $51,190.60",
+      "section": "1(l)",
+      "note": "12 x $51,190.60 = 614,287.20 scheduled for lease year 1 (Apr 2021 - Mar 2022). The first month (Apr 2021) is abated, so cash base rent paid in year 1 is 11 x 51,190.60 = 563,096.60. Scheduled rent given per brief."
+    },
+    "security_deposit_amount": {
+      "value": 100000.0,
+      "quote": "Security Deposit: $100,000",
+      "section": "1(p)",
+      "note": "Source text layout: 'p) Security Deposit: $100,000'."
+    },
+    "renewal_option_count": {
+      "value": 1,
+      "quote": "Tenant shall have the right to extend the Lease Term for an additional term of five (5) years",
+      "section": "Exhibit E (One Renewal Option at Market)",
+      "note": "Conditions: original tenant, occupies all premises, no Event of Default; notice 9 to 12 months before Expiration Date; rent is greater of last-year base rent and Fair Market Rent."
+    },
+    "renewal_option_years_each": {
+      "value": 5,
+      "quote": "for an additional term of five (5) years (such additional term is hereinafter called the “First Extension Term”)",
+      "section": "Exhibit E (a)",
+      "note": ""
+    },
+    "has_early_termination": {
+      "value": false,
+      "quote": "",
+      "section": "",
+      "note": "Only casualty (16), condemnation (17), default remedies and landlord recapture on assignment/sublet request (18). No elective tenant early termination. Lease terminates if FMR renewal negotiation fails, which only ends the renewal attempt."
+    },
+    "holdover_pct": {
+      "value": 200,
+      "quote": "Base Rent for the holdover period shall be double the then-effective Base Rent",
+      "section": "23. Holding Over",
+      "note": "Expressed as 'double', i.e. 200%. Plus all other amounts and landlord damages from the holdover."
+    }
+  },
+  "questions": []
+}
