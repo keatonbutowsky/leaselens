@@ -1,0 +1,700 @@
+{
+ "is_lease": true,
+ "property_type": "ground",
+ "one_line": "50-year net ground lease, about 25.11 acres in two phases (Phase 1 about 652,701 SF), Chicago Executive Airport, Wheeling IL, $1.05/SF with annual CPI and 6-year market resets",
+ "summary": "Phase 1 ground rent is $685,336.05 a year ($1.05/SF; $57,111.33 monthly). It rises by CPI each year, with a market rent study every six years that cannot lower rent. Phase 2 would add $463,357.65 a year, but granting Phase 2 is at the owner's sole discretion. Rent starts only when a certificate of occupancy issues, the security deposit is waived, and there is no guaranty from what appears to be a single-purpose LLC. The tenant can exit for permit, incentive, environmental or casualty reasons, and can assign to affiliates without consent. If Phase 2 is not granted, the owner must reimburse the tenant's Phase 2 costs. The owner also gives a broad indemnity for environmental conditions that existed before the tenant's operations, while the lease has no holdover, estoppel or owner-liability limits.",
+ "metrics": {
+  "rentable_sf": 652701,
+  "term_months": 600,
+  "year1_base_rent_annual": 685336.05,
+  "year1_rent_psf_annual": 1.05,
+  "annual_escalation_pct": null,
+  "free_rent_months": null,
+  "security_deposit_amount": 0,
+  "renewal_option_count": null,
+  "renewal_option_years_each": null,
+  "has_early_termination": true,
+  "has_rofr_rofo": false,
+  "has_guaranty": false,
+  "expense_structure": "ground",
+  "has_expense_cap": null,
+  "holdover_pct": null
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "Chicago Executive Airport, an Illinois Municipal Corporation, 1020 South Plant Road, Wheeling, IL 60090 (\"Lessor\").",
+   "found": true,
+   "quote": "the Chicago Executive Airport, an Illinois Municipal Corporation having offices at 1020 South Plant Road, Wheeling, IL 60090 (hereinafter “Lessor”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1469,
+    "end": 1616,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "PWK Hangars LLC, a Delaware limited liability company, 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (\"Lessee\"). Notices go c/o Sky Harbour LLC.",
+   "found": true,
+   "quote": "PWK Hangars LLC a Delaware Limited Liability Company having offices at 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (hereinafter “Lessee”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1622,
+    "end": 1793,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Ground parcel at Chicago Executive Airport, Wheeling, Illinois, described in Exhibit A (exhibit not attached). The parcel is about 25.11 acres on the southeast side of the airfield, split into a Phase 1 Parcel and a Phase 2 Parcel. The exact location will be set by an Airport survey. Phase 2 is granted only at the Lessor's sole discretion.",
+   "found": true,
+   "quote": "The Lessor does hereby lease to the Lessee and the Lessee does hereby lease from the Lessor a parcel of land situated at Chicago Executive Airport (“Airport”), Wheeling, Illinois, the description of which is set forth upon Exhibit A attached hereto (hereinafter “Premises”).",
+   "section": "Section 1(a)",
+   "loc": {
+    "start": 2030,
+    "end": 2304,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Land area, not rentable building area. Phase 1 Parcel is about 652,701 sf and Phase 2 Parcel about 441,293 sf, for about 1,093,994 sf in total (computed), or about 25.11 acres. Planned hangars are about 130,000 sf (Phase 1) and 115,000 sf (Phase 2). Final survey may adjust the figures.",
+   "found": true,
+   "quote": "The Phase 1 Parcel is approximately 652,701 square feet, and the Phase 2 Parcel is approximately 441,293 square feet, as reflected on Exhibit A attached hereto.",
+   "section": "Section 1(d)",
+   "loc": {
+    "start": 4178,
+    "end": 4338,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "Private hangar campus. Uses include office space, commercial and non-commercial aircraft storage, minor aircraft maintenance and repair, fuel farm operation and fueling, plus related services. Fuel may be sold only to Lessee's airport-based tenants (no FBO rights). Any other use needs Lessor's prior written consent.",
+   "found": true,
+   "quote": "Lessee shall use the Premises in furtherance of Lessee’s business which uses shall include, but not be limited to, office space, Commercial and Non-Commercial Aircraft Storage as permitted by the Airport Minimum Standards, minor maintenance and repair of Aircraft, operation of a fuel farm, fueling of Aircraft",
+   "section": "Section 5(a)",
+   "loc": {
+    "start": 12525,
+    "end": 12835,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "Effective as of the \"__ day of __, 2023\" (Effective Date). The day and month are left blank and the signature page is undated.",
+   "found": true,
+   "quote": "made to be effective as of the __ day of __, 2023 (“Effective Date”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1385,
+    "end": 1453,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "The term starts when the parties agree on the exact Phase 1 location shown on a survey, confirmed by a signed notice of commencement. There is no fixed calendar date. Rent starts separately: Phase 1 on its Certificate of Occupancy or Temporary CO; Phase 2 on its first CO.",
+   "found": true,
+   "quote": "The term of this Lease is for a period commencing on the date the Parties agree to exact location of Phase 1 to be reflected on a survey containing the legal description (“Commencement Date”) and ending six hundred (600) months thereafter (“Term”), unless sooner terminated pursuant hereto.",
+   "section": "Section 1(c)",
+   "loc": {
+    "start": 3285,
+    "end": 3575,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "600 months (50 years) after the Commencement Date, unless terminated earlier. No calendar date is stated.",
+   "found": true,
+   "quote": "The term of this Lease is for a period commencing on the date the Parties agree to exact location of Phase 1 to be reflected on a survey containing the legal description (“Commencement Date”) and ending six hundred (600) months thereafter (“Term”), unless sooner terminated pursuant hereto.",
+   "section": "Section 1(c)",
+   "loc": {
+    "start": 3285,
+    "end": 3575,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "50 years (600 months), subject to the Phase 1 and Phase 2 arrangement.",
+   "found": true,
+   "quote": "The Parties hereby agree to a fifty (50) year lease term subject to the phased arrangement set forth in Section 2.",
+   "section": "Section 1(c)",
+   "loc": {
+    "start": 3170,
+    "end": 3284,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "Lessee may terminate by notice within 270 days after the Commencement Date if it cannot get permits or incentives (e.g., IL EDGE), or if conditions materially raise costs. In the cost case it must first repay Lessor's engineering and legal costs. Other exits: due-diligence and environmental termination (Sections 4(d), 6), casualty (18(b)), condemnation (23), Lessor default (20).",
+   "found": true,
+   "quote": "Lessee shall have the right, upon delivery of written notice to Lessor not more than two hundred seventy (270) days following the Commencement Date, to terminate this Lease and all further liability and obligation to Lessor hereunder",
+   "section": "Section 14",
+   "loc": {
+    "start": 44722,
+    "end": 44955,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "Phase 1: $685,336.05 per year ($1.05/sf of land), or $57,111.33 per month. Phase 2: $463,357.65 per year ($1.05/sf), or $38,613.14 per month. Combined: $1,148,693.70 per year (computed). Rent is paid monthly in advance and may be adjusted to final surveyed square footage. Security deposit is waived.",
+   "found": true,
+   "quote": "Lessee hereby promises and agrees to pay Lessor, as annual rent for the Phase 1 Parcel, $685,336.05 (“Annual Base Rent”), at a current rate of $1.05 per square foot, payable in equal monthly installments of $57,111.33, (“Initial Monthly Rent”).",
+   "section": "Section 7(a)(i)",
+   "loc": {
+    "start": 19226,
+    "end": 19470,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Rent rises each year by Chicago-area CPI-U, starting on the first anniversary of each parcel's rent commencement. No cap or minimum is stated. Rent is also reset by an Airport Market Rent Study at the 6th anniversary and every 6 years after. Lessee may dispute through two appraisals (median used). Rent can never drop below the prior year.",
+   "found": true,
+   "quote": "The monthly rent with respect to the Phase 1 Parcel shall be increased by CPI on the first Anniversary of the Initial Rent Commencement Date and annually thereafter except as set forth in Section 7(d) hereof.",
+   "section": "Section 7(a)(i)",
+   "loc": {
+    "start": 19669,
+    "end": 19877,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "No stated free-rent period. However, ground rent does not start until a CO or TCO is issued for each phase's improvements, so the design and construction period carries no ground rent. Rent also abates for condemned portions and during U.S. emergency possession. Rent does not abate after casualty.",
+   "found": true,
+   "quote": "Lessee shall commence the payment of rent for the Phase 1 Parcel upon issuance of a Certificate of Occupancy or Temporary Certificate of Occupancy for the improvements on the Phase 1 Parcel (“Initial Rent Commencement Date”).",
+   "section": "Section 7(a)(i)",
+   "loc": {
+    "start": 19000,
+    "end": 19225,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "If a payment is unpaid 10 days after its due date, Lessee owes a late charge of 10% of monthly rent for each month it stays unpaid. Lessee also owes interest of 2.5% per month on all amounts not timely paid.",
+   "found": true,
+   "quote": "If any payment that is due under this Lease shall not be paid within ten (10) days of its due date, Lessee shall pay as additional rent, a late charge of 10% of the monthly rent for each month thereafter that such payment remains unpaid. In addition, Lessee shall pay 2.5% interest per month on all amounts not timely paid.",
+   "section": "Section 7(f)",
+   "loc": {
+    "start": 23726,
+    "end": 24049,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Absolute net ground lease. Lessee builds and owns the improvements during the term, and they vest in Lessor at the end. Lessee pays all taxes, assessments, utilities, maintenance and insurance, with no abatement or set-off.",
+   "found": true,
+   "quote": "It is the purpose and intent of the Lessor and the Lessee that the Annual Base Rent payable under this Lease shall be absolutely net to the Lessor",
+   "section": "Section 11",
+   "loc": {
+    "start": 36797,
+    "end": 36943,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "No CAM pool or pro rata share. Lessee directly maintains and repairs the whole Premises and improvements, including trash and snow removal. As additional rent it pays a sanitary sewer maintenance fee (currently $0.0091/sf) and a storm water sewer maintenance fee (currently $0.0274/sf), each rising yearly with CPI. Fuel flowage fees ($0.27/gal) apply, with minimum gallon commitments.",
+   "found": true,
+   "quote": "Lessee agrees that it shall keep in a good state of repair and in a clean and orderly condition, except for reasonable wear and tear, all and every part of the Premises and any improvements constructed thereon, including regular trash removal and snow removal.",
+   "section": "Section 8(a)",
+   "loc": {
+    "start": 24151,
+    "end": 24411,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Lessee pays all Assessments directly, including real estate taxes, special assessments, fees and excise taxes, before delinquency. Lessee may contest them in good faith. If Lessee fails to pay, Lessor may pay and recover the cost plus attorney fees and 10% annual interest as additional rent.",
+   "found": true,
+   "quote": "The Lessee shall pay all Assessments, and shall make all applications, reports and returns required in connection therewith.",
+   "section": "Section 11",
+   "loc": {
+    "start": 37757,
+    "end": 37881,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Lessee must carry the coverages in Exhibit B, but Exhibit B is blank in this copy, so no types or limits are stated. Certificates are due before the Effective Date. Lessor and Chicago Executive Airport must be named additional insureds, with 30 days' cancellation notice (10 days for nonpayment). No waiver of subrogation is stated.",
+   "found": true,
+   "quote": "Each such certificate shall contain an endorsement that it cannot be canceled unless the Lessor is given at least thirty (30) days prior written notice (ten (10) days for nonpayment of premiums) and shall name the Lessor, the Chicago Executive Airport, their agents, employees and representative as additional insured’s.",
+   "section": "Section 12(d)",
+   "loc": {
+    "start": 40611,
+    "end": 40931,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Lessee pays all utilities and services directly: water, sewer, gas, electric, phone, janitorial, trash and snow. Lessee also pays water connection fees, sanitary sewer installation, and one-time connection fees per parcel sf (sanitary $0.1848/sf; storm water $0.5497/sf). Lessor pays for the water line to the Premises boundary.",
+   "found": true,
+   "quote": "The Lessee shall pay all charges due for all services and utilities serving the Premises prior to delinquency.",
+   "section": "Section 10(a)",
+   "loc": {
+    "start": 33463,
+    "end": 33573,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "None; the security deposit is waived. Flag PB-SEC-01 (high): the tenant is a Delaware LLC with no deposit, LC or guaranty stated in the lease.",
+   "found": true,
+   "quote": "Security Deposit. Waived.",
+   "section": "Section 7(g)",
+   "loc": {
+    "start": 24055,
+    "end": 24080,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Lessor consent required, not unreasonably withheld, with listed grounds: reputation, experience, finances, similar use. Affiliate and merger transfers need no consent, only notice within 30 days, with no net worth test (flag PB-ASSIGN-02, high). Change of control below 51% counts as an assignment. Assignor is released after 2 years if no default. Hangar subleases allowed. No recapture or profit share.",
+   "found": true,
+   "quote": "Lessee agrees that it will not without the prior written consent of Lessor, which consent shall not be unreasonably withheld or delayed; sell, convey, transfer or assign (collectively “Assign” or “Assignment”), sublease, mortgage or pledge this Lease or any part thereof, or any rights hereunder.",
+   "section": "Section 17(a)",
+   "loc": {
+    "start": 50453,
+    "end": 50749,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No exclusive granted; the lease disclaims exclusive rights at the Airport (Section 22). Uses are aircraft storage, office, minor maintenance, fuel farm and related services; no other use without Lessor consent. Fuel sales are limited to Lessee's based tenants, with minimum jet fuel commitments of 2.5 million gallons a year (1,235,000 gallons if Phase 2 is not built).",
+   "found": true,
+   "quote": "Lessee shall not use the Premises for any purpose other than as set forth above without the prior written consent of the Lessor.",
+   "section": "Section 5(a)",
+   "loc": {
+    "start": 13175,
+    "end": 13303,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Phase 2 parcel (about 441,293 sf) may be granted at Lessor's sole discretion after Phase 1 milestones are met. If not granted, Lessor reimburses Lessee's Phase 2 costs within 12 months; costs over $5,000 need Lessor's prior written approval. No ROFR, ROFO or purchase option.",
+   "found": true,
+   "quote": "Lessor retains the sole discretion to grant Phase 2 to Lessee.",
+   "section": "Section 2(a)",
+   "loc": {
+    "start": 4900,
+    "end": 4962,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "Lessee plans to build about 300 parking spaces east of the campus via Milwaukee Ave., assuming both phases are built. No parking charges or ratio are stated.",
+   "found": true,
+   "quote": "Assuming construction of both Phases, vehicle access, drive, and approximately 300 parking spaces, constructed east of the campus via Milwaukee Ave., to support Lessee’s operations including arrivals and departures, consisting of 2,200 linear feet.",
+   "section": "Section 3(d)",
+   "loc": {
+    "start": 7168,
+    "end": 7416,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "No TI allowance; Lessee builds the improvements. Lessor obligations: possible reimbursement of up to $2.6 million of tie-down apron under a separate agreement, installation of the water line to the parcel boundary (Section 10(b)), and reimbursement of Phase 2 costs if Phase 2 is not granted. No repayment terms stated; manual review under PB-FREE-02.",
+   "found": true,
+   "quote": "Lessee will work with Lessor and may, at Lessee’s option and subject to a separate agreement for Lessee to be reimbursed by Lessor, install up to $2.6 million of apron for light general aviation tie down spaces prior to groundbreaking of Phase 1, for the purposes of relocating those aircraft currently occupying the Phase 1 Premises, subject to approval by the Federal Aviation Administration (“FAA”).",
+   "section": "Section 4(e)",
+   "loc": {
+    "start": 11847,
+    "end": 12249,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Lessor has no duty to build, maintain or repair the Premises. Lessor's only stated maintenance duty is the detention area (Section 10(d)(iv)).",
+   "found": true,
+   "quote": "Nothing herein is intended or shall be construed to obligate the Lessor to construct, maintain, repair, replace alter, add to, or impose the Premises or any portion thereof, or to impose upon the Lessor any liability for any failure to do so.",
+   "section": "Section 30",
+   "loc": {
+    "start": 88768,
+    "end": 89010,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Lessee maintains and repairs all of the Premises and its improvements, including trash and snow removal and the on-site storm sewer, to Lessor's standards. Lessee has 30 days to correct deficiencies, extended if diligently pursued. Otherwise Lessor may self-help and recover its cost plus attorney fees and 10% annual interest as additional rent.",
+   "found": true,
+   "quote": "Lessee agrees that it shall keep in a good state of repair and in a clean and orderly condition, except for reasonable wear and tear, all and every part of the Premises and any improvements constructed thereon, including regular trash removal and snow removal.",
+   "section": "Section 8(a)",
+   "loc": {
+    "start": 24151,
+    "end": 24411,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Plans need Executive Director approval, not unreasonably withheld, with a 30-day response; unapproved work may be removed at Lessee's cost of 110%. Contractors must be bonded. Title to improvements vests in Lessor at lease end. Lessor may require removal of other improvements, but not the Capital Improvements or those existing at commencement.",
+   "found": true,
+   "quote": "The Lessee shall be the owner of all the Improvements which Lessee makes on the Premises until the end of this Lease, at which time title to the Improvements shall automatically vest in the Lessor, unless there has been a prior transfer of title by Lessee to Lessor, with the consent of Lessor.",
+   "section": "Section 9(d)",
+   "loc": {
+    "start": 31032,
+    "end": 31326,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Lessee must rebuild, and rent does not abate. Lessee may terminate if restoration would exceed 180 days, with notice within 90 days; it then clears the site and keeps the insurance proceeds (flag PB-CAS-02, medium). On condemnation, Lessee recovers the unexpired-term value and unamortized improvement cost, and may terminate on a partial taking in its judgment (flag PB-CAS-03, low).",
+   "found": true,
+   "quote": "If the Improvements or any part of them is damaged or destroyed to the extent that Lessee's licensed architect or civil engineer determines in writing that Lessee cannot, with reasonable diligence, fully repair or restore the Improvements within one hundred eighty (180) days after the date of the damage or destruction, Lessee shall have the option to terminate this Lease.",
+   "section": "Section 18(b); Section 23",
+   "loc": {
+    "start": 65033,
+    "end": 65407,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary: 10 days after written notice, with no notice needed after 2 notices in 12 months. Non-monetary: 30 days, extendable without cap (flag PB-DEF-01, medium). Remedies: termination, re-entry, and remaining-term rent less reletting; no acceleration (flag PB-DEF-02, medium). Late charge 10% plus 2.5% monthly interest. Consequential damages are waived mutually (Section 13).",
+   "found": true,
+   "quote": "Lessee's failure to pay rental or any other amount due hereunder within ten (10) days after written notice of past-due rent is received by Lessee; provided, however, that if within the preceding twelve (12) month period, the Lessor has given the Lessee two (2) or more notices of past-due rent, then no further notice or demand from the Lessor for payment shall be necessary;",
+   "section": "Section 19(a)(i)",
+   "loc": {
+    "start": 66298,
+    "end": 66673,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "The lease is subordinate only to Airport agreements with government entities. There is no lender SNDA duty and no estoppel certificate duty (flag PB-SNDA-01, high; PB-SNDA-02, high). Lessee's leasehold mortgages need Lessor consent, stay subordinate to Lessor, and receive lender cure and new-lease rights.",
+   "found": true,
+   "quote": "This Lease is and shall be subordinate to existing and future agreements between the Lessor, the City of Prospect Heights, and/or the Village of Wheeling and the United States or the State of Illinois relative to the operation, management, planning, development or maintenance of the Airport.",
+   "section": "Section 24",
+   "loc": {
+    "start": 77589,
+    "end": 77881,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "Lessee must comply with environmental laws, store no hazardous materials except those needed for permitted uses, and clean up its spills; it indemnifies for its term. Lessor gives a compliance representation and indemnifies Lessee, including for personal injury, for all pre-Lessee conditions, with no defined baseline; the Phase I is optional (flag PB-ENV-01, high).",
+   "found": true,
+   "quote": "Lessor represents that to the best of Lessor’s knowledge, as of the Effective Date, the Premises are in compliance with all existing and applicable environmental laws, statutes, regulations and ordinances.",
+   "section": "Section 6; Section 28(b)",
+   "loc": {
+    "start": 17231,
+    "end": 17436,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "No security deposit",
+   "severity": "high",
+   "finding": "The security deposit is waived entirely. That leaves the owner with no cash cushion against a tenant whose annual rent is about $685K for Phase 1 alone.",
+   "quote": "Security Deposit. Waived.",
+   "section": "Section 7(g)",
+   "loc": {
+    "start": 24055,
+    "end": 24080,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-GUAR-01",
+   "title": "No guaranty from apparent single-purpose LLC",
+   "severity": "high",
+   "finding": "The tenant is a Delaware LLC (PWK Hangars LLC, care of Sky Harbour) that appears to be a project entity. The lease has no parent guaranty, letter of credit or deposit backing a 50-year obligation.",
+   "quote": "PWK Hangars LLC a Delaware Limited Liability Company having offices at 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (hereinafter “Lessee”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 1622,
+    "end": 1794,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ENV-01",
+   "title": "Broad landlord environmental indemnity for pre-existing conditions",
+   "severity": "high",
+   "finding": "The owner indemnifies the tenant for any contamination or injury arising from any activity before the tenant's operations. It is not limited to identified conditions, has no baseline report requirement, and covers personal injury.",
+   "quote": "provided, however, Lessor shall indemnify, defend and hold harmless Lessee, its employees, agents, successors and assigns from and against any and all loss, damage and expense (including, but not limited to, reasonable investigation, legal fees and expenses) including, but not limited to, any claim or action for injury, liability, or damage to persons or property,",
+   "section": "Section 28(b)",
+   "loc": {
+    "start": 85165,
+    "end": 85531,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-02",
+   "title": "Affiliate and merger transfers without consent; assignor released",
+   "severity": "high",
+   "finding": "The tenant may assign to merger or affiliate entities without consent, giving notice only within 30 days after the transfer. There is no net worth test. On approved assignments, the original tenant is automatically released after 2 years.",
+   "quote": "Lessee shall have the right to assign this Lease, or sublet the Premises or any portion thereof, without the consent of Lessor, to any entity (a) which Lessee may merge or consolidate, or (b) which is a parent or subsidiary of Lessee (collectively “Lessee Affiliate”).",
+   "section": "Section 17(b), 17(g)",
+   "loc": {
+    "start": 51575,
+    "end": 51843,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TERMOPT-01",
+   "title": "Tenant termination for permits or incentives",
+   "severity": "high",
+   "finding": "The tenant may terminate within 270 days after commencement if it cannot obtain permits or economic incentives, with no termination fee. Further walk-away rights exist for due diligence, environmental findings and cost increases (Sections 4(d), 6, 9(f)).",
+   "quote": "Lessee shall have the right, upon delivery of written notice to Lessor not more than two hundred seventy (270) days following the Commencement Date, to terminate this Lease and all further liability and obligation to Lessor hereunder.",
+   "section": "Section 14",
+   "loc": {
+    "start": 44722,
+    "end": 44956,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SNDA-01",
+   "title": "No estoppel obligation",
+   "severity": "high",
+   "finding": "The lease has no requirement for the tenant to deliver estoppel certificates, no response deadline and no deemed-certification remedy. This can complicate financing or transfer of the owner's interest.",
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-HOLD-01",
+   "title": "No holdover provision",
+   "severity": "high",
+   "finding": "The lease is silent on holdover. It sets no premium holdover rent and no damages if the tenant stays past expiration or termination.",
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-OTHER-01",
+   "title": "No limitation of landlord liability",
+   "severity": "high",
+   "finding": "There is no exculpation clause limiting the owner's liability to its interest in the property. The tenant may also terminate the lease after an uncured owner default, on top of all other remedies.",
+   "quote": "",
+   "section": "Section 20",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-TERM-01",
+   "title": "Commencement and rent start not fixed",
+   "severity": "medium",
+   "finding": "The term starts only when the parties agree on Phase 1's location. Rent starts only on a certificate of occupancy, and construction deadlines are equitably extended for permit, weather or other delays, so there is no firm calendar date for rent to begin.",
+   "quote": "Lessee shall commence the payment of rent for the Phase 1 Parcel upon issuance of a Certificate of Occupancy or Temporary Certificate of Occupancy for the improvements on the Phase 1 Parcel (“Initial Rent Commencement Date”).",
+   "section": "Section 1(c), Section 7(a)(i), Section 9(f)",
+   "loc": {
+    "start": 19000,
+    "end": 19225,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-02",
+   "title": "Tenant casualty termination at 180 days",
+   "severity": "medium",
+   "finding": "The tenant may terminate if its own architect or engineer finds repairs would take more than 180 days. In that case the tenant keeps all insurance proceeds if it does not rebuild. Rent does not abate during repairs.",
+   "quote": "If the Improvements or any part of them is damaged or destroyed to the extent that Lessee's licensed architect or civil engineer determines in writing that Lessee cannot, with reasonable diligence, fully repair or restore the Improvements within one hundred eighty (180) days after the date of the damage or destruction, Lessee shall have the option to terminate this Lease.",
+   "section": "Section 18(b)",
+   "loc": {
+    "start": 65033,
+    "end": 65407,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 39,
+  "verified": 39,
+  "verified_pct": 100,
+  "fields_found": 32,
+  "fields_total": 41,
+  "seconds": 58.7,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 18971,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 99180
+  }
+ },
+ "generated_at": "2026-12-07T01:19:12.902Z"
+}

@@ -1,0 +1,728 @@
+{
+ "is_lease": true,
+ "property_type": "retail",
+ "one_line": "15-year absolute net retail bank-branch lease, 14,727 SF building, 1471 Timberlane Rd, Tallahassee FL, 10% rent steps every 5 years",
+ "summary": "Prime Meridian Bank leases a freestanding 14,727 SF bank building for 15 Lease Years, starting at $294,000 a year ($20.00/SF), stepping 10% every five years to $355,740, with four 5-year renewals at 110% of prior rent. The tenant pays taxes, insurance, utilities and all repairs, including roof, structure and HVAC. The landlord funds up to $1,200,000 in TI, completes roof and HVAC work, and gives a banking exclusive covering adjacent landlord and affiliate property. Main owner risks are no security deposit or guaranty, little recovery of TI if the tenant goes dark, limits on passing through post-sale tax increases, and below-2% average escalations over up to 35 years.",
+ "metrics": {
+  "rentable_sf": 14727,
+  "term_months": 180,
+  "year1_base_rent_annual": 294000,
+  "year1_rent_psf_annual": 20,
+  "annual_escalation_pct": 1.92,
+  "free_rent_months": 0,
+  "security_deposit_amount": null,
+  "renewal_option_count": 4,
+  "renewal_option_years_each": 5,
+  "has_early_termination": false,
+  "has_rofr_rofo": false,
+  "has_guaranty": false,
+  "expense_structure": "absolute_net",
+  "has_expense_cap": false,
+  "holdover_pct": 150
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "LG Tallahassee Market Square, LLC, a Texas limited liability company",
+   "found": true,
+   "quote": "by and between LG Tallahassee Market Square, LLC, a Texas limited liability company (“Landlord”), and Prime Meridian Bank, a Florida banking corporation (“Tenant”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1420,
+    "end": 1583,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "Prime Meridian Bank, a Florida banking corporation",
+   "found": true,
+   "quote": "by and between LG Tallahassee Market Square, LLC, a Texas limited liability company (“Landlord”), and Prime Meridian Bank, a Florida banking corporation (“Tenant”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1420,
+    "end": 1583,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "None. The lease lists the guarantor as N/A. No guaranty flag is raised because the tenant is an operating bank, not a shell entity.",
+   "found": true,
+   "quote": "Guarantor: N/A",
+   "section": "Section 1",
+   "loc": {
+    "start": 3185,
+    "end": 3200,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Freestanding bank building with improvements and parking at 1471 Timberlane Road, Tallahassee, FL (Leon County Parcel ID 1108510050520). The premises expand automatically if the City approves a lot line adjustment (Expansion Parcel, Exhibit A-1). The site is adjacent to the Market Square Tallahassee shopping center.",
+   "found": true,
+   "quote": "Those improvements, parking area(s) and possible expansion, if applicable pursuant to Section 2(d), below, as to Leon County, Florida Parcel ID: 1108510050520",
+   "section": "Section 1",
+   "loc": {
+    "start": 1723,
+    "end": 1881,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Gross Building Area of approximately 14,727 sf, stipulated for all purposes. Note: the rent table works out to about 14,700 sf ($294,000 / $20.00 psf) (computed).",
+   "found": true,
+   "quote": "For all purposes hereunder, the Gross Building Area of the Demised Premises is stipulated to be the square footage set forth in Section 1 hereof.",
+   "section": "Section 2(a)",
+   "loc": {
+    "start": 4927,
+    "end": 5072,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "Full-service banking institution: general office, retail branch with drive-through, commercial banking, mortgage and mortgage brokerage, and customary retail bank services. Any other use requires Landlord consent, subject to the Exhibit G restrictions. Tenant also holds an exclusive barring new bank-branch leases on adjacent Landlord or affiliate property.",
+   "found": true,
+   "quote": "Tenant shall use the Demised Premises for the operation of a full service banking institution, including general office, retail branch bank with drive through, commercial banking, mortgage and mortgage brokerage activities and all services customarily offered in conjunction with a retail bank, or for use by Tenant’s assignee, subtenant or successor, subject to Section 24 hereof.",
+   "section": "Section 1",
+   "loc": {
+    "start": 2342,
+    "end": 2723,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "6th day of August, 2018 (2018-08-06), the Effective Date",
+   "found": true,
+   "quote": "This Retail Lease (this “Lease”) is made as of this 6th day of August, 2018 (the “Effective Date”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 1320,
+    "end": 1418,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "The term starts on the Delivery Date, when Landlord gives notice that Landlord's Work is substantially complete (estimated six months after the Expansion Date). Rent starts 120 days later (the Rent Commencement Date). The Existing Leases continue until then. Flag PB-TERM-01 (medium): the start depends on city approval and delivery, with no fixed outside date.",
+   "found": true,
+   "quote": "Beginning on the date that is one hundred twenty (120) days after the Delivery Date (the “Rent Commencement Date”), Tenant shall pay to Landlord all Rent required under this Lease",
+   "section": "Section 4(a)",
+   "loc": {
+    "start": 14590,
+    "end": 14769,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "15 Lease Years after the Rent Commencement Date. If rent starts mid-month, the term ends 15 Lease Years from the last day of the month following the Rent Commencement Date. No calendar date is fixed.",
+   "found": true,
+   "quote": "the Primary Term shall end fifteen (15) Lease Years from the last day of the month following the Rent Commencement Date, unless earlier terminated or extended as provided herein.",
+   "section": "Section 3(a)",
+   "loc": {
+    "start": 10943,
+    "end": 11121,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "15 Lease Years from the Rent Commencement Date, plus the roughly 120-day period between the Delivery Date and the Rent Commencement Date.",
+   "found": true,
+   "quote": "Fifteen (15) Lease Years",
+   "section": "Section 1",
+   "loc": {
+    "start": 2012,
+    "end": 2036,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "Four consecutive 5-year options. Notice is due at least 180 days before expiration. Rent for each option is 110% of the prior Lease Year's rent. Conditions: original tenant or merger successor in occupancy, no default, and premises taken as-is. Flag PB-RENEW-02 (medium): more than two options and 20 option years in total.",
+   "found": true,
+   "quote": "Tenant shall have the option, subject to the requirements set forth in this Section 3(c), to renew the Term of the Lease for four (4) consecutive Five (5) year renewal terms (each a “Renewal Term”).",
+   "section": "Section 3(c)",
+   "loc": {
+    "start": 12480,
+    "end": 12678,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "Landlord may terminate if Tenant fails to operate, on 30 business days' notice; Tenant then pays a fee of six months of rent and is released. Tenant may terminate if the lot adjustment fails, if delivery is late by 60+ days, or on casualty or condemnation. Unamortized commissions are owed on early termination. Flag PB-COTEN-02 (high): go-dark exit for 6 months' rent.",
+   "found": true,
+   "quote": "Landlord shall have the right to terminate this Lease on thirty (30) business days advance notice (“Landlord’s Notice ”), and in the event of such a termination, Tenant shall pay all Rent through the date set forth in Landlord’s Notice, as well as a termination fee equal to six (6) months of Minimum Annual Rent (the “Termination Fee”)",
+   "section": "Section 8(c)",
+   "loc": {
+    "start": 34631,
+    "end": 34967,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "Years 1-5: $20.00 psf, $294,000/yr, $24,500/mo. Years 6-10: $22.00 psf, $323,400/yr, $26,950/mo. Years 11-15: $24.20 psf, $355,740/yr, $29,645/mo. Total over the initial term is about $4,865,700 (computed). Rent is paid monthly in advance.",
+   "found": true,
+   "quote": "Tenant shall thereafter pay an amount equal to One-Twelfth (1/12) of the Minimum Annual Rent set forth in Section 1 hereof (the “Monthly Rent”) on the first day of each month in advance, beginning on the Rent Commencement Date.",
+   "section": "Section 4(b)",
+   "loc": {
+    "start": 16886,
+    "end": 17113,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Fixed 10% steps at Lease Years 6 and 11 (Section 1 table), and 10% at each renewal. This equals about 1.92% a year compounded (computed). Flag PB-ESC-02 (medium): the escalator is below 2% a year.",
+   "found": true,
+   "quote": "the Minimum Annual Rent for each respective Renewal Term shall be equal to one hundred ten percent (110%) of the Minimum Annual Rent of the last Lease Year or Renewal Term.",
+   "section": "Section 3(c)",
+   "loc": {
+    "start": 13131,
+    "end": 13303,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "No stated free rent. Tenant keeps paying under the Existing Leases until rent starts here. Landlord gives a TI allowance up to $1,200,000, about 24.7% of initial-term rent (computed). Flag PB-RENT-01 (medium). Flag PB-FREE-02 (high): unamortized TI is recovered only from casualty insurance proceeds, not on default or go-dark termination.",
+   "found": true,
+   "quote": "Tenant shall continue to occupy the Current Premises from the date hereof through the Rent Commencement Date on the same terms and conditions set forth in the Existing Leases, including, but not limited to, the payment of all Minimum Rent and any additional rent as required thereunder.",
+   "section": "Section 2(c)",
+   "loc": {
+    "start": 6625,
+    "end": 6911,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "Rent is late if unpaid within 10 business days of the due date. Late rent bears interest at the Default Rate (WSJ prime plus 2%, capped at the lawful maximum). A 5% service charge applies to the second and each later late payment.",
+   "found": true,
+   "quote": "For the second and every subsequent payment of Rent that is late, as herein defined, Tenant shall pay to Landlord a service charge equal to five percent (5%) of the overdue amount.",
+   "section": "Section 5",
+   "loc": {
+    "start": 19919,
+    "end": 20099,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Fully net (effectively absolute net). Tenant bears all costs of the premises, including taxes, insurance, maintenance, and roof, structure and HVAC repair and replacement.",
+   "found": true,
+   "quote": "This Lease is intended to be a fully net lease; it being the intention of the parties hereto that Landlord will have and enjoy the Rent without notice or demand.",
+   "section": "Section 4(e)",
+   "loc": {
+    "start": 18433,
+    "end": 18594,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "Tenant pays all costs of the premises, including assessments, CAM charges applicable to the premises, maintenance and insurance. Tenant maintains and replaces the roof, foundation, walls, HVAC, parking and landscaping at its own cost. There is no pro-rata share or CAM reconciliation; this is a single-tenant parcel.",
+   "found": true,
+   "quote": "All costs and expenses of every kind and nature arising out of the use and occupancy of the Demised Premises, including, but not limited to, taxes, real and personal, and all special and third party assessments or common area maintenance charges applicable to the Demised Premises, maintenance, and insurance as set forth below, are payable by Tenant.",
+   "section": "Section 4(e)",
+   "loc": {
+    "start": 18595,
+    "end": 18946,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Tenant pays all Real Estate Taxes directly to the taxing authority. However, a tax increase caused by a sale is payable by Tenant only once every 5 Lease Years. Flag PB-TAX-01 (high): sale-driven reassessment increases are partly excluded.",
+   "found": true,
+   "quote": "Notwithstanding the foregoing, should there be any Real Estate Tax increase from the immediately preceding year as a result of a sale of the Demised Premises, Tenant shall only be obligated to pay such increase once every five (5) Lease Years.",
+   "section": "Section 9(b)",
+   "loc": {
+    "start": 42145,
+    "end": 42388,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Tenant carries: all-risk property insurance at 100% replacement cost (including flood), 6 months of business income cover, CGL of at least $2,000,000 on an occurrence basis, workers' comp and employer's liability of $1M, auto liability of $1M, and plate glass cover. Landlord is an additional insured, with waivers of subrogation and certificates required. Required coverage is capped at $5M. Landlord carries no insurance.",
+   "found": true,
+   "quote": "Such insurance shall at all times be in an amount of not less than Two Million Dollars ($2,000,000.00) for injuries to persons or damage to property.",
+   "section": "Section 15(c)",
+   "loc": {
+    "start": 63859,
+    "end": 64008,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant pays all utilities directly to providers from the Effective Date, including deposits and taxes. Landlord is not liable for interruptions, and interruptions do not allow rent abatement.",
+   "found": true,
+   "quote": "Tenant shall pay, prior to delinquency, all charges for utility service to the Demised Premises, including, but not limited to, water, gas, power and electric current, telephone, trash, and all other materials and services used by Tenant in, on or about the Demised Premises from and after the Effective Date, together with any taxes thereon.",
+   "section": "Section 10",
+   "loc": {
+    "start": 44013,
+    "end": 44355,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "No security deposit required at signing. A deposit of 6 months of Monthly Rent is required only if the Lease is assumed in a tenant bankruptcy. Flag PB-SEC-01 (high): no deposit; the tenant is a bank, so weigh its credit.",
+   "found": true,
+   "quote": "Landlord must receive, within ten (10) business days after the date of assumption, a security deposit in the amount of six (6) months of Monthly Rent",
+   "section": "Section 20(g)(i)",
+   "loc": {
+    "start": 90790,
+    "end": 90939,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "No guaranty. Guarantor is listed as N/A. The tenant is an operating Florida bank, not a shell, so PB-GUAR-01 is not clearly triggered.",
+   "found": true,
+   "quote": "Guarantor:",
+   "section": "Section 1",
+   "loc": {
+    "start": 3185,
+    "end": 3195,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Landlord consent not unreasonably withheld; no objective grounds listed (PB-ASSIGN-01, high). Tenant gives 60 days' notice; Landlord answers within 30 business days; $500 fee. Mergers, asset sales and affiliates need no consent if net worth, assumption and liability tests are met. 50% profit share. No recapture right (PB-ASSIGN-03, medium). Original tenant stays liable.",
+   "found": true,
+   "quote": "and shall not sublet, or grant licenses or concessions in respect of, the Demised Premises, or any part thereof, without the prior written consent of Landlord, which consent shall not be withheld unreasonably by Landlord.",
+   "section": "Section 24(a)",
+   "loc": {
+    "start": 97526,
+    "end": 97747,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "Bank exclusive: Landlord may not lease adjacent property controlled by Landlord or an affiliate to a bank with a branch. Applies while there is no tenant default and the tenant is open. Carve-outs: ancillary services, ATMs, Existing Tenants. Extends to affiliate properties: flag PB-USE-02 (high). Exhibit G lists prohibited uses. No radius clause.",
+   "found": true,
+   "quote": "Landlord will not enter into a new lease in any adjacent property controlled by Landlord or an affiliate of Landlord at such time to any person or entity which is a banking institution that includes a branch (“Tenant’s Exclusive Use”).",
+   "section": "Section 8(a)",
+   "loc": {
+    "start": 29282,
+    "end": 29517,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Premises expand automatically to the Expansion Parcel if the City approves the lot line adjustment; rent does not change. If approval fails within 120 days, Tenant may terminate, extend the deadline, or drop the expansion. No ROFR, ROFO or purchase option.",
+   "found": true,
+   "quote": "In the event the Lot Adjustment is approved by the City, then upon such approval (the “Expansion Date”) the Demised Premises shall be automatically expanded to include the entire parcel depicted in the Lot Adjustment application and Landlord and Tenant shall enter into an amendment to reflect the new legal description of the Demised Premises.",
+   "section": "Section 2(d)",
+   "loc": {
+    "start": 7947,
+    "end": 8291,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "No co-tenancy. Tenant must operate continuously; it may close up to 6 months for Tenant's Work. If Tenant goes dark, Landlord may terminate on 30 business days' notice for a fee of 6 months' Minimum Annual Rent. Unamortized TI is not recovered: flag PB-FREE-02 (high). A reopening within 30 days voids the termination.",
+   "found": true,
+   "quote": "Tenant shall thereafter continuously operate its business for the Permitted Use as specified in Section 1 above throughout the Lease Term, and keep exterior signs adequately illuminated and in first-class condition.",
+   "section": "Section 8(c)",
+   "loc": {
+    "start": 34067,
+    "end": 34282,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "Exclusive free parking on the Demised Premises, including the Expansion Parcel, during banking hours. Landlord may let other Shopping Center tenants park there after hours. Tenant also gets a non-exclusive cross-parking and access easement over the Shopping Center. No ratio or space count is stated.",
+   "found": true,
+   "quote": "Tenant and Tenant’s customers and invitees shall have the exclusive right to park on the Demised Premises, including the Expansion Parcel, as defined in Section 2(d), at no charge to Tenant during banking hours.",
+   "section": "Section 35(e)",
+   "loc": {
+    "start": 120124,
+    "end": 120335,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "TI allowance up to $1,200,000, about $81.48/sf on 14,727 sf (computed). Paid in draws of at least $200,000, up to $1,080,000 total, then a final payment. Landlord's Work: lower roof, HVAC, ceiling, mold, termites (up to $25,000). TI is about 24.7% of $4,865,700 initial-term base rent (computed): flag PB-RENT-01. Unamortized TI repaid only on casualty termination: flag PB-FREE-02.",
+   "found": true,
+   "quote": "Landlord shall reimburse Tenant for a portion of the Tenant’s Work in the amount of up to $1,200,000.00 for reimbursement of Tenant’s costs for permanent improvements to the Demised Premises (specifically excluding trade fixtures, furniture, equipment and inventory), as substantiated by the evidence to be furnished by Tenant as set forth below.",
+   "section": "Exhibit E, Article IV",
+   "loc": {
+    "start": 149160,
+    "end": 149506,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "No ongoing repair duty for Landlord, including the roof. Landlord performs only the initial Landlord's Work and assigns roof and construction warranties to Tenant. Landlord need not insure or repair casualty damage.",
+   "found": true,
+   "quote": "Landlord shall not have any responsibility to repair the roof of the Demised Premises.",
+   "section": "Section 8(d)",
+   "loc": {
+    "start": 36054,
+    "end": 36140,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Fully net. Tenant maintains, repairs and replaces everything at its cost: HVAC, plumbing, electrical, roof, foundation, exterior walls, sprinklers, storefront, parking and driveways, landscaping. Applies regardless of age or cause. Tenant also handles ADA and code compliance after the Delivery Date. Landlord may self-help after 30 days' notice.",
+   "found": true,
+   "quote": "all plumbing, electrical and lighting facilities and equipment on the Demised Premises (including any heating, ventilation and air conditioning system exclusively serving the Demised Premises); fire sprinkler systems (if any); fixtures; interior walls; exterior walls; roof; foundation; floors;",
+   "section": "Section 12",
+   "loc": {
+    "start": 47375,
+    "end": 47669,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Landlord consent (reasonable discretion) required, except non-structural work under $50,000 per project. Landlord may require removal and restoration at lease end. Tenant surrenders broom clean in good condition. Lien protections apply (Section 18). Consent-free threshold is moderate; consider PB-ALT-01 (medium).",
+   "found": true,
+   "quote": "except that Landlord consent shall not be required for any alteration or addition that is non-structural in nature and costs less than Fifty Thousand Dollars ($50,000) in each instance.",
+   "section": "Section 13",
+   "loc": {
+    "start": 51172,
+    "end": 51357,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Tenant restores all casualty damage at its cost, not limited to insurance proceeds. Either party may terminate on total destruction or if restoration is not legally possible; Landlord then gets the property proceeds. No rent abatement. Condemnation: either party may terminate if the taking materially hurts the business. Award goes to Landlord except tenant personal property; rent is reduced equitably on a partial taking.",
+   "found": true,
+   "quote": "If the Demised Premises are totally destroyed, or if in Landlord’s judgment the Demised Premises cannot be restored as required herein under applicable laws and regulations, then, notwithstanding the availability of insurance proceeds, this Lease may be terminated by Landlord or Tenant effective as of the date of the damage,",
+   "section": "Section 16(b)",
+   "loc": {
+    "start": 68218,
+    "end": 68544,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary: written notice and 5 business days to cure for the first 3 late payments in any 12 months. Non-monetary: 15 business days, extendable without cap if diligently pursued: flag PB-DEF-01 (medium). Remedies: self-help, termination with damages, or repossession with rent acceleration and good-faith reletting. 5% late charge; Default Rate is prime + 2%.",
+   "found": true,
+   "quote": "Landlord must first provide written notice to Tenant regarding such late payment, with Tenant having five (5) business days to cure such non-payment.",
+   "section": "Section 19(b)",
+   "loc": {
+    "start": 76455,
+    "end": 76604,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Tenancy at sufferance at 150% of the Rent in effect in the last month of the Term. The clause also calls it month-to-month, which is inconsistent. Tenant indemnifies Landlord for damages from failure to surrender. Meets the 150% norm.",
+   "found": true,
+   "quote": "in such case Rent shall be payable at a rental in the amount of one hundred fifty percent (150%) of the Rent in effect as of the last month of the Term hereof and at the time specified in this Lease",
+   "section": "Section 22(b)",
+   "loc": {
+    "start": 95811,
+    "end": 96009,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Lease is automatically subordinate to ground leases and first mortgages. Tenant must sign a commercially reasonable SNDA; failure is an Event of Default, and Landlord holds a power of attorney. Attornment requires the successor to assume obligations in writing. Estoppel due within 10 business days, up to 3 times per 12 months; silence is deemed certification and is an Event of Default.",
+   "found": true,
+   "quote": "Tenant’s failure to deliver such statement within such time shall be conclusive upon Tenant that this Lease is in full force and effect, without modification except as may be represented by Landlord, that there are no uncured defaults in Landlord’s performance, and that not more than one month’s Rent has been paid in advance.",
+   "section": "Section 27",
+   "loc": {
+    "start": 110884,
+    "end": 111211,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "No hazardous substances except normal commercial and retail products used lawfully. Mutual indemnity for each party's own acts. Landlord also indemnifies for contamination caused by its tenants of adjacent properties. No baseline for pre-existing conditions. Flag PB-ENV-01 (high).",
+   "found": true,
+   "quote": "in connection with the presence of Hazardous Substances in the soil, groundwater, or soil vapor on or under the Demised Premises caused by the acts or omissions of Landlord or its tenants for adjacent properties owned, managed or leased by Landlord.",
+   "section": "Section 8(g)",
+   "loc": {
+    "start": 40188,
+    "end": 40437,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-FREE-02",
+   "title": "TI allowance not recoverable on go-dark termination",
+   "severity": "high",
+   "finding": "Landlord funds up to $1.2M in TI. If the tenant stops operating, the landlord's termination remedy pays only a six-month rent fee (about $147,000 computed), then releases the tenant. Unamortized TI is recovered only from casualty insurance proceeds.",
+   "quote": "Tenant shall pay all Rent through the date set forth in Landlord’s Notice, as well as a termination fee equal to six (6) months of Minimum Annual Rent (the “Termination Fee”), and after vacating the Demised Premises and receipt of the Termination Fee, Tenant shall be released of all future obligations from and after such termination.",
+   "section": "Section 8(c)",
+   "loc": {
+    "start": 34793,
+    "end": 35128,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TAX-01",
+   "title": "Post-sale tax reassessment increases limited",
+   "severity": "high",
+   "finding": "Tenant pays taxes directly, but tax increases caused by a sale are passed through only once every five Lease Years. A sale could leave the owner absorbing higher taxes for several years.",
+   "quote": "Notwithstanding the foregoing, should there be any Real Estate Tax increase from the immediately preceding year as a result of a sale of the Demised Premises, Tenant shall only be obligated to pay such increase once every five (5) Lease Years.",
+   "section": "Section 9(b)",
+   "loc": {
+    "start": 42145,
+    "end": 42388,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "No security deposit or guaranty",
+   "severity": "high",
+   "finding": "The lease requires no security deposit or letter of credit, and Guarantor is listed as N/A. A deposit applies only if the lease is assumed in bankruptcy. A single bank entity backs $4.9M+ of primary-term rent plus $1.2M in TI.",
+   "quote": "",
+   "section": "Section 1",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-USE-02",
+   "title": "Exclusive extends to affiliate adjacent property",
+   "severity": "high",
+   "finding": "The banking exclusive bars new bank-branch leases on any adjacent property controlled by the landlord or its affiliates, not just this site. It is conditioned on no default and continuous operation, but no remedy or sunset is stated, so the owner should confirm portfolio impact.",
+   "quote": "Landlord will not enter into a new lease in any adjacent property controlled by Landlord or an affiliate of Landlord at such time to any person or entity which is a banking institution that includes a branch (“Tenant’s Exclusive Use”).",
+   "section": "Section 8(a)",
+   "loc": {
+    "start": 29282,
+    "end": 29517,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ENV-01",
+   "title": "Landlord environmental indemnity covers other tenants",
+   "severity": "high",
+   "finding": "Landlord indemnifies the tenant for hazardous substances caused by the landlord and also by its tenants on adjacent properties. This exposes the owner to third-party conduct. No baseline of pre-existing conditions is established.",
+   "quote": "caused by the acts or omissions of Landlord or its tenants for adjacent properties owned, managed or leased by Landlord.",
+   "section": "Section 8(g)",
+   "loc": {
+    "start": 40317,
+    "end": 40437,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-01",
+   "title": "Reasonableness consent standard without objective grounds",
+   "severity": "high",
+   "finding": "Transfers need consent not unreasonably withheld, but the lease lists no objective grounds such as credit, experience or use for refusal. The owner's only choices are consent or refusal, with no recapture right.",
+   "quote": "and shall not sublet, or grant licenses or concessions in respect of, the Demised Premises, or any part thereof, without the prior written consent of Landlord, which consent shall not be withheld unreasonably by Landlord.",
+   "section": "Section 24(a)",
+   "loc": {
+    "start": 97526,
+    "end": 97747,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-OTHER-01",
+   "title": "No landlord exculpation; rent offset allowed",
+   "severity": "high",
+   "finding": "There is no clause limiting landlord liability to its interest in the property. Tenant may also offset rent to recover costs if it completes late Landlord's Work.",
+   "quote": "Tenant may deduct such reasonable expenses incurred from Rent until all funds expended for this purpose are repaid in full by such offset.",
+   "section": "Section 6(a)",
+   "loc": {
+    "start": 22035,
+    "end": 22173,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ESC-02",
+   "title": "Escalations average below 2% a year",
+   "severity": "medium",
+   "finding": "Rent rises 10% every five years ($20.00, $22.00, $24.20/SF), about 1.92% a year compounded (computed). Renewals use the same 110% step, extending below-norm growth for up to 20 more years.",
+   "quote": "the Minimum Annual Rent for each respective Renewal Term shall be equal to one hundred ten percent (110%) of the Minimum Annual Rent of the last Lease Year or Renewal Term.",
+   "section": "Section 3(c)",
+   "loc": {
+    "start": 13131,
+    "end": 13303,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RENEW-02",
+   "title": "Four renewal options totaling 20 years",
+   "severity": "medium",
+   "finding": "Tenant holds four 5-year options (20 years total, over the 10-year heuristic) at fixed 110% steps, with no market reset. The options are conditioned on no default and 180 days' notice.",
+   "quote": "Tenant shall have the option, subject to the requirements set forth in this Section 3(c), to renew the Term of the Lease for four (4) consecutive Five (5) year renewal terms (each a “Renewal Term”).",
+   "section": "Section 3(c)",
+   "loc": {
+    "start": 12480,
+    "end": 12678,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TERM-01",
+   "title": "Rent start tied to delivery with no outside date",
+   "severity": "medium",
+   "finding": "New rent starts 120 days after a Delivery Date tied to Landlord's Work and lot-line approval timing. There is no fixed calendar backstop, though tenant keeps paying existing-lease rent until then.",
+   "quote": "Beginning on the date that is one hundred twenty (120) days after the Delivery Date (the “Rent Commencement Date”), Tenant shall pay to Landlord all Rent required under this Lease",
+   "section": "Section 4(a)",
+   "loc": {
+    "start": 14590,
+    "end": 14769,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 46,
+  "verified": 46,
+  "verified_pct": 100,
+  "fields_found": 37,
+  "fields_total": 41,
+  "seconds": 75.1,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 23913,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 180522
+  }
+ },
+ "generated_at": "2026-12-07T01:18:22.360Z"
+}

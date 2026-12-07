@@ -1,0 +1,696 @@
+{
+ "is_lease": true,
+ "property_type": "retail",
+ "one_line": "123-month absolute-net shopping center shop lease, 3375 Pepper Lane Suite 101, Las Vegas NV, cannabis cultivation use, $10,000/mo initial rent with 3% then 2% steps, 4x5-yr options",
+ "summary": "Base rent starts at $10,000/month (Oct–Dec 2017), steps to $12,500 in 2018, then rises about 3% a year through 2022 and 2% a year from 2023 to $15,532 in 2027, plus CAM, taxes and insurance on an absolute-net basis with no expense cap; options rise 2% a year or to fair market value, whichever is higher. The tenant, an LLC whose only permitted use is marijuana production and cultivation, holds four 5-year renewal options (up to 20 more years) exercisable on only 90 to 180 days' notice. The security deposit is listed as N/A (though Section 4(E) assumes one equal to monthly rent), there is no guaranty, holdover is only 125%, and the same person, Robert Hasman, signed for both landlord and tenant. Other owner gaps: no landlord liability cap, no duty to sign a lender SNDA, a duty to repair smaller casualties regardless of insurance proceeds, and no environmental baseline for a cultivation use.",
+ "metrics": {
+  "rentable_sf": null,
+  "term_months": 123,
+  "year1_base_rent_annual": 142500,
+  "year1_rent_psf_annual": null,
+  "annual_escalation_pct": 2.5,
+  "free_rent_months": 0,
+  "security_deposit_amount": 0,
+  "renewal_option_count": 4,
+  "renewal_option_years_each": 5,
+  "has_early_termination": false,
+  "has_rofr_rofo": false,
+  "has_guaranty": false,
+  "expense_structure": "nnn",
+  "has_expense_cap": false,
+  "holdover_pct": 125
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "Resort Holdings 5, LLC, a Nevada limited liability company",
+   "found": true,
+   "quote": "“Landlord”: Resort Holdings 5, LLC, a Nevada limited liability company.",
+   "section": "Section 1(A)",
+   "loc": {
+    "start": 3477,
+    "end": 3548,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "Nevada Medical Group, LLC, a Nevada limited liability company",
+   "found": true,
+   "quote": "“Tenant”: Nevada Medical Group, LLC, a Nevada limited liability company.",
+   "section": "Section 1(B)",
+   "loc": {
+    "start": 3556,
+    "end": 3628,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Suite 101, 3375 Pepper Lane, Las Vegas, NV 89120, shown on the Exhibit A floor plan. Exhibit B names the center Pacific Business Park Shopping Center. The lease notes the address may not be the final USPS mailing address.",
+   "found": true,
+   "quote": "“Premises”: 3375 Pepper Lane, Las Vegas, NV.",
+   "section": "Section 1(C)",
+   "loc": {
+    "start": 3636,
+    "end": 3680,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "Marijuana production and cultivation only, and for no other purpose. Hazardous materials require Landlord's prior written consent. No exclusive is granted (Section 2(D)).",
+   "found": true,
+   "quote": "“Permitted Use”: Marijuana Production & Cultivation and for no other purpose.",
+   "section": "Section 1(D)",
+   "loc": {
+    "start": 4028,
+    "end": 4105,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "November 10, 2017 (2017-11-10). It replaces a prior lease between the same parties dated November 11, 2014.",
+   "found": true,
+   "quote": "THIS LEASE (“Lease”) is dated and entered into as of November 10, 2017, by and between Resort Holdings 5, LLC a Nevada limited liability company (“Landlord”) Nevada Medical Group, LLC, a Nevada limited liability company (“Tenant”), without regard to number or gender.",
+   "section": "Preamble",
+   "loc": {
+    "start": 2309,
+    "end": 2576,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "October 1, 2017 (2017-10-01). This is a fixed date and equals the Delivery Date. GMMR starts on this date. Additional Rental starts on the Delivery Date. Tenant must open within 1 year after receiving its State and County business license.",
+   "found": true,
+   "quote": "“Term Commencement Date”: October 1, 2017.",
+   "section": "Section 1(G)",
+   "loc": {
+    "start": 4267,
+    "end": 4309,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "Not expressly stated. 123 months from October 1, 2017 runs to December 31, 2027 (2027-12-31) (computed). This matches the last line of the rent schedule (01/01/2027 – 12/31/2027).",
+   "found": true,
+   "quote": "“Lease Term”: One Hundred Twenty-Three months (123) months, plus four (4) five (5) year options to extend.",
+   "section": "Section 1(E)",
+   "loc": {
+    "start": 4113,
+    "end": 4219,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "123 months (10 years 3 months)",
+   "found": true,
+   "quote": "“Lease Term”: One Hundred Twenty-Three months (123) months, plus four (4) five (5) year options to extend.",
+   "section": "Section 1(E)",
+   "loc": {
+    "start": 4113,
+    "end": 4219,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "Four 5-year options (20 years total). Notice is due 180 to 90 days before expiry. Rent is the higher of 2% annual increases or FMV, with an appraiser process. Options require no default and are personal to the original tenant. Flag PB-RENEW-02 (medium): more than two options, over 10 years total, notice under 6 months.",
+   "found": true,
+   "quote": "Written notice to Landlord of Tenant’s desire to exercise an option to renew must be received by Landlord no earlier than one hundred eighty (180) days and no later than ninety (90) days prior to the expiration of the then current term of this Lease.",
+   "section": "Section 3(D)",
+   "loc": {
+    "start": 9936,
+    "end": 10186,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "Tenant has no early termination right. Landlord may cancel if it cannot deliver possession within 12 months after the Effective Date. Landlord may also terminate after casualty damage over 25% of replacement cost (Section 20) or a taking of 20% or more of the Premises (Section 36).",
+   "found": true,
+   "quote": "Landlord and Tenant hereby agree that Landlord may, at its option, cancel and terminate this Lease without liability if Landlord is unable, for reasons beyond its reasonable control, to deliver possession of the Premises within twelve (12) months after the Effective Date",
+   "section": "Section 3(F)",
+   "loc": {
+    "start": 11232,
+    "end": 11503,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "Initial GMMR is $10,000.00 per month, which is $120,000 per year (computed), for 10/01/2017–12/31/2017. Rent is due monthly in advance on the 1st, plus CAM. It rises to $12,500/month in 2018 and $15,532/month in 2027. No per-square-foot rate is stated.",
+   "found": true,
+   "quote": "Initial Guaranteed Minimum Monthly Rent (“GMMR”): Ten Thousand and 00/100 Dollars ($10,000.00).",
+   "section": "Section 1(K)",
+   "loc": {
+    "start": 4462,
+    "end": 4557,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Fixed calendar-year steps: $12,500 (2018), $12,875 (2019), $13,261 (2020), $13,659 (2021), $14,068 (2022), $14,349 (2023), $14,636 (2024), $14,929 (2025), $15,227 (2026), $15,532 (2027). That is about 3% a year through 2022 and 2% a year from 2023 (computed). Rent increases 2% annually in option periods.",
+   "found": true,
+   "quote": "Option Periods, the GMMR shall increase two percent (2%) annually.",
+   "section": "Section 4(A)(IV)",
+   "loc": {
+    "start": 13936,
+    "end": 14002,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "The GMMR Abatement Period runs from the Delivery Date to the Term Commencement Date. Both are October 1, 2017, so there is effectively no free rent. Additional Rental is still payable during any abatement.",
+   "found": true,
+   "quote": "GMMR Abatement. The GMMR Abatement Period shall be the time period between the Delivery Date and the Term Commencement Date, during which time Tenant is required to pay only the Additional Rental, as defined in Section 4(B).",
+   "section": "Section 4(A)(II)",
+   "loc": {
+    "start": 12855,
+    "end": 13079,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "A late charge of 10% per month on the unpaid balance applies to any payment not received within 5 days after it is due. Damages on termination bear interest at the maximum lawful rate, or 18% per year if none applies (Section 22(B)). A 'Default Rate' is referenced but not defined.",
+   "found": true,
+   "quote": "Therefore, for any payment not received within five (5) days after it is due, Tenant shall immediately pay Landlord a late charge of ten percent (10%) per month on the unpaid balance thereof.",
+   "section": "Section 4(C)",
+   "loc": {
+    "start": 18473,
+    "end": 18664,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Absolute net / NNN. Tenant pays GMMR plus Additional Rental covering CAM, taxes, insurance, utilities and building repairs. Tenant also maintains, repairs and replaces HVAC and other Premises systems.",
+   "found": true,
+   "quote": "It is the intent of this Lease that all rental provided to be paid under this Lease shall at all times be absolutely net to Landlord",
+   "section": "Section 4(B)(III)",
+   "loc": {
+    "start": 17392,
+    "end": 17524,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "Tenant pays a pro rata share of CAM, building repair, roof, exterior and replacement reserves, utilities, management fees and a 10% supervisory fee. Estimated at $2,500 per month. Share equals Premises gross floor area over all buildings; no percentage is stated. Landlord may impound monthly. Annual statement is targeted by April 1; underpayments are due within 10 days.",
+   "found": true,
+   "quote": "“Additional Rental”: Tenant’s proportionate share of the operating costs of the Shopping Center, in accordance with Sections 4(B). Additional Rental estimated at ($2,500.00) per month.",
+   "section": "Section 1(N)",
+   "loc": {
+    "start": 4735,
+    "end": 4919,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Tenant pays, as Additional Rental, real estate taxes on the Premises plus a pro rata share of Common Area taxes. Tenant also pays rental, excise and business taxes on rent, and its personal property taxes. Real Estate Taxes are broadly defined. Landlord may impound monthly; billed amounts are due 10 days after the statement.",
+   "found": true,
+   "quote": "Tenant shall pay as Additional Rental to Landlord annual Real Estate Taxes (as defined in Section 5(D) and assessments levied upon the Premises, together with a pro rata share of taxes and assessments on the Common Areas of the Shopping Center.",
+   "section": "Section 5(A)",
+   "loc": {
+    "start": 22402,
+    "end": 22646,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Tenant carries: CGL of $1,000,000 combined single limit, with no aggregate stated (PB-INS-01 flag, medium); builder's risk; workers' comp; and special-form property. Landlord must be an additional insured with waiver of subrogation, certificates delivered before possession, and 30-day cancellation notice. Tenant pays a pro rata share of Landlord's building insurance plus deductibles.",
+   "found": true,
+   "quote": "in an amount not less than One Million and 00/100 Dollars ($1,000,000.00) combined single limit.",
+   "section": "Section 14(A)(I)",
+   "loc": {
+    "start": 54877,
+    "end": 54973,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant pays all utilities directly before delinquency. Tenant pays Landlord its estimated share of any unmetered utilities. Landlord may require a separate water meter at Tenant's cost. There is no rent abatement for interruptions.",
+   "found": true,
+   "quote": "Tenant shall pay to Landlord its share of all charges for utility services supplied to the Premises for which there is no separate meter or sub-meter upon billing by Landlord of its share as reasonably estimated by Landlord.",
+   "section": "Section 18",
+   "loc": {
+    "start": 79551,
+    "end": 79775,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "None. Basic Lease Provisions list Security Deposit as N/A. Section 4(E) has deposit mechanics (keep it equal to current GMMR, refund within 30 days), but it points to Section 1(O), which is Prepaid Rent N/A. Flag PB-SEC-01 (high): no deposit. Flag PB-GUAR-01 (high): the LLC tenant also has no guaranty or LC.",
+   "found": true,
+   "quote": "“Security Deposit”: N/A",
+   "section": "Section 1(P)",
+   "loc": {
+    "start": 4954,
+    "end": 4977,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Landlord's prior written consent is required for any transfer, including a change of ownership. Stated grounds for refusal: business quality, change of use, financial worth; the clause also says consent not unreasonably withheld (garbled). Fee at least $750. Landlord may require 50% of excess rent. Tenant stays jointly liable. Flag PB-ASSIGN-03 (medium): no true recapture right.",
+   "found": true,
+   "quote": "Tenant shall not voluntarily or by operation of law assign, sublet, license, transfer, mortgage, change ownership, hypothecate, or otherwise encumber all or any part of Tenant’s interest in this Lease or in the Premises (collectively “Transfer”) without the prior written consent of Landlord in each instance, and any attempted Transfer without such consent shall be wholly void and shall confer no rights upon any third parties.",
+   "section": "Section 21(A)",
+   "loc": {
+    "start": 83976,
+    "end": 84405,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No exclusive is granted to Tenant. Permitted Use is \"Marijuana Production & Cultivation and for no other purpose\" (Section 1(D), Section 9(A)). Uses that raise insurance rates are prohibited. There is no radius restriction.",
+   "found": true,
+   "quote": "Nothing herein shall be construed to provide Tenant with any exclusive right to any use within the Shopping Center.",
+   "section": "Section 2(D)",
+   "loc": {
+    "start": 6486,
+    "end": 6601,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "No co-tenancy or go-dark right. Tenant must operate continuously during customary business hours and may not vacate or abandon (Section 16). Tenant must open within 1 year after receiving State and County business license (Section 3(C)). Failure to operate triggers extra rent of 1/30 of GMMR per day.",
+   "found": true,
+   "quote": "In the event of breach by Tenant of any of the conditions in this Section 26, Landlord shall have, in addition to any and all remedies herein provided, the right to collect, in addition to Rent, additional rent at the rate of one-thirtieth (1/30) of the GMMR for each and every day that Tenant shall fail to conduct business as provided in this Section 26.",
+   "section": "Section 26(C)",
+   "loc": {
+    "start": 100377,
+    "end": 100733,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "Parking is non-exclusive in the Common Area, with no stated number of spaces, ratio or reserved spaces. Landlord controls the parking area, may change it, and may restrict employee parking. Parking costs are part of CAM; no separate parking charge is stated.",
+   "found": true,
+   "quote": "Tenant, for the use and benefit of Tenant, its agents, employees, customers, licensees and subtenants, shall have the non-exclusive right in common with Landlord, and other present and future owners, tenants and their agents, employees, customers, licensees and subtenants, to use the Common Area during the entire Lease Term, for ingress and egress, roadway, sidewalk and automobile parking;",
+   "section": "Section 8(E)",
+   "loc": {
+    "start": 39791,
+    "end": 40183,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "None (N/A). Tenant pays all improvement costs, permits and fees. Premises are accepted 'as is' on possession (Section 3(E)). Landlord consent is required for permanent improvements (Section 7(B)).",
+   "found": true,
+   "quote": "Tenant Improvement Allowance (“Allowance”): N/A",
+   "section": "Section 1(I)",
+   "loc": {
+    "start": 4387,
+    "end": 4434,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Landlord maintains the Building exterior walls, roof and sidewalks, only after Tenant's written notice and a reasonable time to repair. Landlord also arranges trash collection and exterior window washing. Tenant reimburses its pro rata share of these costs plus replacement reserves.",
+   "found": true,
+   "quote": "Landlord shall, subject to Tenant’s reimbursement as herein provided, maintain and keep in good repair the Building, including without limitation, the exterior walls, the roof and the sidewalks, including any vacant spaces and respective storefronts.",
+   "section": "Section 11(B)",
+   "loc": {
+    "start": 47786,
+    "end": 48036,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Tenant pays to maintain and repair the Premises: roof maintenance and repair, and HVAC maintenance, repair and replacement (with a service contract). Also storefront, glass, doors, plumbing and electrical. Tenant must replace items that cannot be repaired and pays insurance deductibles. Landlord may self-help if Tenant does not start within 3 days of demand.",
+   "found": true,
+   "quote": "Tenant shall promptly replace any portion of the Premises, or any system or equipment in the Premises, which cannot be fully repaired, with new equipment of like kind and quality.",
+   "section": "Section 11(A)",
+   "loc": {
+    "start": 46027,
+    "end": 46206,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "All alterations need Landlord's prior written consent, a building permit, and lien-free completion bonds. Alterations become Landlord's property. At lease end, Tenant removes personal property and trade fixtures and restores the Premises on Landlord's notice (Section 3(G)). Permanent partitions and electrical or plumbing items stay. Liens must be discharged within 10 business days (Section 15).",
+   "found": true,
+   "quote": "Tenant shall not make, or suffer to be made, any alterations of the Premises, or any part thereof, including the addition of any equipment to be placed on the roof, without the prior written consent of Landlord, and the prior receipt by Landlord of a copy of Tenant’s building permit and the issuance of performance and/or labor and material payment bonds insuring lien-free completion of the proposed alterations.",
+   "section": "Section 10(A)",
+   "loc": {
+    "start": 42912,
+    "end": 43326,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Landlord repairs, with proportional GMMR abatement. Landlord may terminate within 30 days if damage exceeds 25% of replacement cost, insured or not. Below 25%, restoration is not tied to insurance proceeds (PB-CAS-01 consideration). Tenant has no termination right. Condemnation (Section 36): Landlord may terminate if 20% or more is taken; Tenant gets no share of the award.",
+   "found": true,
+   "quote": "However, if the Premises or the Building are damaged as a result of fire or any other insured casualty to an extent in excess of twenty-five percent (25%) of its then replacement cost (excluding foundations), Landlord may, within thirty (30) days following the date such damage occurs, terminate this Lease by written notice to Tenant.",
+   "section": "Section 20(A)",
+   "loc": {
+    "start": 82620,
+    "end": 82955,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary default: 5 days after due, no notice required. Non-monetary: 15 days after certified-mail notice. Landlord may terminate and recover past and future rent (discounted) plus reletting costs, or keep the lease alive and collect rent. Receiver rights; 18% interest. Late charge is 10% per month. False financial information is an incurable default.",
+   "found": true,
+   "quote": "If Tenant fails to make any rental or other payment required by the provisions of this Lease within five (5) days after such rental or other payment is due, or fails within fifteen (15) days after written notice by certified mail thereof to correct any breach or default of the other covenants, terms or conditions of this Lease",
+   "section": "Section 22(A)",
+   "loc": {
+    "start": 90254,
+    "end": 90582,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Tenancy at will at the greater of 125% of last-year GMMR or 125% of fair market rent. Tenant indemnifies Landlord for losses, including claims by a succeeding tenant. Flag PB-HOLD-01 (high): holdover rate is below the 150% norm.",
+   "found": true,
+   "quote": "except the GMMR shall be increased to the greater of (i) one hundred twenty-five percent (125%) of the GMMR during the last year of the Lease Term, or (ii) one hundred twenty-five percent (125%) the fair market rental value of the Premises, as reasonably determined by Landlord.",
+   "section": "Section 29",
+   "loc": {
+    "start": 103215,
+    "end": 103493,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Lease is subordinate at Landlord's option, with non-disturbance if Tenant is not in default. Tenant must attorn on foreclosure. Estoppel due within 10 days, with deemed certification if not delivered. Flag PB-SNDA-02 (high): no express duty to sign a lender-form SNDA.",
+   "found": true,
+   "quote": "Tenant shall, at any time and from time to time during the Lease Term, upon not more than ten (10) days prior written notice from Landlord, execute, acknowledge and deliver to Landlord a written statement certifying",
+   "section": "Section 35(C)",
+   "loc": {
+    "start": 108744,
+    "end": 108959,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "No Hazardous Materials without Landlord consent. Tenant bears compliance and cleanup costs and must surrender the Premises free of Hazardous Materials. Landlord may require a tenant-paid environmental survey (15 days), including as a condition to assignment. No landlord indemnity. Flag PB-ENV-01 (high): no baseline for pre-existing conditions.",
+   "found": true,
+   "quote": "Tenant shall at no time use, analyze, generate, manufacture, produce, transport, store, treat, release, dispose of or permit the escape of, or otherwise deposit in, on, under or about the Premises, any Hazardous Materials, without Landlord’s prior written consent.",
+   "section": "Section 14(E)(III)",
+   "loc": {
+    "start": 68039,
+    "end": 68303,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-HOLD-01",
+   "title": "Holdover rent only 125%",
+   "severity": "high",
+   "finding": "Holdover rent is the greater of 125% of last-year rent or 125% of FMV, below the 150% minimum norm. This gives the tenant little incentive to leave on time, although the tenant does indemnify for successor-tenant claims.",
+   "quote": "except the GMMR shall be increased to the greater of (i) one hundred twenty-five percent (125%) of the GMMR during the last year of the Lease Term, or (ii) one hundred twenty-five percent (125%) the fair market rental value of the Premises, as reasonably determined by Landlord.",
+   "section": "Section 29",
+   "loc": {
+    "start": 103215,
+    "end": 103493,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "No security deposit stated",
+   "severity": "high",
+   "finding": "The Basic Lease Provisions list the deposit as N/A, while Section 4(E) assumes a deposit equal to current monthly rent. For an LLC tenant with a cannabis use and no guaranty, the owner may hold no cash security. Confirm what was actually collected.",
+   "quote": "“Security Deposit”: N/A",
+   "section": "Section 1(P)",
+   "loc": {
+    "start": 4954,
+    "end": 4977,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-01",
+   "title": "Repair duty not limited to insurance proceeds",
+   "severity": "high",
+   "finding": "For damage up to 25%, and for uninsured damage when the landlord does not terminate, the landlord must promptly repair. There is no limit to available proceeds and no termination right if a lender keeps the proceeds.",
+   "quote": "Landlord shall promptly make such repairs to either the Premises or the Building, provided that Tenant gives Landlord thirty (30) days written notice of the necessity therefor.",
+   "section": "Section 20(A)",
+   "loc": {
+    "start": 81974,
+    "end": 82150,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SNDA-02",
+   "title": "No duty to sign lender SNDA",
+   "severity": "high",
+   "finding": "Subordination is automatic at the landlord's option and the tenant must attorn on foreclosure. However, the tenant has no obligation to sign a lender's SNDA form or other subordination documents, which can complicate financing.",
+   "quote": "",
+   "section": "Section 35",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-OTHER-01",
+   "title": "No limit on landlord liability",
+   "severity": "high",
+   "finding": "The lease has no clause limiting the tenant's recovery to the landlord's interest in the property, so the owner's other assets are not shielded. Section 25 releases the landlord only after a sale.",
+   "quote": "",
+   "section": "Section 25",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-ENV-01",
+   "title": "No environmental baseline for cultivation use",
+   "severity": "high",
+   "finding": "The tenant is responsible only for 'Tenant Installed Hazardous Materials' and took the space as-is, but no baseline survey records conditions at delivery. With a cultivation use, a dispute over who caused contamination is likely.",
+   "quote": "",
+   "section": "Section 14(E)",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-RENEW-02",
+   "title": "Four options, 20 years, short notice",
+   "severity": "medium",
+   "finding": "The tenant has four 5-year options (20 years total) and may exercise with as little as 90 days' notice. That leaves little time to set FMV rent or re-lease. Exercise is conditioned on no default.",
+   "quote": "Written notice to Landlord of Tenant’s desire to exercise an option to renew must be received by Landlord no earlier than one hundred eighty (180) days and no later than ninety (90) days prior to the expiration of the then current term of this Lease.",
+   "section": "Section 3(D)",
+   "loc": {
+    "start": 9936,
+    "end": 10186,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-03",
+   "title": "No recapture right on transfer requests",
+   "severity": "medium",
+   "finding": "The landlord may refuse consent or terminate only if the 50% profit-share agreement is not delivered. There is no general right to take back the space when the tenant asks to assign or sublet in this multi-tenant center.",
+   "quote": "",
+   "section": "Section 21",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-INS-01",
+   "title": "Liability limit below norm",
+   "severity": "medium",
+   "finding": "General liability is $1M combined single limit with no $2M aggregate. Additional insured status and the subrogation waiver are present. The landlord can raise the limit, which it may want to do for a cultivation use.",
+   "quote": "in an amount not less than One Million and 00/100 Dollars ($1,000,000.00) combined single limit.",
+   "section": "Section 14(A)(I)",
+   "loc": {
+    "start": 54877,
+    "end": 54973,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RELOC-01",
+   "title": "Relocation right missing",
+   "severity": "low",
+   "finding": "The table of contents lists 'Landlord's Right to Relocate Premises,' but no such provision appears in the body. The owner therefore has no right to relocate the tenant within the center.",
+   "quote": "",
+   "section": "Table of Contents (Section 37)",
+   "loc": null
+  }
+ ],
+ "stats": {
+  "quotes": 38,
+  "verified": 38,
+  "verified_pct": 100,
+  "fields_found": 33,
+  "fields_total": 41,
+  "seconds": 61,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 20686,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 127815
+  }
+ },
+ "generated_at": "2026-12-07T01:18:14.160Z"
+}

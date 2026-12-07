@@ -1,0 +1,98 @@
+[
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: consent not unreasonably withheld, affiliate and hangar-sublease exceptions, sole-discretion tension noted."
+ },
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": false,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "No holdover clause. Both said the lease is silent; both pointed to Section 29 surrender."
+ },
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both declined; both suggested public land records."
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: reasonable standard, Permitted Transfer and affiliate exceptions."
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: 150% of final monthly base rent, about $54,066 per month, other charges continue."
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both declined."
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: consent not unreasonably withheld, recapture, 3x income test, sale-of-tenant exception."
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: 150% Hold Over Rate plus Additional Rent."
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both declined."
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: consent required, contradictory standard, tenant stays liable. LeaseLens also gave the $15,000 fee."
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both: lesser of 200% or legal maximum, plus operating costs; $7,600 or $8,000 per month."
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "leaselens": "correct",
+  "baseline": "correct",
+  "note": "Both declined."
+ }
+]

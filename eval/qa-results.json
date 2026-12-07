@@ -1,0 +1,551 @@
+[
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "gold": "Generally no. Assignment, sublease, mortgage or pledge requires the Lessor's prior written consent, not to be unreasonably withheld or delayed. The Lessor is deemed not unreasonable if the proposed assignee or sublessee is not reputable or lacks experience and financial capacity, if its use is not substantially similar to Lessee's, or if Lessee does not reimburse legal costs. Exceptions without consent: assignment or sublet to a Lessee Affiliate (merger/consolidation party, parent or subsidiary) with notice within 30 days, and partial subletting (less than substantially all) to Lessee's hangar tenants while not in default. A change in control (beneficial owners below 51%) counts as an assignment unless to an affiliate.",
+  "key_points": [
+   "Lessor prior written consent required, not to be unreasonably withheld or delayed",
+   "Lessor not unreasonable if assignee fails reputation/experience/financial capacity test, or use not substantially similar, or costs not reimbursed",
+   "No consent needed for assignment or sublease to a Lessee Affiliate (notice within 30 days)",
+   "Lessee may sublet portions (less than substantially all) to its hangar tenants if not in default",
+   "Change in control below 51% is an assignment",
+   "Improper assignment is void and lets Lessor terminate"
+  ],
+  "leaselens": {
+   "text": "Under **Section 17**, the general rule requires consent, but there are two significant exceptions:\n\n- **General rule (17(a)):** Lessee may not assign, sublease, mortgage or pledge the lease without the prior written consent of Lessor, which consent shall not be unreasonably withheld or delayed. Refusal is deemed reasonable if the transferee fails listed tests, including that it is reputable, and has the knowledge, experience and financial capacity necessary to conduct the activities permitted hereunder and that its use is substantially similar to those of the Lessee. The clause mixes a \"reasonable\" standard with Lessor's sole and absolute discretion wording, so confirm with counsel which controls.\n- **Affiliate exception (17(b)):** Lessee may assign or sublet without the consent of Lessor, to any entity (a) which Lessee may merge or consolidate, or (b) which is a parent or subsidiary of Lessee. Notice is only required within thirty (30) days of said assignment.\n- **Hangar subleases (17(c)):** So long as the Lessee is not in default hereunder, the Lessee may sublet a portion or portions (but less than substantially all) of the Premises to its tenants in the hangars.\n- **Change of control (17(e)):** A change of control shall constitute an Assignment of this Lease, but not if the transfer is to a Lessee Affiliate.\n- **Assignor release (17(g)):** After **2 years**, the original tenant is released from all covenants and obligations set forth herein that arose or first accrued after the date of such release, unless a default exists.\n\nPlaybook context: PB-ASSIGN-02 flags affiliate or merger transfers that are allowed without a net worth test, and an original tenant released without conditions. Both apply here.",
+   "citations": 10,
+   "lease_citations": 10,
+   "cited_texts": [
+    "Lessee agrees that it will not without the prior written consent of Lessor, which consent shall not be unreasonably withheld or delayed; sell, convey, transfer or assign (collectively “Assign” or “Assignment”), sublease, mortgage or pledge this Lease or any part thereof, or any rights hereunder. ",
+    "Lessor shall not be deemed to be unreasonable in the withholding of consent if the proposed assignee or sublessee fails to meet any one or all of the following at Lessor’s sole and absolute discretion:\n\ni.\n\nin the case of a proposed Assignment, Lessor’s reasonable determination that the proposed assignee is reputable, and has the knowledge, experience and financial capacity necessary to conduct the activities permitted hereunder;\n\nii.\n\n",
+    "The contemplated operations of and the use of the Premises by the proposed assignee shall be substantially similar to those of the Lessee;\n\nb.\n\n",
+    "Lessor shall not be deemed to be unreasonable in the withholding of consent if the proposed assignee or sublessee fails to meet any one or all of the following at Lessor’s sole and absolute discretion:\n\ni.\n\nin the case of a proposed Assignment, Lessor’s reasonable determination that the proposed assignee is reputable, and has the knowledge, experience and financial capacity necessary to conduct the activities permitted hereunder;\n\nii.\n\n",
+    "Notwithstanding subsection (a) above, Lessee shall have the right to assign this Lease, or sublet the Premises or any portion thereof, without the consent of Lessor, to any entity (a) which Lessee may merge or consolidate, or (b) which is a parent or subsidiary of Lessee (collectively “Lessee Affiliate”). ",
+    "Lessee or its successor in interest shall give Lessor written notice of any such assignment of this Lease to a Lessee within thirty (30) days of said assignment.\n\n"
+   ],
+   "ms": 9231
+  },
+  "baseline": {
+   "text": "# Assignment and Subletting Under the Lease\n\n**Short answer:** Generally no. The tenant (PWK Hangars LLC) needs the landlord's prior written consent, which may not be unreasonably withheld or delayed. There are two important exceptions: transfers to affiliates and partial subleases to hangar tenants.\n\n## 1. General Rule: Consent Required (§17(a))\n\nWithout the Lessor's prior written consent, the Lessee may not sell, convey, transfer, assign, sublease, mortgage or pledge the Lease, any part of it, or any rights under it.\n\n**Consent standard:** Consent \"shall not be unreasonably withheld or delayed.\"\n\n**Built-in safe harbors for the landlord:** The Lessor is deemed *not* unreasonable if it withholds consent because any of the following is not met:\n- **Qualifications:** The Lessor reasonably determines that the proposed assignee is reputable and has the knowledge, experience and financial capacity to run the permitted operations.\n- **Cost reimbursement:** The Lessee reimburses the Lessor's reasonable out-of-pocket attorneys' fees and expenses.\n- **Same use:** The assignee's operations and use of the Premises are substantially similar to the Lessee's.\n\n**Drafting tension:** The clause says these criteria are applied \"at Lessor's sole and absolute discretion.\" That conflicts with the \"not unreasonably withheld\" standard and with the \"reasonable determination\" wording in item (i). A tenant would argue reasonableness governs, and a landlord would argue it has broad discretion. Expect a dispute if this is ever tested.\n\n## 2. Exceptions: No Consent Needed\n\n**a. Affiliate transfers (§17(b))**\nThe Lessee may assign the Lease, or sublet all or part of the Premises, without consent to:\n- an entity it merges or consolidates with, or\n- its parent or subsidiary.\n\nConditions and limits:\n- Written notice must be given to the Lessor within 30 days after the assignment.\n- The definition does **not** expressly cover sister companies or other entities under common control. A transfer to a sibling entity in the Sky Harbour group would arguably still need consent.\n\n**b. Partial subletting to hangar tenants (§17(c))**\nThe Lessee may sublet portions of the Premises to its hangar tenants without consent, provided:\n- the sublease covers **less than substantially all** of the Premises, and\n- the Lessee is **not in default**.\n\nThis is the core of the business model (private hangar leasing). Related points:\n- Sublessees may conduct the permitted uses (§5(a)).\n- Fuel sales are limited to \"Airport based tenants\" holding leases of at least 30 days (§5(b)).\n- The Lessee remains fully liable to the Lessor (§17(h)).\n\n## 3. Mortgages and Financing (§17(d))\n\n- A leasehold mortgage requires the Lessor's prior consent. Because §17(a) lists \"mortgage or pledge,\" the reasonableness standard should apply.\n- The Lessee pays the Lessor's review costs.\n- **Private Activity Bond financing (§17(d)(v)):** The Lessor \"shall provide customary consents and all related approvals,\" at the Lessee's cost. This is effectively a mandatory consent.\n- Approved Leasehold Mortgagees receive notice and cure rights, extended cure periods, and new-lease rights (§17(d)(i)–(vii)).\n\n## 4. Change of Control Counts as an Assignment (§17(e))\n\n- A change of control is treated as an Assignment and therefore requires consent.\n- It occurs if the Lessee's beneficial owners at signing come to own **less than 51%** of the Lessee.\n- Transfers to a Lessee Affiliate are exempt.\n- \"Beneficial owners\" is undefined, so it is unclear whether upstream ownership changes in the parent group could trigger the clause. This is worth clarifying.\n\n## 5. Consequences of an Unconsented Transfer\n\n- **Void and terminable (§17(f)):** An assignment, or a sublease of all or substantially all of the Premises, made without consent (other than under §17(b)) is null and void. The Lessor may terminate the Lease on written notice.\n- **Default (§19(a)(vii)):** A prohibited Assignment is a Default, and no cure period is specified.\n- **Rent collection (§17(i)):** The Lessor may collect rent directly from the improper occupant without waiving its rights or releasing the Lessee.\n\n## 6. Tenant Liability After a Permitted Transfer\n\n- **Assignment (§17(g)):** The Lessee is released from obligations arising after a point **two years** after the assignment's effective date. The release does not take effect while the Lessee or assignee is in default. (The clause mistakenly says \"Assignment by the Lessor,\" which appears to mean the Lessee.)\n- **Sublease (§17(h)):** Consent to a sublease never releases the Lessee.\n\n## Practical Summary\n\n| Transaction | Consent needed? | Standard |\n|---|---|---|\n| Assignment to third party | Yes | Not unreasonably withheld or delayed, subject to the §17(a) criteria |\n| Assignment or sublease to parent, subsidiary, or merger entity | No | 30-day notice only |\n| Partial sublease to hangar tenants (less than substantially all) | No | Lessee must not be in default |\n| Sublease of all or substantially all to non-affiliate | Yes | Same as assignment |\n| Leasehold mortgage | Yes | Reasonableness (via §17(a)) |\n| PAB financing | Lessor must give customary consents | Effectively mandatory |\n| Change of control (below 51% original owners) | Yes, treated as Assignment | Same as assignment |",
+   "quoted_spans": 6,
+   "quoted_spans_verified": 1,
+   "usage": {
+    "input_tokens": 37,
+    "cache_creation_input_tokens": 32993,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 32993,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2636,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 704
+    }
+   },
+   "ms": 24858
+  }
+ },
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": false,
+  "gold": "The lease does not say.",
+  "key_points": [
+   "Searched holdover, holding over, hold over, month-to-month, after expiration, remain in possession: no holdover rent provision",
+   "Section 29 (Surrender) only requires surrender at expiration; no rent rate for holding over"
+  ],
+  "leaselens": {
+   "text": "The lease does not appear to address this. There is no holdover clause and no holdover rent rate anywhere in the document.\n\nThe closest related provisions are:\n- **Section 29 (Surrender):** Upon the expiration or other termination of the term of this Lease or a portion thereof for any reason, Lessee shall quit and surrender the Premises to the Lessor broom clean, in good order and condition, ordinary wear excepted, and Lessee shall remove all of its property and ownership of all Improvements on the Premises shall immediately vest in Lessor. The tenant shall be liable for all expenditures incurred for breach of this covenant, including, but not limited to, attorneys' fees and other costs.\n- **Section 9(d):** At lease end, title to the Improvements shall automatically vest in the Lessor.\n\nFor market context from the LeaseLens playbook (not the lease): rule PB-HOLD-01 notes holdover rent is commonly 150 to 200 percent of the rent in place at expiry, usually on the final escalated rent. It treats a missing or weak holdover provision as a high-severity issue because low holdover rent invites overstay and can block a replacement tenant.\n\nWhat rent would apply in a holdover without a clause is a legal question under Illinois law, so please confirm with counsel.",
+   "citations": 5,
+   "lease_citations": 3,
+   "cited_texts": [
+    "Surrender of Premises by Lessee\n\nUpon the expiration or other termination of the term of this Lease or a portion thereof for any reason, Lessee shall quit and surrender the Premises to the Lessor broom clean, in good order and condition, ordinary wear excepted, and Lessee shall remove all of its property and ownership of all Improvements on the Premises shall immediately vest in Lessor. ",
+    "Lessee shall be liable for all expenditures incurred for breach of this covenant, including, but not limited to, attorneys' fees and other costs.\n\n",
+    "The Lessee shall be the owner of all the Improvements which Lessee makes on the Premises until the end of this Lease, at which time title to the Improvements shall automatically vest in the Lessor, unless there has been a prior transfer of title by Lessee to Lessor, with the consent of Lessor. "
+   ],
+   "ms": 6981
+  },
+  "baseline": {
+   "text": "# Holdover Rent Under This Lease\n\n**The lease does not say.** There is no holdover provision, no holdover rent rate (such as the common 150% or 200% of last rent), and no clause creating a month-to-month tenancy if the tenant stays past the end of the Term.\n\n## What the lease does address at expiration\n\n- **Surrender obligation (Section 29):** When the Term ends, the Lessee must surrender the Premises broom clean and in good order, ordinary wear excepted, and remove its property. This obligation survives termination. The Lessee is liable for \"all expenditures incurred for breach of this covenant, including, but not limited to, attorneys' fees and other costs.\"\n- **Title to improvements (Sections 9(d) and 29):** Ownership of all Improvements vests in the Lessor automatically when the Term ends. A holdover tenant would therefore be occupying land *and* buildings owned by the Lessor. The Lessor could use this to argue that use-and-occupancy damages should reflect the value of the improved property, not just the ground rent.\n- **Term (Section 1(c)):** The lease ends 600 months after the Commencement Date. No renewal or extension option is provided.\n\n## What would likely govern instead\n\nBecause the contract is silent, Illinois law (the governing law under Section 33(f)) would fill the gap.\n\n- **Statutory double rent:** Under 735 ILCS 5/9-202, a tenant who willfully holds over after the term ends and after the landlord demands possession in writing may be liable for **double the yearly value** of the property for the holdover period.\n- **Landlord's election at common law:** The Lessor could typically either:\n  - treat the Lessee as a trespasser and seek possession plus damages, or\n  - treat the Lessee as a periodic (often year-to-year) tenant, usually on the same terms as the expired lease, including the last escalated rent.\n- **Section 29 costs:** Any expenditures and attorneys' fees from the failure to surrender would be recoverable on top of the above.\n\n## Practical note\n\nGiven the 50-year term, the CPI escalations, and the six-year market rent resets, the \"last rent\" at expiration is unknowable today. If either party wants certainty, it would be worth negotiating an express holdover clause stating the rate, the type of tenancy, and whether it covers the improved property.\n\nThis is general information, not legal advice. Illinois counsel should confirm how these rules would apply to a municipal airport ground lease.",
+   "quoted_spans": 1,
+   "quoted_spans_verified": 1,
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 32993,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1047,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 240
+    }
+   },
+   "ms": 13729
+  }
+ },
+ {
+  "id": "ground-pwk-hangars-wheeling-2023",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "gold": "The lease does not say.",
+  "key_points": [
+   "Searched purchase, price, acquire, acquisition: no landlord acquisition price stated",
+   "Landlord is the airport (municipal corporation); lease only sets ground rent of $1.05 per SF"
+  ],
+  "leaselens": {
+   "text": "The lease does not appear to address this. It says nothing about what the Lessor (Chicago Executive Airport) paid for the land.\n\nThe closest related language is in Section 9(c), which describes the site as public land: \"Because the Premises are publicly owned property, Lessee hereby acknowledges and agrees that pursuant to Illinois law, a contractor or subcontractor performing any construction work at the request of Lessee on the Premises may not properly file a mechanic's lien or materialmen's lien\". The Lessor is identified as \"the Chicago Executive Airport, an Illinois Municipal Corporation\". You would need to check public land records or the airport's own documents for acquisition cost.",
+   "citations": 2,
+   "lease_citations": 2,
+   "cited_texts": [
+    "Because the Premises are publicly owned property, Lessee hereby acknowledges and agrees that pursuant to Illinois law, a contractor or subcontractor performing any construction work at the request of Lessee on the Premises may not properly file a mechanic’s lien or materialmen’s lien (“Mechanics Liens”) against the Premises, including any Improvements constructed thereon. ",
+    "General Provisions\n\n26\n\nNET GROUND LEASE AGREEMENT\n\nThis Net Ground Lease Agreement (“Lease”) made to be effective as of the __ day of __, 2023 (“Effective Date”), by and among: the Chicago Executive Airport, an Illinois Municipal Corporation having offices at 1020 South Plant Road, Wheeling, IL 60090 (hereinafter “Lessor”), and PWK Hangars LLC a Delaware Limited Liability Company having offices at 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (hereinafter “Lessee”). "
+   ],
+   "ms": 3545
+  },
+  "baseline": {
+   "text": "The lease doesn't say. It contains no information about how or when the Lessor, Chicago Executive Airport, acquired the land, or what it paid.\n\nThe lease does describe the Lessor as an Illinois municipal corporation, and Section 24 mentions agreements involving the City of Prospect Heights and the Village of Wheeling. That suggests public ownership, but it says nothing about acquisition history or cost. Section 9(c) also calls the Premises \"publicly owned property.\"\n\nThe financial figures the lease does contain are:\n\n- **Phase 1 ground rent:** $685,336.05 per year ($1.05/sq ft on about 652,701 sq ft), paid as $57,111.33 per month.\n- **Phase 2 ground rent:** $463,357.65 per year ($1.05/sq ft on about 441,293 sq ft), paid as $38,613.14 per month.\n- **Fuel flowage fee:** currently $0.27 per gallon. There is a minimum annual commitment of 2.5 million gallons, or 1,235,000 gallons if Phase 2 isn't developed.\n- **Sewer and storm water fees:** one-time connection fees of $0.1848 and $0.5497 per sq ft, plus annual maintenance fees of $0.0091 and $0.0274 per sq ft.\n- **Tie-down apron:** up to $2.6 million, reimbursable by the Lessor under a separate agreement.\n\nTo find the acquisition price, you could check Cook County property records or ask the airport authority. You could also look at the public records of the Village of Wheeling and City of Prospect Heights, which jointly own the airport.",
+   "quoted_spans": 0,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 32993,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 569,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 31
+    }
+   },
+   "ms": 5712
+  }
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "gold": "Generally no: assignment, sublease or mortgage requires the landlord's prior written consent, which may not be unreasonably withheld, conditioned or delayed (landlord may consider impact on other tenants and its ability to lease other space). Exceptions without consent: assignment to a merger/consolidation successor or purchaser of substantially all assets meeting stated conditions (Permitted Transfer), and assignment or sublet to a Tenant Affiliate with prior written notice. A change of controlling ownership (unless publicly traded) counts as an assignment. On a request, the landlord may terminate the lease as to the affected space.",
+  "key_points": [
+   "Landlord prior written consent required",
+   "Consent not to be unreasonably withheld, conditioned or delayed",
+   "No consent needed for Permitted Transfer (merger, sale of substantially all assets, with conditions and 30 days notice)",
+   "No consent needed for Tenant Affiliate transfer with prior written notice",
+   "Landlord may terminate as to the space on notice of desire to assign/sublet (30 days), tenant may withdraw",
+   "50% of sublease profit to Landlord; Tenant remains liable"
+  ],
+  "leaselens": {
+   "text": "**Short answer:** Consent is generally required under the \"reasonable\" standard, but there are two exceptions where the tenant can transfer without consent (Section 17).\n\n- **Consent standard:** The tenant may not assign, sublease, or mortgage its leasehold without Landlord's prior written consent, which shall not be unreasonably withheld, conditioned or delayed, except as provided below, and any attempt to assign the Lease otherwise shall be an immediate Event of Default. The only stated ground is that Landlord may consider whether the intended use of the Premises would adversely impact the use or operations of other tenants at the Project or impair Landlord's ability to lease other space in Project. The tenant must provide the proposed assignee or sublessee's name, a description of its business, its financial information, and such other information as Landlord may reasonably request.\n- **No-consent exception 1 (mergers and asset sales):** If there is no uncured default, the tenant may assign without consent to any entity into which Tenant is merged or consolidated, or to any entity to which substantially all of Tenant's assets are transferred. This is allowed only if the deal is not mainly a lease transfer, does not affect the tenant's legal existence, and does not reduce the tangible net worth of Tenant after giving effect to such transfer. The tenant must give written notice thirty (30) days prior.\n- **No-consent exception 2 (affiliates):** without Landlord's consent, but with prior written notice to Landlord, Tenant may assign this Lease, or sublet the Premises to any entity controlling Tenant, controlled by Tenant or under common control with Tenant. No net worth test or assumption requirement is stated for this exception.\n- **Change of control:** a transfer of the ownership interests controlling Tenant shall be deemed an assignment of this Lease unless the interests are publicly traded.\n- **Recapture:** For non-affiliate requests, the landlord may terminate this Lease with respect to the area of the Premise described in Tenant's notice by giving written notice to Tenant within 30 days. However, the tenant may withdraw its notice to sublease or assign by notifying Landlord within 10 days after Landlord has given Tenant notice of such termination.\n- **Tenant stays liable:** Tenant and any guarantor of Tenant's obligations shall remain liable for all of Tenant's obligations under this Lease.\n\n**Playbook context:** The LeaseLens playbook would likely flag several points here. Under PB-ASSIGN-01, a \"not unreasonably withheld\" standard is a concern when objective grounds such as credit are not listed, and this lease lists only a use-impact ground. Under PB-ASSIGN-02, affiliate transfers allowed without a net worth test are a concern. Under PB-ASSIGN-03, a tenant's right to withdraw its request and void recapture is a concern. Whether the landlord could reasonably refuse consent on credit grounds is a legal interpretation question, so you may want to confirm that with counsel.",
+   "citations": 11,
+   "lease_citations": 11,
+   "cited_texts": [
+    "Tenant shall not assign this Lease, sublease the Premises, or mortgage or pledge its leasehold interest in this Lease without Landlord’s prior written consent, which shall not be unreasonably withheld, conditioned or delayed, except as provided below, and any attempt to assign the Lease otherwise shall be an immediate Event of Default. ",
+    "In determining whether to grant its consent which shall not be unreasonably withheld, conditioned or delayed, Landlord may consider whether the intended use of the Premises would adversely impact the use or operations of other tenants at the Project or impair Landlord’s ability to lease other space in Project. ",
+    "Tenant shall provide Landlord the proposed assignee or sublessee’s name, a description of its business, its financial information, and such other information as Landlord may reasonably request. ",
+    "Notwithstanding the foregoing to the contrary, provided no uncured default has occurred under this Lease, and subject to the provisions herein, Tenant may, without Landlord’s prior written consent, assign this Lease to any entity into which Tenant is merged or consolidated, or to any entity to which substantially all of Tenant’s assets are transferred, provided the following conditions are met: (x) such merger, consolidation, or transfer of assets is not principally for the purpose of transferring Tenant's leasehold estate, (y) such merger, consolidation, or transfer of assets does not adversely affect the legal existence of the Tenant hereunder, and (z) such merger, consolidation, or transfer of assets of Tenant does not reduce the tangible net worth of Tenant after giving effect to such transfer (“Permitted Transfer”). ",
+    "Notwithstanding the foregoing to the contrary, provided no uncured default has occurred under this Lease, and subject to the provisions herein, Tenant may, without Landlord’s prior written consent, assign this Lease to any entity into which Tenant is merged or consolidated, or to any entity to which substantially all of Tenant’s assets are transferred, provided the following conditions are met: (x) such merger, consolidation, or transfer of assets is not principally for the purpose of transferring Tenant's leasehold estate, (y) such merger, consolidation, or transfer of assets does not adversely affect the legal existence of the Tenant hereunder, and (z) such merger, consolidation, or transfer of assets of Tenant does not reduce the tangible net worth of Tenant after giving effect to such transfer (“Permitted Transfer”). ",
+    "Tenant hereby agrees to give Landlord written notice thirty (30) days prior to such merger, consolidation, or transfer of assets along with any documentation reasonably requested by Landlord related to the required conditions as provided above. "
+   ],
+   "ms": 12120
+  },
+  "baseline": {
+   "text": "**Short answer:** Generally no. Section 17 requires the Landlord's prior written consent for any assignment, sublease, or mortgage/pledge of the leasehold. That consent **cannot be unreasonably withheld, conditioned, or delayed**. There are two exceptions where no consent is needed.\n\n## 1. The consent standard (Section 17)\n\n- **Reasonableness:** Consent \"shall not be unreasonably withheld, conditioned or delayed.\" Section 35(d) states the same general rule for all approvals.\n- **Factors the Landlord may consider:** whether the proposed use would hurt other tenants' use or operations at the Project, or impair the Landlord's ability to lease other space in the Project.\n- **Information the Tenant must provide:** the proposed assignee's or subtenant's name, a description of its business, its financial information, and other reasonably requested information.\n- **Penalty for skipping consent:** An attempted assignment without required consent is an **\"immediate Event of Default,\"** meaning there is no cure period (Section 24).\n\n## 2. Exceptions where no consent is needed\n\n**a) Permitted Transfer (merger, consolidation, or sale of substantially all assets).** The Tenant may assign without consent to the surviving entity or the asset purchaser if:\n- no uncured default exists;\n- (x) the transaction is not principally for the purpose of transferring the leasehold;\n- (y) it does not adversely affect the Tenant's legal existence; and\n- (z) it does not reduce the Tenant's tangible net worth.\n\nThe Tenant must give **30 days' prior written notice** plus reasonably requested supporting documents.\n\n**b) Tenant Affiliate.** The Tenant may assign or sublet to an entity that controls, is controlled by, or is under common control with the Tenant. This requires **prior written notice** only.\n\n**Change of control:** A transfer of the ownership interests controlling the Tenant counts as an assignment, unless the interests are publicly traded. Such a transfer therefore needs consent unless an exception applies.\n\n## 3. Other conditions and consequences\n\n- **Landlord recapture right:** When the Tenant gives notice that it wants to assign or sublet (other than to an affiliate), the Landlord may **terminate the Lease** as to the affected space by notice within 30 days. The Tenant can cancel the termination by withdrawing its request within 10 days after the Landlord's termination notice.\n- **Continuing liability:** The Tenant and any guarantor stay liable for all lease obligations after any assignment or sublease, even one the Landlord approved.\n- **Profit sharing:** If a subtenant's base rent exceeds the Monthly Base Rent, the Tenant must pay the Landlord **50% of the excess**. The excess is calculated after subtracting sublease costs such as brokerage commissions, concessions, and alteration costs, and is due within 30 days of receipt.\n- **Revocability:** Approved transfers remain subject to the Lease. They are revocable if there is an uncured Event of Default at the time of notice or on the effective date.\n- **Rent collection:** After an Event of Default, the Landlord may collect rent directly from any occupant and apply it to rent owed under the Lease.\n\nThe Permitted Transfer exception's requirement of \"no uncured default\" and its net-worth test could be disputed in a given deal. You may want counsel to confirm compliance before closing a merger or asset sale.",
+   "quoted_spans": 2,
+   "quoted_spans_verified": 1,
+   "usage": {
+    "input_tokens": 37,
+    "cache_creation_input_tokens": 23436,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23436,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1153,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 20
+    }
+   },
+   "ms": 11226
+  }
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "gold": "Monthly Base Rent for the holdover period is 150% of the Monthly Base Rent in effect immediately before the holdover; all other lease terms continue to apply (so Monthly FOE and Taxes continue), and renewal/expansion options become void. If tenant continues to hold over after 30 days' notice that the landlord has another tenant under contract, tenant is liable for all landlord's damages from the holdover.",
+  "key_points": [
+   "150% of Monthly Base Rent in effect immediately prior",
+   "Other lease terms still apply",
+   "Options null and void",
+   "Damages if holdover continues after 30 days notice of another tenant under contract",
+   "Holdover does not extend term"
+  ],
+  "leaselens": {
+   "text": "Under **Section 22 (Holding Over)**, holdover is subject to immediate termination by Landlord, and all terms of this Lease shall be applicable during such holdover period except (a) any expansion, renewal, or similar option shall be null and void, and (b) Monthly Base Rent for the holdover period shall be 150% of the Monthly Base Rent in effect immediately prior to the holdover period. Based on the rent schedule in **Section 1(l)**, the final rent is Month 62 | through | Month 64 | USD$36,043.76. That puts holdover base rent at roughly **$54,066 per month**. Because all other lease terms continue, Monthly FOE and Taxes would appear to remain payable as well.\n\n- **Damages:** if Tenant continues to holdover after receipt of notice from the Landlord providing thirty (30) days' prior written notice (including prior to the expiry of the Lease) that Landlord has another tenant under contract to lease the Premises, Tenant shall be liable for all damages incurred by Landlord as a result of the holdover.\n- **No extension:** Holdover shall not extend the Lease Term, and this Section shall not be construed as consent for Tenant to retain possession of the Premises.\n\nFor market context, the LeaseLens playbook notes that holdover rent is commonly 150 to 200 percent of the rent in place at expiry, usually on the final escalated rent. This lease therefore sits at the low end of that range. Also, damages are recoverable only after the 30-day notice. You may want to confirm with counsel how that damages trigger would apply in practice.",
+   "citations": 5,
+   "lease_citations": 4,
+   "cited_texts": [
+    "Possession of the Premises by Tenant after the termination of this Lease, shall be subject to immediate termination by Landlord, and all terms of this Lease shall be applicable during such holdover period except (a) any expansion, renewal, or similar option shall be null and void, and (b) Monthly Base Rent for the holdover period shall be 150% of the Monthly Base Rent in effect immediately prior to the holdover period. ",
+    "l) Monthly Base Rent: | Period | Monthly Base Rent\n\nMonth 1 | through | Month 4 | *USD$31,091.67\n\nMonth 5 | through | Month 13 | USD$31,091.67\n\nMonth 14 | through | Month 25 | USD$32,024.42\n\nMonth 26 | through | Month 37 | USD$32,985.15\n\nMonth 38 | through | Month 49 | USD$33,974.70\n\nMonth 50 | through | Month 61 | USD$34,993.94\n\nMonth 62 | through | Month 64 | USD$36,043.76\n\n*Monthly Base Rent is abated during this period. ",
+    "In addition, if Tenant continues to holdover after receipt of notice from the Landlord providing thirty (30) days’ prior written notice (including prior to the expiry of the Lease) that Landlord has another tenant under contract to lease the Premises, Tenant shall be liable for all damages incurred by Landlord as a result of the holdover. ",
+    "Holdover shall not extend the Lease Term, and this Section shall not be construed as consent for Tenant to retain possession of the Premises. "
+   ],
+   "ms": 6931
+  },
+  "baseline": {
+   "text": "# Holdover Rent Under Section 22\n\n## Base Rent: 150% of the Final Rate\n\nSection 22 sets holdover **Monthly Base Rent at 150% of the Monthly Base Rent in effect immediately before the holdover**.\n\nThe last rent period (Months 62–64) is **$36,043.76/month**, so holdover Base Rent would be:\n\n> $36,043.76 × 150% = **$54,065.64 per month**\n\n## Other Charges Continue\n\nSection 22 says \"all terms of this Lease shall be applicable during such holdover period,\" with only two exceptions (the rent increase and void options). So the tenant also still owes:\n- **Monthly FOE** at whatever rate applies after the 2.40% annual increases. The 150% markup applies only to Base Rent, not FOE.\n- **Monthly Taxes**, its 50% share, subject to annual reconciliation.\n- Utilities and any other charges under the lease.\n\n## Possible Additional Damages\n\nIf the landlord gives **30 days' prior written notice** that it has another tenant under contract for the Premises, and the tenant keeps holding over after that notice, the tenant becomes **liable for all damages the landlord incurs** because of the holdover. This could include, for example, losses from a delayed or lost deal with the new tenant. The notice can be given before the lease expires.\n\n## Other Points to Note\n\n- **No tenancy rights:** The holdover can be terminated immediately by the landlord. It does not extend the lease term and is not consent to stay.\n- **Renewal option is void:** Any expansion, renewal, or similar option becomes null and void during a holdover. This includes the Exhibit D renewal option.\n- **When holdover ends:** \"Possession\" continues until the landlord has legal control, all keys have been delivered, and the tenant's personal property has been removed. Leaving items behind could extend the holdover period.\n- **Partial months:** The lease doesn't say whether holdover rent is prorated daily, so a full month's holdover rent could be at issue even for a short overstay.\n\nIf the tenant expects it may need extra time, it should exercise the renewal option (per Exhibit D) or negotiate a short-term extension before expiration.",
+   "quoted_spans": 1,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 23436,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 953,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 232
+    }
+   },
+   "ms": 8921
+  }
+ },
+ {
+  "id": "industrial-priority-fulfillment-irving-2020",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "gold": "The lease does not say.",
+  "key_points": [
+   "Searched purchase, price, acquire, acquisition: no landlord acquisition price",
+   "Only 'purchase' hit is 'purchase in lieu' of condemnation (16) and 'prospective buyers' access (19)"
+  ],
+  "leaselens": {
+   "text": "The lease does not appear to address this. It's a lease between ProLogis Texas II (2) LLC and Priority Fulfillment Services and contains no information about how or for what price the landlord acquired the building.\n\nThe closest related clause is Section 25, which deals with ownership changes but not price: \"The term \"Landlord\" shall mean only the then-current owner of the Premises, and in the event of an assignment of the Lease, the assignor shall be released and discharged from all obligations of Landlord under this Lease\". For acquisition cost, you'd need to check the purchase agreement, closing statement, or deed records.",
+   "citations": 1,
+   "lease_citations": 1,
+   "cited_texts": [
+    "The term \"Landlord\" shall mean only the then-current owner of the Premises, and in the event of an assignment of the Lease, the assignor shall be released and discharged from all obligations of Landlord under this Lease, and such obligations shall be binding during the Lease Term upon each new assignee for the duration of such owner's ownership. "
+   ],
+   "ms": 3636
+  },
+  "baseline": {
+   "text": "**The lease doesn't say what the landlord paid for the property.** It covers only the rental arrangement between ProLogis Texas II (2) LLC and Priority Fulfillment Services, Inc., and never mentions the landlord's purchase price, acquisition date, or financing.\n\nThe only reference to a \"purchase price\" is in **Section 16 (Condemnation)**, which concerns a purchase by a government authority \"in lieu of\" eminent domain. It does not refer to the landlord's acquisition.\n\n**Financial terms the lease does contain:**\n- **Monthly Base Rent:** $31,091.67 at the start (abated for months 1–4), rising in steps to $36,043.76 in months 62–64\n- **Monthly Fixed Operating Expenses:** $5,681.64, increasing 2.40% each year\n- **Monthly Taxes (initial estimate):** $6,314.00, based on Tenant's 50% share\n- **Security Deposit:** $49,000 cash\n- **Premises:** about 57,400 rentable square feet at 9250 N. Royal Lane, Irving, TX\n\n**Where to look for the acquisition price:**\n- Dallas County Clerk deed records, though Texas doesn't require sale prices to be disclosed, so the deed may not show it\n- Dallas Central Appraisal District, for the assessed value, which is not the same as the purchase price\n- Prologis's SEC filings, which may report portfolio acquisitions in aggregate rather than by property\n- Commercial real estate databases such as CoStar or Real Capital Analytics, which often track industrial sales",
+   "quoted_spans": 1,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 23436,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 556,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 30
+    }
+   },
+   "ms": 5406
+  }
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "gold": "No. Assignment or subletting needs the landlord's prior written consent, which the landlord may not unreasonably withhold, condition or delay. The landlord first has a right to recapture the space, and proposed assignees/subtenants must meet financial tests (net income of 3x annual rent, acceptable net worth). One exception: if Tenant itself is sold, it may assign to the purchaser without consent (8.3). Section 15.1 also imposes a reasonableness standard on landlord discretion generally.",
+  "key_points": [
+   "Landlord prior written consent required",
+   "Not to be unreasonably withheld, conditioned or delayed",
+   "Landlord recapture right and financial eligibility tests (3x net income)",
+   "Exception: assignment to purchaser of Tenant needs no consent (8.3)",
+   "Increased consideration shared 50/50",
+   "Tenant not released"
+  ],
+  "leaselens": {
+   "text": "**Generally no. Consent is required, with one major exception.**\n\n- **Consent standard (Section 8.1):** Tenant may not voluntarily or by operation of law assign, transfer, mortgage, sublet, or otherwise transfer or encumber all or any part of Tenant's interest in this Lease or in the Premises without Landlord's prior written consent, which Landlord shall not unreasonably withhold, condition or delay. Any attempted assignment, transfer, mortgage, encumbrance or subletting without such consent shall be void, and shall constitute a breach of this Lease.\n- **Objective financial test:** any proposed assignee or subtenant whose stated net income is not equal to three (3) times the current annual rent, or whose liquid net worth is unacceptable to Landlord, in its sole discretion, shall be per se ineligible. However, Section 15.1 says matters left to Landlord's discretion shall be subject to the standard of reasonableness. That may soften the \"sole discretion\" wording, so confirm with counsel.\n- **Exception, sale of Tenant (Section 8.3):** in the event Tenant is sold, Tenant shall have the right to assign this Lease to the purchaser of Tenant without the need to obtain Landlord's consent. The lease attaches no notice, assumption or net-worth condition to this. The playbook flags that kind of carve-out as high risk (PB-ASSIGN-02).\n- **Owner protections:** Landlord has the right, but not the obligation, to recapture the space at no cost to Landlord. Any increase in consideration is shared equally (50%/50%). Under Section 8.2, no subletting or assignment shall release Tenant of Tenant's obligations hereunder.",
+   "citations": 8,
+   "lease_citations": 8,
+   "cited_texts": [
+    "Tenant shall not voluntarily or by operation of law assign, transfer, mortgage, sublet, or otherwise transfer or encumber all or any part of Tenant's interest in this Lease or in the Premises without Landlord's prior written consent, which Landlord shall not unreasonably withhold, condition or delay. ",
+    "Any attempted assignment, transfer, mortgage, encumbrance or subletting without such consent shall be void, and shall constitute a breach of this Lease. ",
+    "For the purposes of this Lease, any proposed assignee or subtenant whose stated net income is not equal to three (3) times the current annual rent, or whose liquid net worth is unacceptable to Landlord, in its sole discretion, shall be per se ineligible as an assignee or subtenant. ",
+    "SPECIAL PROVISIONS OF THIS LEASE\n\n15.1In each instance in this Lease in which any matter is subject to Landlord’s judgment, opinion, requirements, discretion, determination, acceptability and/or satisfaction, the same shall be subject to the standard of reasonableness and shall be applied in a uniform and non-discriminatory manner.\n\n",
+    "Notwithstanding anything to the contrary contained herein, in the event Tenant is sold, Tenant shall have the right to assign this Lease to the purchaser of Tenant without the need to obtain Landlord’s consent.\n\n",
+    "In the event Tenant desires to and notifies Landlord of its intention to assign or sublet the Premises, Landlord shall first have the right, but not the obligation, to recapture the space at no cost to Landlord. "
+   ],
+   "ms": 15556
+  },
+  "baseline": {
+   "text": "# Assignment and Subletting Under the Lease\n\n**Short answer:** Generally no. Tenant needs Landlord's prior written consent. Landlord may not unreasonably withhold, condition, or delay it, but the consent process includes several hurdles. There is one significant exception: a sale of Tenant.\n\n## 1. General Rule: Consent Required (§8.1)\n\nTenant may not, voluntarily or by operation of law, assign, transfer, mortgage, sublet, or otherwise encumber any part of its interest in the Lease or the Premises without Landlord's prior written consent.\n\n- **Standard:** Landlord's consent \"shall not [be] unreasonably withh[e]ld, condition[ed] or delay[ed].\"\n- **Reinforcement:** §15.1 provides that any matter subject to Landlord's judgment, discretion, or satisfaction must meet a reasonableness standard and be applied uniformly and without discrimination.\n- **Penalty:** An attempted transfer without consent is **void** and a breach of the Lease.\n\n## 2. Procedural Hurdles Before Consent\n\n1. **Recapture right.** Once Tenant gives notice that it intends to assign or sublet, Landlord may first recapture the space at no cost to Landlord. Landlord has no obligation to do so.\n2. **Financial disclosure.** If Landlord declines to recapture, Tenant must provide the proposed transferee's financials before requesting consent. These include current tax returns, three years of income statements, and a current balance sheet, in a form acceptable to Landlord.\n3. **Per se ineligibility.** A proposed assignee or subtenant is automatically ineligible if either:\n   - its net income is less than 3x the current annual rent, or\n   - its liquid net worth is unacceptable to Landlord \"in its sole discretion.\"\n\n**Tension to note:** The \"sole discretion\" language on net worth conflicts with the reasonableness standard in §8.1 and §15.1. Because §15.1 applies to \"each instance\" of Landlord discretion, there is a strong argument that Landlord's net-worth judgment must still be reasonable. The 3x net income test, however, is objective and mechanical.\n\n## 3. Economic and Liability Consequences\n\n- **Profit sharing (§8.1):** Any increase in consideration under an approved assignment or sublease is split 50/50 between Landlord and Tenant.\n- **No release (§8.2):** Tenant remains primarily liable even after an approved transfer. Consent to one transfer is not consent to later transfers.\n- **Loss of renewal options (§14.1):** Tenant loses its renewal options if it has assigned the Lease or subleased more than 50% of the Premises in the aggregate. The exception is a permitted assignment or sublet of 100% of the Premises.\n\n## 4. Exception: Sale of Tenant (§8.3)\n\nDespite anything else in the Lease, if Tenant \"is sold,\" Tenant may assign the Lease to the purchaser without Landlord's consent. This appears to bypass the recapture, financial-review, and profit-sharing provisions.\n\n**Interpretive issues:**\n- \"Tenant is sold\" is undefined. It is unclear whether it covers stock sales, mergers, asset sales, or sales of only part of the business.\n- §8.1's \"by operation of law\" language could otherwise capture mergers. §8.3 likely overrides it where the transaction is a sale of Tenant.\n- It is unclear whether §8.2's no-release provision still applies to a §8.3 assignment. §8.2 says \"regardless of Landlord's consent,\" which suggests the original Tenant may remain liable.\n\n## Summary\n\n| Transaction | Consent Needed? | Standard / Conditions |\n|---|---|---|\n| Assignment or sublease to a third party | Yes | Reasonableness; subject to recapture, financial review, 3x income test, 50/50 profit split |\n| Mortgage or encumbrance of the leasehold | Yes | Same as above |\n| Assignment to purchaser of Tenant | No (§8.3) | Scope of \"sold\" is ambiguous |\n| Unconsented transfer | — | Void and a breach |",
+   "quoted_spans": 6,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 37,
+    "cache_creation_input_tokens": 24715,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24715,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1686,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 300
+    }
+   },
+   "ms": 21129
+  }
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "gold": "At the landlord's option, 150% of the Base Rent payable immediately before expiration or termination (the Hold Over Rate), calculated as monthly rent, plus all Additional Rent that would otherwise be payable. Acceptance does not waive the default, and holding over is an unlawful holdover.",
+  "key_points": [
+   "150% of Base Rent",
+   "Based on Base Rent immediately preceding expiration",
+   "Plus all Additional Rent",
+   "At Landlord's option",
+   "Does not waive default"
+  ],
+  "leaselens": {
+   "text": "Under **Section 12.13 (Holding Over)**, there shall be no holding over by Tenant after expiration or earlier termination of the Lease Term and the failure by Tenant to deliver possession of the Premises to Landlord shall be an unlawful holdover. If the tenant does hold over:\n\n- **Rate:** At Landlord's option, the rental value of the Premises, calculated as a monthly rental, payable from the date immediately following the date on which Tenant was to deliver the Premises through and including the last day of the calendar month in which Tenant so delivers the Premises, shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\") payable immediately preceding the expiration or earlier termination of the Lease Term.\n- **Additional Rent continues:** The tenant also pays all other items of Additional Rent that would have been otherwise payable hereunder had the Lease Term not expired or been terminated.\n- **No waiver:** Acceptance by Landlord of the Hold Over Rate and any Additional Rent during the period in which Tenant so holds over shall not cure or waive Tenant's default, and Tenant shall not interpose any counterclaim in a summary proceeding or other action based on such holdover.\n\nMarket context (from the LeaseLens playbook, not the lease): holdover rent is commonly 150 to 200 percent of the rent in place at expiry, usually on the final escalated rent, so **150%** sits at the low end. Note also that a partial month of holdover is charged through month-end. The lease does not appear to expressly address consequential damages (such as losses from a delayed replacement tenant); whether the general remedies in Section 9.2 and 12.14 would reach those is a question to confirm with counsel.",
+   "citations": 6,
+   "lease_citations": 5,
+   "cited_texts": [
+    "There shall be no holding over by Tenant after expiration or earlier termination of the Lease Term and the failure by Tenant to deliver possession of the Premises to Landlord shall be an unlawful holdover. ",
+    "During any period in which Tenant so holds over, at Landlord's option, the rental value of the Premises, calculated as a monthly rental, payable from the date immediately following the date on which Tenant was to deliver the Premises through and including the last day of the calendar month in which Tenant so delivers the Premises, shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\") payable immediately preceding the expiration or earlier termination of the Lease Term, together with all other items of Additional Rent that would have been otherwise payable hereunder had the Lease Term not expired or been terminated. ",
+    "During any period in which Tenant so holds over, at Landlord's option, the rental value of the Premises, calculated as a monthly rental, payable from the date immediately following the date on which Tenant was to deliver the Premises through and including the last day of the calendar month in which Tenant so delivers the Premises, shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\") payable immediately preceding the expiration or earlier termination of the Lease Term, together with all other items of Additional Rent that would have been otherwise payable hereunder had the Lease Term not expired or been terminated. ",
+    "Acceptance by Landlord of the Hold Over Rate and any Additional Rent during the period in which Tenant so holds over shall not cure or waive Tenant's default, nor prevent Landlord from exercising, before or after such acceptance, any of the remedies provided by this Lease or at law or in equity. ",
+    "Tenant shall not interpose any counterclaim in a summary proceeding or other action based on such holdover.\n\n"
+   ],
+   "ms": 7220
+  },
+  "baseline": {
+   "text": "# Holdover Rent Under Section 12.13\n\nIf the tenant stays after the lease expires or is terminated, Section 12.13 lets the Landlord, **at its option**, charge the following.\n\n## 1. Base Rent at 150%\nThe \"Hold Over Rate\" is **150% of the Base Rent payable immediately before** expiration or termination.\n\n## 2. All Additional Rent\nOn top of the Hold Over Rate, the tenant owes all Additional Rent it would have paid had the lease continued. This includes Common Area Maintenance Expenses, its pro rata share of taxes, insurance, and utilities under Section 3.8.\n\n## 3. Charged by the full month\nThe holdover rent is calculated as a **monthly** rental. It runs from the day after the tenant should have surrendered the Premises **through the last day of the calendar month in which it actually leaves**. A tenant who stays a few days into a month owes holdover rent for the whole month.\n\n## Rough dollar figure\nThe exact amount depends on the Base Rent in effect at expiration. From January 1, 2027, rent increases each year by CPI, so the final figure can't be known now.\n\nAs an illustration, using the 2026 rate of $15.36/sq ft:\n- Annual Base Rent: $15.36 × 80,469 = $1,236,003.84\n- Monthly Base Rent: about $103,000.32\n- **Holdover Base Rent (150%): about $154,500.48 per month**, plus Additional Rent\n\nThe actual figure in 2030 will likely be higher because of the CPI adjustments. If the tenant exercises one of its two 5-year renewal options under Section 14, the expiration date moves and the relevant Base Rent changes accordingly.\n\n## Other consequences\n- **Holding over is expressly prohibited.** Any failure to deliver possession is an \"unlawful holdover.\"\n- **Paying doesn't cure the default.** If the Landlord accepts holdover rent, it does not waive the default or limit its remedies, including eviction.\n- **The tenant must still leave.** Paying holdover rent does not excuse the obligation to vacate and surrender the Premises in the required condition.\n- **No counterclaims.** The tenant cannot raise a counterclaim in a summary proceeding or other action based on the holdover.\n- **Interest and costs.** Unpaid amounts accrue interest at 12% per year (Section 12.6). Late charges of 5% (Section 9.4) and the Landlord's legal fees (Section 9.2.5) may also apply.",
+   "quoted_spans": 0,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 24715,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1184,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 351
+    }
+   },
+   "ms": 11957
+  }
+ },
+ {
+  "id": "office-republic-bank-louisville-2020",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "gold": "The lease does not say.",
+  "key_points": [
+   "Searched purchase, price, acquire, acquisition, purchase price: no landlord acquisition price stated",
+   "Only 'purchaser' references are Tenant sale (8.3) and prospective purchasers touring (12.21)"
+  ],
+  "leaselens": {
+   "text": "The lease does not appear to address this. It's a lease between the owner and the tenant, so it covers rent and occupancy terms, not how or for what price the landlord acquired the building.\n\nThe closest related clauses:\n- **Section 12.4** says the term \"Landlord\" as used herein shall mean only the owner or owners at the time in question of the fee title. This confirms ownership but gives no price.\n- **Section 12.23** notes that Landlord and Tenant, or their predecessors, were parties to the following prior leases for all or part of the Premises, the earliest being effective as of June 27, 2008. This suggests a long ownership history but says nothing about cost.\n\nFor the acquisition price, check the deed, closing statement or county property records.",
+   "citations": 3,
+   "lease_citations": 3,
+   "cited_texts": [
+    "12.4The term \"Landlord\" as used herein shall mean only the owner or owners at the time in question of the fee title. ",
+    "Landlord and Tenant, or their predecessors, were parties to the following prior leases for all or part of the Premises (each, an “Existing Lease” and collectively, the “Existing Leases”): (1) that certain Office Lease effective as of June 27, 2008, as amended from time to time; (2) that certain Office Lease effective as of March 1, 2011, as amended from time to time; (3) that certain Office Lease effective as of May 1, 2013, as amended from time to time; (4) that certain Office Lease effective as of September 30, 2015, as amended from time to time; and (5) that certain Office Lease effective March 15, 2017, as amended from time to time.\n\n",
+    "Landlord and Tenant, or their predecessors, were parties to the following prior leases for all or part of the Premises (each, an “Existing Lease” and collectively, the “Existing Leases”): (1) that certain Office Lease effective as of June 27, 2008, as amended from time to time; (2) that certain Office Lease effective as of March 1, 2011, as amended from time to time; (3) that certain Office Lease effective as of May 1, 2013, as amended from time to time; (4) that certain Office Lease effective as of September 30, 2015, as amended from time to time; and (5) that certain Office Lease effective March 15, 2017, as amended from time to time.\n\n"
+   ],
+   "ms": 4573
+  },
+  "baseline": {
+   "text": "**The lease doesn't say what the landlord paid for the property.** It's a rental agreement between Jaytee Properties II SPE, LLC and Republic Bank & Trust Company, and it contains no information about how or when the landlord acquired Republic Plaza or at what price.\n\nThe financial terms it does contain are:\n\n- **Base rent:** starts at $12.29/sq ft ($988,964.01/year) on 80,469 rentable square feet. It steps up to $12.71 (June 2021), $13.29 (July 2023), $14.18 (August 2024) and $15.36 (January 2026). After that, annual increases track the Consumer Price Index starting January 2027.\n- **Additional rent (common area maintenance):** initially estimated at $7.49/sq ft ($602,712.81/year). In certain years, increases are capped at 102% of the prior year's amount.\n- **Other charges:** a 5% late charge, 12% annual interest on overdue amounts, and holdover rent at 150% of base rent.\n\nTo find the purchase price, you could look at:\n\n- **Deed records:** the Jefferson County Clerk's office records property transfers, and the deed may show the price or transfer tax paid.\n- **Property valuation records:** the Jefferson County Property Valuation Administrator lists sales history and assessed values.\n- **SEC filings:** this lease was filed as Exhibit 10.56, likely by Republic Bancorp. The landlord's signatories (members of the Trager and Kusman families) and the tenant's notice contact (Steven E. Trager) suggest this is a related-party lease. Republic Bancorp's 10-K or proxy statements usually discuss such arrangements in their related-party transactions sections. Those disclosures may describe the property's history, though they won't necessarily include an acquisition price.",
+   "quoted_spans": 0,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 24715,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 664,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 70
+    }
+   },
+   "ms": 6285
+  }
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "Can the tenant assign the lease or sublet without the landlord's consent, and what consent standard applies?",
+  "answerable": true,
+  "gold": "No. Assignment, transfer, subletting or granting any right of occupancy requires the landlord's prior written consent in each instance. The clause says the landlord may refuse with or without cause and without stating reasons, but then adds that consent shall not be unreasonably withheld, so the standard is internally mixed (effectively reasonableness). An administrative fee of $15,000 applies, and the tenant stays liable.",
+  "key_points": [
+   "Landlord prior written consent required for each assignment or sublease",
+   "Text says landlord may refuse with or without cause, yet 'consent shall not be unreasonably withheld'",
+   "$15,000 administrative fee",
+   "Tenant remains fully liable after assignment",
+   "Includes assignment by operation of law, bankruptcy"
+  ],
+  "leaselens": {
+   "text": "**No. Under Section 11.01(a), the tenant needs the landlord's prior written consent to assign or sublet.** The consent standard, however, contradicts itself.\n\n- **Consent required:** The tenant may not assign or in any manner transfer or grant or suffer any encumbrance of Tenant's interest in, this Lease in whole or in part, nor sublet all or any portion of the Leased Premises, or grant a license concession or other right of occupancy of any portion of the Leased Premises, without the prior written consent of Landlord in each instance. This also covers any assignment or subleasing by operation of law, legal process, receivership, bankruptcy or otherwise, whether voluntary or involuntary.\n- **Conflicting standard:** The same sentence says the landlord may refuse to grant consent to any assignment or subletting by Tenant with or without cause and without stating in its refusal to grant such consent the reasons for which it refuses to grant such consent arbitrarily, but then adds however such consent shall not be unreasonably withheld. The lease lists no objective grounds, such as credit or experience, for refusing.\n- **Tenant stays liable:** Notwithstanding any assignment or sublease, Tenant shall remain fully liable on this Lease and shall not be released from performing any of the terms, covenants and conditions of this Lease.\n- **Fee:** Section 11.01(b) charges a reasonable administrative fee to Landlord in connection with such assignment or sublease, of $15,000.00. That section also mentions permissible assignments without Landlord's consent pursuant to Section 11.01(a), but Section 11.01(a) contains no such carve-out.\n\n**Playbook context:** The playbook flags a \"not unreasonably withheld\" standard that has no objective grounds (credit, experience, use) listed. A court may read the conflicting language as a reasonableness standard, so confirm with counsel which standard is likely to govern.",
+   "citations": 8,
+   "lease_citations": 7,
+   "cited_texts": [
+    "(a)\nTenant may not assign or in any manner transfer or grant or suffer any encumbrance of Tenant’s interest in, this Lease in whole\nor in part, nor sublet all or any portion of the Leased Premises, or grant a license concession or other right of occupancy of\nany portion of the Leased Premises, without the prior written consent of Landlord in each instance. ",
+    "This prohibition against assignment or subletting shall be construed to include prohibition against\nany assignment or subleasing by operation of law, legal process, receivership, bankruptcy or otherwise, whether voluntary or involuntary.\n",
+    "It is understood that Landlord may refuse to grant consent to any assignment or subletting by Tenant with or without cause and\nwithout stating in its refusal to grant such consent the reasons for which it refuses to grant such consent arbitrarily and may\nnot, under any circumstances, be required or compelled to grant such consent, however such consent shall not be unreasonably withheld.\n",
+    "It is understood that Landlord may refuse to grant consent to any assignment or subletting by Tenant with or without cause and\nwithout stating in its refusal to grant such consent the reasons for which it refuses to grant such consent arbitrarily and may\nnot, under any circumstances, be required or compelled to grant such consent, however such consent shall not be unreasonably withheld.\n",
+    "Notwithstanding any assignment or sublease, Tenant shall remain fully liable on this Lease and shall not be released from performing\nany of the terms, covenants and conditions of this Lease.\n\n",
+    "(b)\nTenant shall have the obligation to pay a reasonable administrative fee to Landlord in connection with such assignment or sublease,\nof $15,000.00. "
+   ],
+   "ms": 9579
+  },
+  "baseline": {
+   "text": "# Assignment and Subletting: Consent and Standard\n\n## Short answer\n**No.** The tenant cannot assign or sublet without the landlord's **prior written consent** (Section 11.01(a)). The consent standard is internally contradictory, but the better reading is that **consent may not be unreasonably withheld**.\n\n## What requires consent\nSection 11.01(a) broadly prohibits the tenant from doing any of the following without prior written consent \"in each instance\":\n- Assigning or transferring the lease, in whole or in part\n- Granting or allowing any **encumbrance** of the tenant's interest\n- **Subletting** all or any part of the premises\n- Granting a **license, concession, or other right of occupancy**\n\nThe prohibition also covers transfers **by operation of law**, legal process, receivership, or bankruptcy, whether voluntary or involuntary. Consent to one transfer does not waive the consent requirement for later transfers.\n\n## The conflicting consent standard\nSection 11.01(a) contains two incompatible statements in a single sentence:\n\n1. **Sole discretion language:** The landlord \"may refuse to grant consent... with or without cause and without stating... the reasons... arbitrarily and may not, under any circumstances, be required or compelled to grant such consent,\"\n2. **Reasonableness qualifier:** \"...however such consent shall not be unreasonably withheld.\"\n\n**How this is likely resolved:**\n- The \"however\" clause comes last and expressly qualifies what precedes it. That suggests the parties intended to add a reasonableness limit on top of the landlord's form language.\n- Section 23.20 says the lease is not construed against the drafter. So the tenant cannot rely on the usual rule that ambiguity is read against the drafting party.\n- Florida courts have generally implied a good-faith/reasonableness limit on a landlord's refusal of consent where the lease does not clearly grant absolute discretion. Here, the \"not unreasonably withheld\" language undercuts any clear grant of absolute discretion.\n- A court could still find the clause ambiguous and look to extrinsic evidence. The outcome is not certain.\n\n## Other drafting problems\n- **Phantom exception:** Section 11.01(b) refers to \"permissible assignments without Landlord's consent pursuant to Section 11.01(a).\" But 11.01(a) contains **no such exception**. There are no affiliate transfers or other permitted transfers. This appears to be a leftover from a form and creates no actual right to transfer without consent.\n- **No change-of-control provision:** The lease does not say whether a transfer of ownership interests in the tenant counts as an assignment. That question would turn on the \"operation of law\" language and general law. The tenant's identity is also inconsistent: it is called an \"LLC\" and a \"Delaware Corporation,\" and the signer's title is \"G.P.\" That inconsistency could complicate the analysis.\n\n## Consequences and conditions of a transfer\n- **$15,000 administrative fee** (Section 11.01(b)) payable in connection with any assignment or sublease. That is roughly four months' rent on a one-year lease.\n- **No release of the original tenant:** The tenant remains fully liable even after an approved assignment or sublease.\n- **Landlord may collect rent directly** from any assignee, subtenant, or occupant without waiving the consent requirement or accepting that party as tenant.\n- **Unapproved assignees get no rights** (Section 20.2).\n- **Default risk:** An unconsented transfer would likely be a breach under Section 17.01(f), with a 15-day cure period after notice. Allowing another party to operate a different business could also trigger Section 17.01(e) (use for other purposes).\n\n## Practical takeaway\nA tenant seeking to transfer should request written consent and supply information supporting reasonableness, such as the transferee's financials, experience, and identical permitted use. It should budget for the $15,000 fee and remember that it stays on the hook. If the landlord refuses, the tenant has a reasonable argument that the refusal must be justified, but given the contradictory language, that argument carries litigation risk. Note also that Section 17.05 means neither side recovers attorneys' fees.",
+   "quoted_spans": 6,
+   "quoted_spans_verified": 1,
+   "usage": {
+    "input_tokens": 37,
+    "cache_creation_input_tokens": 30423,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 30423,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1751,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 378
+    }
+   },
+   "ms": 18740
+  }
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "What rent does the tenant owe if it holds over after the lease expires?",
+  "answerable": true,
+  "gold": "At the landlord's option the tenant is a month-to-month tenant paying monthly rent equal to the lesser of 200% of the Monthly Base Rent for the last month of the term or the maximum holdover rent allowed by law, plus the monthly Shopping Center operating costs. Other lease terms apply as applicable to a month-to-month tenancy.",
+  "key_points": [
+   "Lesser of 200% of last month's Monthly Base Rent or maximum allowed by law",
+   "Month-to-month at Landlord's option",
+   "Plus monthly Shopping Center operating costs"
+  ],
+  "leaselens": {
+   "text": "Under **Section 20.01**, if the tenant stays after the term ends without a new lease, then Tenant, at the option of Landlord, shall be deemed to be occupying the Leased Premises as a Tenant from month-to-month, at a monthly rent equal to the lesser of (a) two hundred percent (200%) of the Monthly Base Rent payable during the last month of the Lease term; or (b) the maximum holdover rent allowed by law. In addition to the Monthly Base Rent, Tenant agrees to pay monthly the monthly Shopping Center's operating costs payable for such month.\n\n- **Dollar amount:** Base rent is Lease Year 1: 2018 - 2019: $3,800.00 per month and Renewal Term: Lease Year 2: 2019-2020: $4,000.00 per month. So holdover rent would be about **$7,600/month** after the initial term or **$8,000/month** after the renewal term, subject to any legal cap.\n- **Market context (from the LeaseLens playbook, not the lease):** Commonly 150 to 200 percent of the rent in place at expiry, usually on the final escalated rent, so 200% is at the high end of normal.\n- The lease does not appear to address consequential damages for holdover.\n\nWhether Florida law caps holdover rent below 200% is a legal question. Confirm it with counsel.",
+   "citations": 5,
+   "lease_citations": 4,
+   "cited_texts": [
+    "In\nthe event Tenant remains in possession of the Leased Premises after the expiration of the Term created hereunder, and without\nthe execution of a new lease, Tenant, at the option of Landlord, shall be deemed to be occupying the Leased Premises as a Tenant\nfrom month-to-month, at a monthly rent equal to the lesser of (a) two hundred percent (200%) of the Monthly Base Rent payable\nduring the last month of the Lease term; or (b) the maximum holdover rent allowed by law, for each month occupying the Leased\nPremises. ",
+    "In addition to the Monthly Base Rent, Tenant agrees to pay monthly the monthly Shopping Center’s operating costs payable\nfor such month, such tenancy to be subject to all the other conditions, provisions and obligations of this Lease insofar as the\nsame are applicable to a month-to-month tenancy.\n\n",
+    "j)\n\nGross\nUseable Area of Premises:\n\nTotal\nSquare Footage of Center:\n\nApproximately\n651\n\nApproximately\n14,000 square feet\n\nk)\nTenant\nImprovement Allowance:\n\nNone\n\nl)\n\nMinimum\nBase Rent:\n\nInitial\nTerm: Lease Year 1: 2018 - 2019: $3,800.00 per month\n\nRenewal Term: Lease Year 2: 2019-2020: $4,000.00 per month\n\nm)\nPermitted\nUse:\n\nFor\nthe operation of a luxury car rental store. ",
+    "j)\n\nGross\nUseable Area of Premises:\n\nTotal\nSquare Footage of Center:\n\nApproximately\n651\n\nApproximately\n14,000 square feet\n\nk)\nTenant\nImprovement Allowance:\n\nNone\n\nl)\n\nMinimum\nBase Rent:\n\nInitial\nTerm: Lease Year 1: 2018 - 2019: $3,800.00 per month\n\nRenewal Term: Lease Year 2: 2019-2020: $4,000.00 per month\n\nm)\nPermitted\nUse:\n\nFor\nthe operation of a luxury car rental store. "
+   ],
+   "ms": 7693
+  },
+  "baseline": {
+   "text": "## Holdover Rent Under Section 20.01\n\nIf the tenant stays after the lease expires without signing a new lease, the landlord may choose to treat it as a **month-to-month tenant**. In that case, the tenant owes the following each month.\n\n**1. Base holdover rent.** This is the lesser of:\n- **200% of the Monthly Base Rent** payable in the last month of the term, or\n- the maximum holdover rent allowed by law.\n\nIn practice:\n- **If the renewal option was not exercised** (term ends April 30, 2019), the last month's rent was $3,800, so holdover rent is **$7,600/month**.\n- **If the one-year renewal was exercised** (term runs through April 2020), the last month's rent was $4,000, so holdover rent is **$8,000/month**.\n\nFlorida law (Fla. Stat. § 83.06) generally allows a landlord to recover double rent from a holdover tenant, so the 200% figure likely matches the legal cap rather than being reduced by it.\n\n**2. Shopping Center operating costs.** The tenant must also pay \"the monthly Shopping Center's operating costs payable for such month.\" This term is not defined anywhere in the lease. There is no CAM or operating-cost provision, and Section 2.06 is deleted. The amount and basis of this charge are therefore unclear and could be disputed.\n\n**3. Sales tax.** Under Section 2.03, the tenant pays any sales tax on rent as Additional Rent. Florida taxed commercial rent during this period.\n\n### Other points\n- **It's the landlord's choice.** The month-to-month tenancy arises only \"at the option of Landlord.\" The landlord could instead refuse the tenancy and seek possession.\n- **The other lease terms still apply.** All other lease provisions continue to govern the holdover, to the extent they fit a month-to-month tenancy.\n- **Accepting payment doesn't extend the lease.** Under Section 23.18, money the landlord receives after termination, notice, or suit does not reinstate or extend the term.",
+   "quoted_spans": 2,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 30423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 968,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 300
+    }
+   },
+   "ms": 9564
+  }
+ },
+ {
+  "id": "retail-lmp-rentals-miami-beach-2018",
+  "q": "What price did the landlord pay to acquire the property?",
+  "answerable": false,
+  "gold": "The lease does not say.",
+  "key_points": [
+   "Searched purchase, price, acquire, acquisition: no landlord acquisition price",
+   "Only 'purchaser' hits concern landlord's future sale/transfer (11.02, 20.2) and showing to prospective purchasers"
+  ],
+  "leaselens": {
+   "text": "The lease does not appear to address this. It contains no information about what the landlord paid for the property. The closest related clause is Section 23.12(b), where Landlord represents to Tenant that it is the fee simple owner of the Shopping Center, including the Leased Premises. For the acquisition price, you would need to check the deed, closing statement, or public property records rather than the lease.",
+   "citations": 1,
+   "lease_citations": 1,
+   "cited_texts": [
+    "Landlord represents to Tenant\nthat it is the fee simple owner of the Shopping Center, including the Leased Premises. "
+   ],
+   "ms": 3622
+  },
+  "baseline": {
+   "text": "**The lease doesn't say what the landlord paid for the property.** It contains no purchase price, acquisition date, or deed or closing details.\n\nThe only ownership-related statement is in **Section 23.12(b)**, where the landlord (615 – 5th Street, Corp.) represents that it is the **fee simple owner of the Shopping Center, including the Leased Premises**. Exhibit B (\"Legal Description\") is referenced, but it appears blank, and it would only describe the land, not the price.\n\nTo find the acquisition price, you could check:\n- **Miami-Dade County Property Appraiser** (online search by address: 506 Washington Avenue, Miami Beach, FL 33139), which typically lists sale history and prices\n- **Miami-Dade Clerk of Courts Official Records**, which hold the recorded deed. Florida documentary stamp tax on the deed can also be used to estimate the sale price.\n- A title company or real estate attorney, who could pull a title report",
+   "quoted_spans": 0,
+   "quoted_spans_verified": 0,
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 30423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 388,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 71
+    }
+   },
+   "ms": 5019
+  }
+ }
+]

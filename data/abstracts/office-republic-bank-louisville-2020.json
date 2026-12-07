@@ -1,0 +1,699 @@
+{
+ "is_lease": true,
+ "property_type": "office",
+ "one_line": "10-year NNN office lease, 80,469 RSF over six floors, Republic Plaza, Louisville KY, $12.29/SF rising in steps to $15.36/SF (2026), then annual CPI",
+ "summary": "Tenant leases 80,469 RSF for 120 months from January 1, 2021, at $988,964.01 a year ($12.29/SF). Rent steps to $15.36/SF by January 1, 2026, then rises each year with CPI, with no floor or cap. Tenant also pays its pro rata share of taxes, insurance, CAM and utilities, plus a 10% admin fee, estimated at $7.49/SF. The biggest risks are a 102% CAM cap in odd lease years that covers taxes and insurance, a CAM-triggered walk-away right for either party, a sale-of-tenant assignment with no consent, no security deposit or guaranty, and two 5-year renewals priced only by CPI with no market reset.",
+ "metrics": {
+  "rentable_sf": 80469,
+  "term_months": 120,
+  "year1_base_rent_annual": 988964.01,
+  "year1_rent_psf_annual": 12.29,
+  "annual_escalation_pct": null,
+  "free_rent_months": 0,
+  "security_deposit_amount": null,
+  "renewal_option_count": 2,
+  "renewal_option_years_each": 5,
+  "has_early_termination": true,
+  "has_rofr_rofo": false,
+  "has_guaranty": false,
+  "expense_structure": "nnn",
+  "has_expense_cap": true,
+  "holdover_pct": 150
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "Jaytee Properties II SPE, LLC, 601 W. Market Street, Louisville, Kentucky 40202",
+   "found": true,
+   "quote": "This Master Office Lease (the “Lease”) is dated as of October 1, 2020, by and between Jaytee Properties II SPE, LLC, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called \"Landlord\"); and Republic Bank & Trust Company, a Kentucky banking corporation, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called “Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 45,
+    "end": 422,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "Republic Bank & Trust Company, a Kentucky banking corporation",
+   "found": true,
+   "quote": "This Master Office Lease (the “Lease”) is dated as of October 1, 2020, by and between Jaytee Properties II SPE, LLC, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called \"Landlord\"); and Republic Bank & Trust Company, a Kentucky banking corporation, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called “Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 45,
+    "end": 422,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Portions of floors 1 through 6 of Republic Plaza, 200 S. 7th Street, Louisville, Kentucky 40202 (floor plans in Exhibit A)",
+   "found": true,
+   "quote": "Landlord hereby leases to Tenant, and Tenant hereby leases from Landlord, certain portions of the building known as Republic Plaza, located at 200 S. 7th Street, Louisville, Kentucky 40202 (the “Building”), on certain land (the “Land”) upon all of the terms and conditions hereinafter set forth.",
+   "section": "Section 1",
+   "loc": {
+    "start": 445,
+    "end": 740,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "80,469 RSF: floor 1 13,403; floor 2 15,000; floor 3 7,235; floor 4 15,000; floor 5 14,831; floor 6 15,000. Building total RSF not stated, although it is the denominator of Tenant's pro rata share.",
+   "found": true,
+   "quote": "The Rentable Square Footage of the Premises is 80,469 (the “Square Footage”).",
+   "section": "Section 2",
+   "loc": {
+    "start": 2279,
+    "end": 2356,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "General office use only, and no other use. No illegal use, nuisance, or use that raises insurance premiums.",
+   "found": true,
+   "quote": "The Premises shall be used and occupied by Tenant solely for the purpose of general office use and for no other purpose whatsoever.",
+   "section": "Section 4.1",
+   "loc": {
+    "start": 12839,
+    "end": 12970,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "Dated as of October 1, 2020 (2020-10-01). Landlord signatures are dated 12/30/20. The Tenant signature date is blank.",
+   "found": true,
+   "quote": "This Master Office Lease (the “Lease”) is dated as of October 1, 2020, by and between Jaytee Properties II SPE, LLC, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called \"Landlord\"); and Republic Bank & Trust Company, a Kentucky banking corporation, having an address at 601 W. Market Street, Louisville, Kentucky 40202 (herein called “Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 45,
+    "end": 422,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "January 1, 2021 (2021-01-01), a fixed date. Tenant was already in possession and accepted the premises AS IS. The first monthly installment of base rent is due upon execution.",
+   "found": true,
+   "quote": "The Commencement Date shall be January 1, 2021.",
+   "section": "Section 2",
+   "loc": {
+    "start": 1797,
+    "end": 1844,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "120 months after the Commencement Date. The Exhibit B Declaration shows December 31, 2030 (2030-12-31).",
+   "found": true,
+   "quote": "The term of this Lease (the “Term”) shall commence on the Commencement Date (as hereinafter defined) and shall expire one hundred twenty (120) months thereafter unless otherwise extended or terminated in accordance with the terms hereof.",
+   "section": "Section 2; Exhibit B",
+   "loc": {
+    "start": 1559,
+    "end": 1796,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "120 months (10 years)",
+   "found": true,
+   "quote": "The term of this Lease (the “Term”) shall commence on the Commencement Date (as hereinafter defined) and shall expire one hundred twenty (120) months thereafter unless otherwise extended or terminated in accordance with the terms hereof.",
+   "section": "Section 2",
+   "loc": {
+    "start": 1559,
+    "end": 1796,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "Two 5-year options, for all or part of the premises. Written notice is due at least 180 days before expiration; time is of the essence. Conditions: no uncured default, no more than two defaults, and no assignment or sublet of over 50%. Renewal rent rises annually by CPI-U with no market reset, floor or cap. No abatement in renewals.",
+   "found": true,
+   "quote": "Provided Tenant is not in default under this Lease beyond any applicable cure period at the time the option may be exercised, Landlord grants Tenant the option to renew this Lease with respect to all or any portion of the Premises for two (2) additional terms of five (5) years each.",
+   "section": "Section 14.1; Section 14.2",
+   "loc": {
+    "start": 69676,
+    "end": 69959,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "If actual CAM rises over 5% a year for two consecutive Lease Years, the parties renegotiate in good faith. Without agreement by July 31, either party may terminate effective at Lease Year end, with no fee. Tenant loses the right if it does not start renegotiating by Feb 28 or within 30 days. Landlord also has casualty and lien termination rights.",
+   "found": true,
+   "quote": "If the parties cannot reach an agreement as to the terms of this Lease by July 31st of the then current Lease Year during which such renegotiation occurs, then either party has the right to terminate this Lease effective as of the end of the then current Lease Year.",
+   "section": "Section 3.8",
+   "loc": {
+    "start": 11073,
+    "end": 11339,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "$988,964.01 per year ($12.29/RSF x 80,469 RSF), payable as $82,413.67 per month in advance on the 1st of each month, without set-off.",
+   "found": true,
+   "quote": "The Annual Base Rent shall be payable in equal monthly installments of Eighty-Two Thousand Four Hundred Thirteen and 67/100 Dollars ($82,413.67) (the “Monthly Base Rent”).",
+   "section": "Section 3.1",
+   "loc": {
+    "start": 3193,
+    "end": 3364,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Fixed steps: 6/1/2021 $12.71/RSF ($1,022,760.99/yr computed); 7/1/2023 $13.29; 8/1/2024 $14.18; 1/1/2026 $15.36 ($1,236,003.84/yr computed). From 1/1/2027, annual CPI-U increases with no cap or floor; a flat or falling CPI gives no increase.",
+   "found": true,
+   "quote": "Beginning January 1, 2027 and each year thereafter , the Annual Base Rent shall be increased in the same amount of any increase in the Consumer Price Index during the preceding calendar year.",
+   "section": "Section 3.2",
+   "loc": {
+    "start": 4866,
+    "end": 5057,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "5% late charge on any overdue amount. Unpaid sums bear 12% per annum interest. $50 fee per returned check; after more than 3 returned checks in 12 months, payment by certified or bank check is required. Monetary default occurs 10 days after the due date.",
+   "found": true,
+   "quote": "Accordingly, if any installment of rent or any other sum due from Tenant shall not be received by Landlord or Landlord's designee when due, Tenant shall pay to Landlord a late charge equal to five (5%) percent of such overdue amount.",
+   "section": "Section 9.4; Section 12.6; Section 3.5",
+   "loc": {
+    "start": 41996,
+    "end": 42229,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Net lease (not labeled as such). Tenant pays base rent plus its pro rata share of taxes, insurance, CAM and utilities, plus a 10% administrative fee, as Additional Rent.",
+   "found": true,
+   "quote": "In addition to the Annual Base Rent, Tenant shall be responsible for the payment of Additional Rent (as defined below), including, but not limited to, Common Area Maintenance Expenses.",
+   "section": "Section 3.1; Section 3.8",
+   "loc": {
+    "start": 3425,
+    "end": 3609,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "Pro rata share (premises RSF / building RSF, building RSF not stated) of taxes, insurance, CAM, security, HVAC and elevator maintenance, equipment depreciation, unmetered utilities, interior maintenance, plus 10% admin fee. Estimated initial $602,712.81/yr ($7.49/RSF), paid monthly. Annual reconciliation. No gross-up or tenant audit right stated.",
+   "found": true,
+   "quote": "The estimated initial annual Additional Rent shall be Six Hundred Two Thousand Seven Hundred Twelve and 81/100 Dollars ($602,712.81), which shall be calculated by multiplying the Square Footage by $7.49 per square foot.",
+   "section": "Section 3.8; Section 3.9; Section 5.1",
+   "loc": {
+    "start": 8706,
+    "end": 8925,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "In Lease Years starting 1/1/2023 and every odd year, Tenant's CAM is capped at 102% of the prior year's amount. The cap covers all CAM, including taxes, insurance and utilities. Flag PB-OPEX-02 (high): cap below 3% and not limited to controllable costs. Separately billed electric, gas and water are excluded.",
+   "found": true,
+   "quote": "Notwithstanding anything herein to the contrary, Tenant’s liability for Common Area Maintenance Expenses for any Lease Year Subject to a CAM Cap, commencing with the second year of the Lease Term, shall not exceed 102% of the Common Area Maintenance Expenses owed by Tenant for the previous year (“CAM Cap”).",
+   "section": "Section 3.8; Section 3.9",
+   "loc": {
+    "start": 10010,
+    "end": 10318,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Tenant reimburses Landlord for all taxes, including real property taxes, as part of its pro rata CAM share under Section 3.8. Taxes fall within CAM and so are subject to the 102% CAM Cap in capped years.",
+   "found": true,
+   "quote": "Tenant shall reimburse Landlord for, and pay in accordance with Section 3.8 of this Lease, all taxes associated with or incurred in connection with the occupancy or use of the Premises, including but not limited to real property, sewer, use, occupancy, school or sewer taxes imposed, or by any imposition imposed by any Federal, City of Louisville, County of Jefferson and/or the State of Kentucky entity or agency.",
+   "section": "Section 7.2",
+   "loc": {
+    "start": 33757,
+    "end": 34172,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Tenant liability insurance of $2M per occurrence and $4M aggregate (umbrella allowed), naming Landlord as additional insured; certificates required. Mutual waiver of subrogation. Tenant pays Landlord's property insurance cost. Landlord may raise required limits up to 10% a year.",
+   "found": true,
+   "quote": "Such insurance shall be in an amount of not less than $2,000,000 Combined Single Limit per Occurrence and $4,000,000 Annual Aggregate.",
+   "section": "Section 6.2; Section 6.3; Section 6.4; Section 6.7",
+   "loc": {
+    "start": 27162,
+    "end": 27296,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant reimburses all HVAC, sewer, water, gas, electricity and other utilities through Section 3.8. Telephone and cable are billed directly to Tenant. Separately billed utilities are excluded from operating expenses. Landlord is liable for interruptions only for gross negligence lasting over 3 business days.",
+   "found": true,
+   "quote": "Tenant shall reimburse Landlord for, and pay in accordance with Section 3.8 of this Lease, all charges for HVAC, sewer, water, gas, electricity, or any other utility used or consumed in the Premises (except for telephone and cable which are charged and billed directly to Tenant), together with any taxes thereon.",
+   "section": "Section 7.1",
+   "loc": {
+    "start": 33128,
+    "end": 33441,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Landlord consent required, not to be unreasonably withheld. Landlord may recapture first. Assignee or subtenant needing net income below 3x annual rent is ineligible. Profit split 50%/50%. Tenant stays liable. Assignment to a purchaser of Tenant allowed without consent, with no net worth or assumption test. Flag PB-ASSIGN-02 (high).",
+   "found": true,
+   "quote": "Tenant shall not voluntarily or by operation of law assign, transfer, mortgage, sublet, or otherwise transfer or encumber all or any part of Tenant's interest in this Lease or in the Premises without Landlord's prior written consent, which Landlord shall not unreasonably withhold, condition or delay.",
+   "section": "Section 8.1",
+   "loc": {
+    "start": 34235,
+    "end": 34536,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No exclusive granted to Tenant and no radius restriction. Use is limited to general office use only. No illegal use, nuisance, waste, or use that raises insurance premiums.",
+   "found": true,
+   "quote": "The Premises shall be used and occupied by Tenant solely for the purpose of general office use and for no other purpose whatsoever.",
+   "section": "Section 4.1",
+   "loc": {
+    "start": 12839,
+    "end": 12970,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "No co-tenancy or go-dark right (office lease). Ceasing commercial use for more than 2 months is a material breach even if rent is paid. Vacating for 5 consecutive business days is a default (Section 9.1.1).",
+   "found": true,
+   "quote": "Tenant agrees and acknowledges that its abandonment or cessation of commercial use of the Premises for a successive period of more than two (2) months shall cause a diminution of value of the Premises, and same shall be a material breach hereof, notwithstanding the continued payment of rent.",
+   "section": "Section 4.4",
+   "loc": {
+    "start": 14183,
+    "end": 14475,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "No set number of spaces, ratio, or charges. Tenant's employees get only \"preferred status\" for availability in the Landlord-owned attached Parking Structure during the Term.",
+   "found": true,
+   "quote": "Landlord agrees that Tenant’s employees will be given preferred status in terms of availability of parking spots in the Parking Structure during the Term of this Lease.",
+   "section": "Section 15.2",
+   "loc": {
+    "start": 72360,
+    "end": 72528,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "No TI allowance or landlord work. Tenant is already in possession and accepts the Premises AS IS.",
+   "found": true,
+   "quote": "Tenant is currently in possession of the Premises and does hereby accept the Premises \"AS IS\" as the Premises exist and in their condition existing as of the date of the execution hereof",
+   "section": "Section 4.3",
+   "loc": {
+    "start": 13611,
+    "end": 13797,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Landlord maintains the interior of the Premises, the Building HVAC system, and fire doors and escapes, with costs reimbursed through CAM (Section 3.8). Roof and structure are not expressly allocated, and repair versus capital replacement is not defined. Flag PB-MAINT-01 (high).",
+   "found": true,
+   "quote": "Landlord is responsible for the proper condition, repair, and maintenance of the Building HVAC system and Tenant shall reimburse Landlord for such expenses in accordance with Section 3.8 of this Lease.",
+   "section": "Section 5.1",
+   "loc": {
+    "start": 17427,
+    "end": 17628,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Tenant must keep the interior in good repair, including replacements (Landlord performs interior maintenance at Tenant's cost via CAM). Tenant directly maintains and pays for the data room HVAC and fire suppression on floors 2 and 5, Tenant-installed generators, and the Building security and surveillance system.",
+   "found": true,
+   "quote": "Tenant shall, during the Term of this Lease, keep in good order, condition and repair, the interior of the Premises and every part thereof, (which shall include the providing of replacements where necessary).",
+   "section": "Section 5.1",
+   "loc": {
+    "start": 16508,
+    "end": 16716,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Consent (not unreasonably withheld) needed only for alterations of $100,000 or more. Landlord can require removal and restoration only for work over $100,000. Liens must be removed within 30 days of notice. Surrender broom clean, ordinary wear and tear excepted. Flag PB-ALT-01 (medium).",
+   "found": true,
+   "quote": "Tenant shall not, without Landlord's prior written consent, make any alterations, improvements, additions, or utility installations in, on or about the Premises, except for alterations less than $100,000 in cost.",
+   "section": "Section 5.4.1",
+   "loc": {
+    "start": 19547,
+    "end": 19759,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Casualty: rent abates until Landlord restores. Landlord may instead terminate by notice within the earlier of 90 days or 10 days after insurer claim confirmation. No tenant casualty termination right. Condemnation: Tenant may terminate if more than 10% is taken (notice within 10 days). Award goes to Landlord except trade fixtures. Flag PB-CAS-03 (low).",
+   "found": true,
+   "quote": "If the Premises are substantially damaged or rendered substantially unusable by fire or other casualty, then the rent shall be proportionately paid up to the time of the casualty and thenceforth shall cease until the date when the Premises shall have been repaired and restored by Landlord, subject to Landlord's right to elect not to restore the same",
+   "section": "Section 10.3",
+   "loc": {
+    "start": 48222,
+    "end": 48573,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary default: 10 days after due date, no notice needed. Non-monetary: 30 days after notice, extendable while diligently curing. Remedies include rent acceleration, termination with reletting damages, keeping the lease in force, 12% interest, 5% late charge, and legal fees.",
+   "found": true,
+   "quote": "The failure by Tenant to make any payment of rent, additional rent or any other payment required to be made by Tenant hereunder, as and when due, where such failure shall continue for a period of ten (10) days after such due date.",
+   "section": "Section 9.1.2",
+   "loc": {
+    "start": 36857,
+    "end": 37087,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Holdover is unlawful. At Landlord's option, rent is 150% of the Base Rent in effect at expiration plus all Additional Rent, charged monthly through the month possession is returned. Landlord keeps all other remedies.",
+   "found": true,
+   "quote": "shall be deemed to be equal to ONE HUNDRED FIFTY percent (150%) of the Base Rent (the \"Hold Over Rate\") payable immediately preceding the expiration or earlier termination of the Lease Term, together with all other items of Additional Rent that would have been otherwise payable hereunder had the Lease Term not expired or been terminated.",
+   "section": "Section 12.13",
+   "loc": {
+    "start": 58023,
+    "end": 58362,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Lease is automatically subordinate to current and future mortgages and ground leases. Non-disturbance applies while Tenant is not in default. Future mortgagees provide an attornment agreement. Tenant must sign within 10 days or Landlord acts as attorney-in-fact. Estoppel due within 10 days; failure to deliver counts as deemed certification (Section 12.2).",
+   "found": true,
+   "quote": "This Lease is expressly made subordinate to any ground lease, mortgage, deed of trust, or any other hypothecation for security now or hereafter placed upon the real property of which the Premises are a part and to any and all advances made on the security thereof and to all renewals, modifications, consolidations, replacements and extensions thereof.",
+   "section": "Section 12.20",
+   "loc": {
+    "start": 60916,
+    "end": 61268,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "Tenant may not use or release Hazardous Substances. Tenant handles cleanup and indemnifies for releases during the Term. Landlord gives no indemnity. Tenant is excused from pre-existing conditions, but no baseline survey defines them. Flag PB-ENV-01 (high).",
+   "found": true,
+   "quote": "Notwithstanding anything to the contrary above, Tenant shall not be responsible for any expense related to those environmental matters that existed prior to the execution of this Lease.",
+   "section": "Section 11.6",
+   "loc": {
+    "start": 53213,
+    "end": 53398,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-OPEX-02",
+   "title": "2% CAM cap covers taxes and insurance",
+   "severity": "high",
+   "finding": "In 2023 and every odd lease year after, tenant's CAM is capped at 102% of the prior year. CAM is defined to include taxes, insurance and utilities. The cap is below 3% and is not cumulative, so the owner absorbs increases in uncontrollable costs.",
+   "quote": "Notwithstanding anything herein to the contrary, Tenant’s liability for Common Area Maintenance Expenses for any Lease Year Subject to a CAM Cap, commencing with the second year of the Lease Term, shall not exceed 102% of the Common Area Maintenance Expenses owed by Tenant for the previous year (“CAM Cap”).",
+   "section": "Section 3.8",
+   "loc": {
+    "start": 10010,
+    "end": 10318,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TERMOPT-01",
+   "title": "CAM-triggered termination right with no fee",
+   "severity": "high",
+   "finding": "If actual CAM rises more than 5% a year for two consecutive years and no new deal is reached by July 31, either party may terminate at lease year end. There is no termination fee, short notice, and no no-default condition.",
+   "quote": "If the parties cannot reach an agreement as to the terms of this Lease by July 31st of the then current Lease Year during which such renegotiation occurs, then either party has the right to terminate this Lease effective as of the end of the then current Lease Year.",
+   "section": "Section 3.8",
+   "loc": {
+    "start": 11073,
+    "end": 11339,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-02",
+   "title": "Assignment on sale of tenant without consent",
+   "severity": "high",
+   "finding": "If the tenant is sold, it may assign the lease to the buyer without landlord consent. There is no notice, assumption agreement or net worth test. The original tenant does stay liable under Section 8.2.",
+   "quote": "Notwithstanding anything to the contrary contained herein, in the event Tenant is sold, Tenant shall have the right to assign this Lease to the purchaser of Tenant without the need to obtain Landlord’s consent.",
+   "section": "Section 8.3",
+   "loc": {
+    "start": 36358,
+    "end": 36568,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "No security deposit",
+   "severity": "high",
+   "finding": "The lease requires no security deposit, letter of credit or guaranty. The owner relies solely on the tenant's credit for roughly $1.6M a year in rent and charges.",
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "rule_id": "PB-MAINT-01",
+   "title": "Roof, structure and capital replacement not allocated",
+   "severity": "high",
+   "finding": "The landlord maintains the interior and building HVAC, with costs passed through CAM. The lease does not allocate roof or structure, and does not separate repair from capital replacement. Recovery is also limited by the 102% CAM cap.",
+   "quote": "Landlord is responsible for the proper condition, repair, and maintenance of the Building HVAC system and Tenant shall reimburse Landlord for such expenses in accordance with Section 3.8 of this Lease.",
+   "section": "Section 5.1",
+   "loc": {
+    "start": 17427,
+    "end": 17628,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RENEW-01",
+   "title": "Renewal rent is CPI only, no market reset",
+   "severity": "medium",
+   "finding": "Both 5-year renewals continue the expiring rent with CPI increases only. There is no fair market value reset, so rent could fall well below market for up to 10 years.",
+   "quote": "The renewal base annual rental rates for the option period shall be increased each year in the same amount of any increase in the Consumer Price Index during the preceding calendar year.",
+   "section": "Section 14.2",
+   "loc": {
+    "start": 71132,
+    "end": 71318,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-02",
+   "title": "Full rent abatement after casualty",
+   "severity": "medium",
+   "finding": "After substantial casualty damage, all rent stops until the landlord restores the premises. The abatement is not limited to rent-loss insurance proceeds, and the lease requires no rent-loss coverage.",
+   "quote": "then the rent shall be proportionately paid up to the time of the casualty and thenceforth shall cease until the date when the Premises shall have been repaired and restored by Landlord",
+   "section": "Section 10.3",
+   "loc": {
+    "start": 48326,
+    "end": 48511,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-DEF-01",
+   "title": "Uncapped non-monetary cure extension",
+   "severity": "medium",
+   "finding": "The 30-day non-monetary cure period extends indefinitely while the tenant diligently pursues a cure. There is no outside date.",
+   "quote": "provided, however, that if the nature of Tenant's default is such that more than thirty (30) days are reasonably required for its cure, then Tenant shall not be deemed to be in default if Tenant commences such cure within said thirty (30) day period and thereafter diligently prosecutes such cure to completion.",
+   "section": "Section 9.1.3",
+   "loc": {
+    "start": 37410,
+    "end": 37721,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-03",
+   "title": "Broad tenant termination on partial taking",
+   "severity": "low",
+   "finding": "The tenant may terminate if more than 10% of the floor area is condemned. This is a low threshold. The award stays with the landlord except for the tenant's trade fixtures.",
+   "quote": "If more than 10% of the floor area of the improvements on the Premises is taken by condemnation, Tenant may, at Tenant's option, to be exercised in writing only within ten (10) days",
+   "section": "Section 10.2",
+   "loc": {
+    "start": 46530,
+    "end": 46711,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 41,
+  "verified": 41,
+  "verified_pct": 100,
+  "fields_found": 33,
+  "fields_total": 41,
+  "seconds": 62.2,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 20424,
+   "cache_read_input_tokens": 34288,
+   "cache_creation_input_tokens": 66114
+  }
+ },
+ "generated_at": "2026-12-07T01:14:40.634Z"
+}

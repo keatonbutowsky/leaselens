@@ -197,7 +197,9 @@ function flagCounts(abs) {
 async function renderLibrary(app) {
   const idx = await loadIndex();
   const abs = await Promise.all(idx.map((m) => loadAbstract(m.id)));
-  const totals = abs.reduce((acc, a) => { if (a) { acc.q += a.stats.quotes; acc.v += a.stats.verified; acc.f += a.stats.fields_found; } return acc; }, { q: 0, v: 0, f: 0 });
+  // Count only exact (word for word) matches, not partial ones, for the "verified word for word" stat.
+  const exactCount = (a) => [...a.fields.filter((x) => x.found && x.quote), ...(a.flags || []).filter((x) => x.quote)].filter((x) => x.loc?.match === "exact").length;
+  const totals = abs.reduce((acc, a) => { if (a) { acc.q += a.stats.quotes; acc.v += exactCount(a); acc.f += a.stats.fields_found; } return acc; }, { q: 0, v: 0, f: 0 });
   const vPct = totals.q ? ((totals.v / totals.q) * 100).toFixed(1) : null;
   const totalChars = idx.reduce((s, m) => s + (m.chars || 0), 0);
 
@@ -276,9 +278,9 @@ function makeViewer(text, title) {
       body.append(document.createTextNode(text.slice(0, start)), mark, document.createTextNode(text.slice(end)));
       const where = [sectionAt(text, start), pageAt(text, start)].filter(Boolean).join("  |  ");
       banner.innerHTML = "";
-      banner.append(h("span", {}, h("b", {}, label || "Cited passage"), where ? `  (${where})` : ""), h("button", { class: "btn small", onclick: () => mark.scrollIntoView({ block: "center", behavior: "smooth" }) }, "Re-center"));
+      banner.append(h("span", {}, h("b", {}, label || "Cited passage"), where ? `  (${where})` : ""), h("button", { class: "btn small", onclick: () => revealIn(mark, true) }, "Re-center"));
       banner.classList.remove("hidden");
-      requestAnimationFrame(() => mark.scrollIntoView({ block: "center", behavior: "smooth" }));
+      requestAnimationFrame(() => revealIn(mark, true));
     },
     find(term) {
       if (!term) return;
@@ -500,6 +502,20 @@ function renderAnswerInto(el, blocks, onCite) {
   return store.length;
 }
 
+// Scroll an element into view inside its own scrolling pane, without jumping the whole page.
+// The page itself only scrolls when the pane is off screen (stacked phone layout).
+function revealIn(el, center) {
+  const sc = el.closest(".viewer, .panel-body");
+  if (!sc || sc.scrollHeight <= sc.clientHeight + 1) { el.scrollIntoView({ block: center ? "center" : "nearest", behavior: "smooth" }); return; }
+  const r = el.getBoundingClientRect(), cr = sc.getBoundingClientRect();
+  let top = sc.scrollTop;
+  if (center) top += r.top - cr.top - (sc.clientHeight - Math.min(r.height, sc.clientHeight)) / 2;
+  else if (r.bottom > cr.bottom) top += Math.min(r.bottom - cr.bottom, r.top - cr.top);
+  else if (r.top < cr.top) top += r.top - cr.top;
+  sc.scrollTo({ top, behavior: "smooth" });
+  if (cr.top > window.innerHeight * 0.6 || cr.bottom < 80) sc.scrollIntoView({ block: "start", behavior: "smooth" });
+}
+
 function chatUI({ container, history, suggestions, endpoint, buildBody, onCite, onSources, feedbackKind, leaseId, prefill, placeholder }) {
   const sug = h("div", { class: "suggest" }, suggestions.map((sq) => h("button", { onclick: () => send(sq) }, sq)));
   const list = h("div", { class: "chat" });
@@ -537,7 +553,7 @@ function chatUI({ container, history, suggestions, endpoint, buildBody, onCite, 
     addUser(q);
     const { content, meta, box } = addBot(null);
     content.append(h("span", { class: "typing" }, h("i"), h("i"), h("i")));
-    box.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    revealIn(box, false);
     let streamed = "";
     try {
       let finalEvt = null;
@@ -858,6 +874,16 @@ const ARCH_SVG = `<svg class="arch" viewBox="0 0 760 420" xmlns="http://www.w3.o
 <line x1="630" y1="272" x2="630" y2="338" stroke="#5b6b7a" marker-end="url(#ar)"/>
 </svg>`;
 
+// Opus 5.5 list prices per million tokens: $4 input, $20 output, $5 cache write, $0.20 cache read.
+function avgCostText(abs) {
+  const c = abs.map((a) => { const u = a.stats?.usage || {}; return ((u.input_tokens || 0) * 4 + (u.output_tokens || 0) * 20 + (u.cache_creation_input_tokens || 0) * 5 + (u.cache_read_input_tokens || 0) * 0.2) / 1e6; });
+  return c.length ? `$${(c.reduce((s, x) => s + x, 0) / c.length).toFixed(2)}` : "n/a";
+}
+function medianSecondsText(abs) {
+  const s = abs.map((a) => a.stats?.seconds).filter((x) => x).sort((x, y) => x - y);
+  return s.length ? `${Math.round(s[Math.floor(s.length / 2)])} seconds` : "n/a";
+}
+
 async function renderAbout(app) {
   const [ev, idx, pb] = await Promise.all([loadEval(), loadIndex(), loadPlaybook()]);
   const abs = (await Promise.all(idx.map((m) => loadAbstract(m.id)))).filter(Boolean);
@@ -915,7 +941,7 @@ async function renderAbout(app) {
       h("div", { class: "card" }, h("h3", {}, "Privacy and cost"),
         h("ul", {},
           h("li", {}, "Uploaded leases are processed in memory and not stored by LeaseLens; results stay in the browser tab"),
-          h("li", {}, "Model: Claude Opus 5.5 through the Anthropic API. An abstract costs roughly 30 to 60 cents of model usage at list prices; a cached follow-up question costs a few cents"),
+          h("li", {}, `Model: Claude Opus 5.5 through the Anthropic API. Across the library, an abstract averaged ${avgCostText(abs)} of model usage at list prices and took a median of ${medianSecondsText(abs)}; a follow-up question costs a few cents`),
           h("li", {}, "Pilot guardrails: per-visitor rate limits, input size caps, and refusal fallback"),
         ),
         h("h3", {}, "Pilot feedback"),

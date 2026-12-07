@@ -1,0 +1,41 @@
+{
+ "description": "Measured on the 11-lease library. The answer key was built in a separate pass that read each lease directly and never saw LeaseLens output. The baseline is the same model given the same lease with a plain prompt and no LeaseLens design (no schema, citations, or playbook).",
+ "columns": [
+  "Test",
+  "LeaseLens",
+  "Plain chatbot baseline"
+ ],
+ "rows": [
+  [
+   "Key terms matching the independent answer key (11 leases, 10 terms each)",
+   "109 of 110 (99%)",
+   "n/a"
+  ],
+  [
+   "Quoted clauses found word for word in the lease",
+   "465 of 466 (99.8%)",
+   "n/a"
+  ],
+  [
+   "Answerable questions answered correctly (7)",
+   "7 of 7",
+   "7 of 7"
+  ],
+  [
+   "Answers with clickable citations that open the exact lease passage (7)",
+   "7 of 7",
+   "0 of 7 (sections named in prose)"
+  ],
+  [
+   "Questions the lease cannot answer, correctly declined (5)",
+   "5 of 5",
+   "5 of 5"
+  ],
+  [
+   "Median time to answer a question",
+   "7 seconds",
+   "10 seconds"
+  ]
+ ],
+ "notes": "Median abstract time 62 seconds; average model cost $1.04 per abstract at list prices."
+}

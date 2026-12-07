@@ -1,0 +1,689 @@
+{
+ "is_lease": true,
+ "property_type": "office",
+ "one_line": "26-month office lease, 3,050 RSF (Suite 390), Eastbank Commerce Center, Portland OR; tenant pays pro-rata share of expenses and taxes; 3% annual bumps",
+ "summary": "Eastside Distilling leases 3,050 RSF for 26 months starting at $5,718.75/month ($68,625/yr, $22.50/SF, computed) with about 3% annual bumps, 2 months of base rent abated, and pro-rata (5.52%) operating expenses and taxes payable throughout. The tenant has one 3-year renewal at fair market rent, never below the expiring rent and set by baseball appraisal, plus a right of first offer on Suites 360/370 during the initial term. Main owner risks are a deposit of only about one month's rent with no guaranty, holdover rent of just 125%, and a 5% annual cap on operating expenses other than taxes and insurance that appears to reach utilities and one-off costs. Restoration after non-major casualty is also not limited to insurance proceeds.",
+ "metrics": {
+  "rentable_sf": 3050,
+  "term_months": 26,
+  "year1_base_rent_annual": 68625,
+  "year1_rent_psf_annual": 22.5,
+  "annual_escalation_pct": 3,
+  "free_rent_months": 2,
+  "security_deposit_amount": 6067.02,
+  "renewal_option_count": 1,
+  "renewal_option_years_each": 3,
+  "has_early_termination": false,
+  "has_rofr_rofo": true,
+  "has_guaranty": false,
+  "expense_structure": "nnn",
+  "has_expense_cap": true,
+  "holdover_pct": 125
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "Eastbank Commerce Center, LLC, an Oregon limited liability company (notices c/o Beam Development, Portland, OR).",
+   "found": true,
+   "quote": "Eastbank Commerce Center, LLC, an Oregon limited liability company",
+   "section": "Basic Lease Terms, Item C",
+   "loc": {
+    "start": 105,
+    "end": 172,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "Eastside Distilling Inc, a Nevada corporation.",
+   "found": true,
+   "quote": "Eastside Distilling Inc, a Nevada corporation",
+   "section": "Basic Lease Terms, Item B",
+   "loc": {
+    "start": 45,
+    "end": 91,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Suite 390, 1001 SE Water Avenue, Portland, Oregon 97214, in the building known as Eastbank Commerce Center (shown on Exhibit A).",
+   "found": true,
+   "quote": "Approximately 3,050 rentable square feet with an address of 1001 SE Water Avenue, Suite 390, Portland, Oregon 97214, as shown on the attached Exhibit “A.”",
+   "section": "Basic Lease Terms, Item D",
+   "loc": {
+    "start": 3150,
+    "end": 3304,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Premises: approx. 3,050 RSF. Building: approx. 55,274 RSF. Tenant's Proportionate Share: 5.52%. Areas are approximate and tenant accepts landlord's measurement.",
+   "found": true,
+   "quote": "Approximately 55,274 rentable square feet",
+   "section": "Basic Lease Terms, Items D, F, G",
+   "loc": {
+    "start": 3455,
+    "end": 3496,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "General office use and no other purpose. Any marijuana or controlled-substance business is barred. Rules also bar manufacture or sale of liquor without landlord consent.",
+   "found": true,
+   "quote": "General office use, and for no other purpose.",
+   "section": "Basic Lease Terms, Item H; Section 4.1",
+   "loc": {
+    "start": 3840,
+    "end": 3885,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "Effective Date: September 21, 2017 (2017-09-21).",
+   "found": true,
+   "quote": "September 21, 20 I 7",
+   "section": "Basic Lease Terms, Item A",
+   "loc": {
+    "start": 2403,
+    "end": 2423,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "Anticipated October 15, 2017. Actual Commencement Date is substantial completion of Landlord's Work, with no outside date. Landlord has no liability for delay. PB-TERM-01 (medium) technically applies, but the risk is low because the Landlord's Work is minimal (demising wall, paint).",
+   "found": true,
+   "quote": "The term of the Lease shall commence on the date the Premises are delivered to Tenant in the condition required under this Lease, which shall be deemed to have occurred when Landlord’s Work (defined below) has been substantially completed (the “Commencement Date”).",
+   "section": "Section 1.2; Basic Lease Terms, Item I",
+   "loc": {
+    "start": 5374,
+    "end": 5639,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "Last day of the month that is 26 months after the Commencement Date. Based on the anticipated October 15, 2017 commencement, this is about December 31, 2019 (computed; confirm via the Exhibit E Lease Confirmation).",
+   "found": true,
+   "quote": "Expiration Date: Last day of the month that is twenty-six (26) months after the Commencement Date (defined below) of the Lease.",
+   "section": "Basic Lease Terms, Item I",
+   "loc": {
+    "start": 3955,
+    "end": 4082,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "About 26 months, plus the partial month in which the Commencement Date falls (computed).",
+   "found": true,
+   "quote": "Expiration Date: Last day of the month that is twenty-six (26) months after the Commencement Date (defined below) of the Lease.",
+   "section": "Basic Lease Terms, Item I",
+   "loc": {
+    "start": 3955,
+    "end": 4082,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "One 3-year option. Tenant must give notice at least 6 months before expiration and must not be in default. Rent resets to fair market value, never below the prior month's Base Rent, using a baseball-style three-appraiser process. Personal to tenant; voids on assignment or sublet. No playbook flag.",
+   "found": true,
+   "quote": "Landlord hereby grants Tenant the right to extend the Term of the Lease for one (I) additional period of three (3) years (such extended period is hereinafter referred to as the “Extended Term”) on the same terms and conditions contained in the Lease, except that (i) Base Rent for an Extended Term shall be as set forth hereinbelow,",
+   "section": "Section 1.4",
+   "loc": {
+    "start": 8723,
+    "end": 9055,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "No tenant termination for convenience. Landlord may terminate on a sublease request (recapture). Either party may terminate after Major Damage if repairs will exceed 270 days, and landlord may terminate after any Major Damage. Either party may terminate after a condemnation that makes the Premises unsuitable. No termination fees.",
+   "found": true,
+   "quote": "If Tenant proposes a subletting for which Landlord’s consent is required, Landlord shall have the option of terminating this Lease and dealing directly with the proposed subtenant.",
+   "section": "Section 10; Section 8.1; Section 9",
+   "loc": {
+    "start": 54710,
+    "end": 54890,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "Monthly: months 1-2 abated; months 3-12 $5,718.75 (about $22.50/RSF/yr); months 13-24 $5,890.31 (about $23.18/RSF/yr); months 25-26 $6,067.02 (about $23.87/RSF/yr) (computed). Total about $140,005 over the term (computed). $5,718.75 is prepaid at signing and applied to month 3. 5-day grace period.",
+   "found": true,
+   "quote": "INITIAL MONTHLY BASE RENT: $5,718.75.",
+   "section": "Basic Lease Terms, Items J, K, L",
+   "loc": {
+    "start": 4088,
+    "end": 4126,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Fixed steps of about 3% per year (computed): $5,718.75 to $5,890.31 at month 13, then to $6,067.02 at month 25. Within market norm; no playbook flag.",
+   "found": true,
+   "quote": "13-24 $5,890.31",
+   "section": "Basic Lease Terms, Item K",
+   "loc": {
+    "start": 4220,
+    "end": 4235,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "First 2 full months of Base Rent abated ($11,437.50). Tenant still pays its share of operating expenses and taxes. Abatement is personal to tenant. Unamortized abated rent is recoverable on a default termination. Equals about 8% of term base rent (computed); no playbook flag.",
+   "found": true,
+   "quote": "For the avoidance of doubt, during the Free Rent Period Tenant shall be obligated to pay Tenant’s Proportionate Share of operating expenses and real property taxes.",
+   "section": "Section 2.2",
+   "loc": {
+    "start": 21415,
+    "end": 21579,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "Overdue rent bears 9% per annum interest. Instead of interest for the first month, landlord may charge the greater of 5% ($.05 per $1) or $50 on payments more than 10 days late. $75 returned-check fee. 5-day grace period.",
+   "found": true,
+   "quote": "Rent not paid when due shall bear interest at the rate of nine percent (9%) per annum, until paid.",
+   "section": "Section 2.1",
+   "loc": {
+    "start": 18685,
+    "end": 18783,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Net lease, though the lease does not use a label. Tenant pays base rent plus its 5.52% share of all Building operating expenses and real property taxes, with no base year. Tenant also pays its own utilities and in-suite janitorial.",
+   "found": true,
+   "quote": "Tenant shall pay as additional rent Tenant’s Proportionate Share of operating expenses and real property taxes for the Building.",
+   "section": "Section 20.1",
+   "loc": {
+    "start": 70602,
+    "end": 70730,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "5.52% share of all Building operating, maintenance, management, repair and replacement costs. Includes insurance, a management fee up to 5% of gross revenues, and amortized capital improvements at 8% interest. Expenses grossed up to 100% occupancy. Paid as monthly estimates with annual reconciliation (no deadline stated). Tenant must dispute within 60 days; CPA resolves with cost shifting.",
+   "found": true,
+   "quote": "In the event the average occupancy level of the Building for any calendar year was or is not one hundred percent (100%) of full occupancy, then the estimated and actual operating expenses for such year shall be proportionately adjusted by Landlord to reflect those costs which have occurred had the Building been one hundred percent (100%) occupied during such year.",
+   "section": "Section 20.1; Section 20.2",
+   "loc": {
+    "start": 74209,
+    "end": 74575,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Two caps. (1) Operating expenses other than taxes and insurance capped at 5% annual increase. This sweeps in utilities and non-recurring costs and does not say whether it is cumulative or compounding. (2) Controllable Expenses capped at 2017 level plus 5% compounding each January 1. Tenant improvement costs excluded. PB-OPEX-02 (high).",
+   "found": true,
+   "quote": "Operating expenses, excluding real estate taxes and insurance premiums, shall not increase by more than five percent (5%) annually. In no event shall Tenant be required to pay Controllable Expenses in excess of the Controllable Expense Cap.",
+   "section": "Section 20.1",
+   "loc": {
+    "start": 74643,
+    "end": 74883,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Tenant pays 5.52% of Building real property taxes, broadly defined to include contest costs, rent and gross receipts taxes, and substitute taxes. Tenant pays 100% of any increase caused by improvements to the Premises, plus its own personal property and business taxes. No reassessment exclusion.",
+   "found": true,
+   "quote": "If a separate assessment or identifiable tax increase arises because of improvements to the Premises, then Tenant shall pay one hundred percent ( I 00%) of such increase.",
+   "section": "Section 20.1.1; Section 4.1",
+   "loc": {
+    "start": 72136,
+    "end": 72306,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Tenant must carry: occurrence-based liability of $2,000,000 combined single limit, primary, naming landlord, its manager and lender as additional insureds; property coverage at full replacement on personal property and improvements; workers' comp; $1M employer's liability; 12 months business income. Certificates required. Mutual waiver of subrogation. Landlord's insurance premiums are passed through as operating expenses.",
+   "found": true,
+   "quote": "Tenant shall carry liability insurance, on an occurrence basis, with limits of not less than Two Million Dollars ($2,000,000) combined single limit bodily injury and property damage",
+   "section": "Section 7.2; Section 8.2; Section 20.1",
+   "loc": {
+    "start": 45229,
+    "end": 45410,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant pays electricity, gas and water to the Premises, either directly or billed by landlord on sub-meter or equitable allocation. Also pays HVAC maintenance contract charges, after-hours or excess usage, data and phone. Tenant provides its own janitorial. Landlord is not liable for interruptions.",
+   "found": true,
+   "quote": "Tenant shall pay for all charges for electricity, natural gas and water furnished to the Premises.",
+   "section": "Section 5.1; Section 5.2",
+   "loc": {
+    "start": 29474,
+    "end": 29572,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "$6,067.02 cash, due at signing (equals the month 25-26 rent; about 1.06 months of initial $5,718.75 rent, computed). No burn-down. Tenant must refill if drawn. Returned within 30 days if no default. Seller is released once it passes the deposit to a buyer. Flag PB-SEC-01 (high): under 2 months of rent.",
+   "found": true,
+   "quote": "Upon execution of the Lease, Tenant shall pay to Landlord the amount stated in the Basic Lease Terms as a Security Deposit.",
+   "section": "Section 3; Basic Lease Terms M",
+   "loc": {
+    "start": 21602,
+    "end": 21725,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Landlord's written consent is required. Mergers and changes of control count as assignments. Landlord may terminate the lease on a proposed sublease (recapture). Otherwise consent is not unreasonably withheld if the transferee fits building standards, with sole discretion for listed cases. Landlord gets 50% of net profit. Tenant stays liable. Landlord costs reimbursed up to $750.",
+   "found": true,
+   "quote": "Tenant shall not assign or encumber its interest under this Lease or sublet all or any portion of the Premises without first obtaining Landlord’s consent in writing. This provision shall apply to all transfers by operation of law, and to all mergers and changes in control of Tenant, all of which shall be deemed assignments for the purposes of this Section.",
+   "section": "Section 10",
+   "loc": {
+    "start": 53681,
+    "end": 54039,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No exclusive granted to tenant. Use is limited to general office use only. Marijuana and controlled-substance businesses are barred. The rules bar manufacture or sale of liquor without Landlord consent. No radius clause.",
+   "found": true,
+   "quote": "General office use, and for no other purpose.",
+   "section": "Basic Lease Terms H; Section 4.1; Exhibit C Rule 10",
+   "loc": {
+    "start": 3840,
+    "end": 3885,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Right of First Offer (ROFO) on Suites 360/370 during the initial term only, if no default and subject to existing tenants' options. Tenant has 5 business days to accept. Rent is market but not below the current Premises rent. Term extends to 24 months if needed. Personal to tenant. No purchase right. Also one 3-year FMV renewal option (Section 1.4).",
+   "found": true,
+   "quote": "Tenant shall have five (5) business days to accept Landlord’s offer.",
+   "section": "Section 1.5",
+   "loc": {
+    "start": 17242,
+    "end": 17310,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "No relocation right. Section 22.14 (titled Relocation in the table of contents) is intentionally deleted. Flag PB-RELOC-01 (low): no relocation right in a multi-tenant building.",
+   "found": true,
+   "quote": "Intentionally Deleted.",
+   "section": "Section 22.14",
+   "loc": {
+    "start": 86363,
+    "end": 86385,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "4 reserved spaces during the Term, governed by a separate parking agreement (Exhibit F, not included in text). Charges not stated. Default under the parking agreement can be a lease default at Landlord's option. Use is at tenant's risk.",
+   "found": true,
+   "quote": "During the Term of the Lease, Tenant shall be permitted to use four (4) reserved parking spaces.",
+   "section": "Basic Lease Terms N; Section 4.4",
+   "loc": {
+    "start": 4393,
+    "end": 4489,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "No TI allowance; space is as-is. Landlord's Work at Landlord cost: build a demising wall and patch/paint walls. 2 months of Base Rent abated ($11,437.50). Tenant still pays opex and taxes during abatement. The unamortized abatement and inducements are recoverable on default termination.",
+   "found": true,
+   "quote": "Except as expressly provided below, Tenant is leasing the Premises in its “as is” condition and Landlord shall have no obligation to make any improvements to the Premises or provide Tenant with any improvement allowance.",
+   "section": "Exhibit B; Section 2.2",
+   "loc": {
+    "start": 91047,
+    "end": 91267,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Landlord repairs:\n- structure\n- exterior walls and glazing\n- roof\n- MEP and life-safety systems leading to the Premises\n- common areas\nCosts are recovered as operating expenses, and capital improvements are amortized over useful life. Landlord is liable only after written notice and failure to start repairs within a reasonable time.",
+   "found": true,
+   "quote": "Landlord’s obligation with respect to maintenance and repair of the Building shall be limited to: (A) the structural portions of the Building, (B) the exterior walls of the Building, including glass and glazing",
+   "section": "Section 6.1.1; Section 6.1.4",
+   "loc": {
+    "start": 37641,
+    "end": 37851,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Tenant maintains and repairs the Premises:\n- walls, floors, ceilings\n- interior doors, partitions, windows\n- all Premises systems, fixtures and equipment not on Landlord\n- Building damage it causes\nTenant pays its allocated share of Landlord's HVAC maintenance contracts as additional rent and provides its own janitorial service.",
+   "found": true,
+   "quote": "Tenant shall maintain and repair the Premises in good condition, including, without limitation, maintaining and repairing all walls, floors, and ceilings, all interior doors. partitions, and windows, and all Premises systems, fixtures, and equipment that are not the maintenance responsibility of Landlord",
+   "section": "Section 6.1.2; Section 5.1",
+   "loc": {
+    "start": 38513,
+    "end": 38818,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Structural, building-system, and wall or floor covering work needs consent at Landlord's sole discretion; other work, consent not unreasonably withheld. Requires an approved contractor and permits. No liens; as-builts required. Landlord may require removal and restoration at lease end, and states this at approval.",
+   "found": true,
+   "quote": "Landlord may at its option require that Tenant remove any alterations, wiring, cables or conduit installed by or for Tenant and restore the Premises to the original condition upon termination of this Lease.",
+   "section": "Section 6.2.1; Section 12",
+   "loc": {
+    "start": 41449,
+    "end": 41655,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Major Damage means unusable space, over 25% of Building value, or uninsured; Landlord may then terminate within 30 days. Either party may terminate if restoration is estimated over 270 days or runs late. Rent abates proportionally unless Tenant caused the damage. Condemnation: either party may terminate if space is unsuitable. Award goes to Landlord except Tenant's FF&E and relocation claims.",
+   "found": true,
+   "quote": "In case of Major Damage, Landlord may elect to terminate this Lease by notice in writing to Tenant within thirty (30) days after such date.",
+   "section": "Section 8.1; Section 9",
+   "loc": {
+    "start": 49382,
+    "end": 49521,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary: default if unpaid after the 5-day grace period, no notice required. Non-monetary: 20 days after notice, extendable to 90 days max. Insurance, SNDA/estoppel and urgent legal issues have shorter cure periods. Landlord may terminate, relet, and recover lost rent, amortized commissions and TI, and discounted remaining-term damages. 9% interest; late fee is greater of 5% or $50.",
+   "found": true,
+   "quote": "Tenant’s failure to comply with any other term or condition within twenty (20) days following written notice from Landlord specifying the noncompliance.",
+   "section": "Section 11.1.2; Section 11.2",
+   "loc": {
+    "start": 56364,
+    "end": 56516,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "At Landlord's election, month-to-month at 125% of total rent at expiry, or eject and recover all damages including consequential. Flag PB-HOLD-01 (high): holdover rent below 150%.",
+   "found": true,
+   "quote": "If Tenant fails to vacate the Premises when required, including failure to remove all its personal property, Landlord may elect either: (i) to treat Tenant as a tenant from month to month, subject to the provisions of this Lease except that rent shall be one-and-one-quarter times the total rent being charged when the Lease term expired",
+   "section": "Section 12",
+   "loc": {
+    "start": 61228,
+    "end": 61565,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Lease is subordinate to existing encumbrances and to future ones at Landlord's option. Tenant signs documents within 10 days. Tenant attorns to a foreclosure purchaser who recognizes the lease. Mutual estoppel due within 10 days. Failure to deliver is an Event of Default. No deemed certification and no express non-disturbance.",
+   "found": true,
+   "quote": "Either party will within ten (I 0) days after notice fi-om the other execute, acknowledge, and deliver to the other party a certificate certifying whether or not this Lease has been modified and is in full force and effect",
+   "section": "Section 16.1; Section 16.3; Section 11.1.3",
+   "loc": {
+    "start": 68198,
+    "end": 68420,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "Tenant may not bring hazardous materials except reasonable cleaning and office supplies. Tenant must remove its materials at lease end. Tenant indemnifies for releases during the term that it caused. Landlord gives only a best-knowledge representation and no indemnity. Flag PB-ENV-01 (high): no baseline for pre-existing conditions.",
+   "found": true,
+   "quote": "Landlord represents and warrants to Tenant that to the best of Landlord’s knowledge that there are no Hazardous Materials in, on, under, or about the Premises in violation of applicable Jaws.",
+   "section": "Section 21",
+   "loc": {
+    "start": 80448,
+    "end": 80639,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-HOLD-01",
+   "title": "Holdover rent only 125%",
+   "severity": "high",
+   "finding": "If the tenant holds over, the owner may treat it as month-to-month at 1.25 times the expiring rent. That is below the common 150–200% range and weakens the incentive to vacate on time. Consequential damages are preserved only if the owner elects ejection.",
+   "quote": "rent shall be one-and-one-quarter times the total rent being charged when the Lease term expired",
+   "section": "Section 12",
+   "loc": {
+    "start": 61469,
+    "end": 61565,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "Security deposit about one month's rent",
+   "severity": "high",
+   "finding": "The $6,067.02 deposit is roughly 1.06 months of year-1 rent (computed), below the 2-month heuristic. There is no guaranty or letter of credit backing this small corporate tenant.",
+   "quote": "$6,067.02.",
+   "section": "Basic Lease Terms, M; Section 3",
+   "loc": {
+    "start": 4367,
+    "end": 4377,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-OPEX-02",
+   "title": "Broad 5% expense cap",
+   "severity": "high",
+   "finding": "A 5% annual cap applies to all operating expenses except taxes and insurance, so it captures utilities and non-recurring costs. This conflicts with the separate controllable-expense cap, and the compounding and cumulative method is not clearly stated. The result could leave unrecoverable cost increases.",
+   "quote": "Operating expenses, excluding real estate taxes and insurance premiums, shall not increase by more than five percent (5%) annually.",
+   "section": "Section 20.1.1",
+   "loc": {
+    "start": 74643,
+    "end": 74774,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-01",
+   "title": "Restoration not limited to insurance proceeds",
+   "severity": "medium",
+   "finding": "For damage that is not Major Damage, or where the owner does not terminate, the owner must restore regardless of how much insurance pays. There is no termination right if a lender keeps the proceeds. Uninsured damage does count as Major Damage, which softens the risk.",
+   "quote": "If this Lease is not terminated following Major Damage, or if damage occurs which is not Major Damage, Landlord shall promptly restore the Premises to the condition existing just prior to the damage.",
+   "section": "Section 8.1",
+   "loc": {
+    "start": 49522,
+    "end": 49721,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-02",
+   "title": "Tenant casualty termination at 270 days; full rent abatement",
+   "severity": "medium",
+   "finding": "The tenant may terminate if restoration is estimated to exceed 270 days, slightly under 9 months. Rent, including additional rent, abates proportionally until restoration, with no link to rent-loss insurance.",
+   "quote": "cannot be made tenantable within two hundred seventy (270) days from the date the repair is started",
+   "section": "Section 8.1",
+   "loc": {
+    "start": 50887,
+    "end": 50986,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TERM-01",
+   "title": "Commencement tied to Landlord's Work, no outside date",
+   "severity": "low",
+   "finding": "Commencement, and therefore expiration, floats with substantial completion of Landlord's Work, with no fixed backstop date. The risk is modest because the work is minor and within the owner's control.",
+   "quote": "The term of the Lease shall commence on the date the Premises are delivered to Tenant in the condition required under this Lease, which shall be deemed to have occurred when Landlord’s Work (defined below) has been substantially completed (the “Commencement Date”).",
+   "section": "Section 1.2",
+   "loc": {
+    "start": 5374,
+    "end": 5639,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RELOC-01",
+   "title": "No relocation right",
+   "severity": "low",
+   "finding": "The relocation clause was deleted, so in this multi-tenant building the owner cannot move the tenant to accommodate a larger lease, including for the adjacent ROFO suites.",
+   "quote": "Intentionally Deleted.",
+   "section": "Section 22.14",
+   "loc": {
+    "start": 86363,
+    "end": 86385,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 43,
+  "verified": 43,
+  "verified_pct": 100,
+  "fields_found": 36,
+  "fields_total": 41,
+  "seconds": 69.3,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 21855,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 113589
+  }
+ },
+ "generated_at": "2026-12-07T01:16:06.626Z"
+}

@@ -1,55 +1,834 @@
 {
- "correct": 0,
- "total": 0,
- "accuracy": null,
+ "correct": 109,
+ "total": 110,
+ "accuracy": 0.990909090909091,
  "byField": {
   "landlord": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "tenant": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "rentable_sf": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "term_months": {
-   "correct": 0,
-   "total": 0
+   "correct": 10,
+   "total": 11
   },
   "year1_base_rent_annual": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "security_deposit_amount": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "renewal_option_count": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "renewal_option_years_each": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "has_early_termination": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   },
   "holdover_pct": {
-   "correct": 0,
-   "total": 0
+   "correct": 11,
+   "total": 11
   }
  },
  "quotes": {
-  "exact": 0,
+  "exact": 465,
   "partial": 0,
-  "none": 0,
-  "total": 0
+  "none": 1,
+  "total": 466
  },
- "misses": [],
- "rows": []
+ "misses": [
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "term_months",
+   "want": 12,
+   "got": 12.6,
+   "ok": false
+  }
+ ],
+ "rows": [
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "landlord",
+   "want": "Chicago Executive Airport",
+   "got": "Chicago Executive Airport, an Illinois Municipal Corporation, 1020 South Plant Road, Wheeling, IL 60090 (\"Lessor\").",
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "tenant",
+   "want": "PWK Hangars LLC",
+   "got": "PWK Hangars LLC, a Delaware limited liability company, 136 Tower Road, Suite 205, Westchester County Airport, White Plains, NY 10604 (\"Lessee\"). Notices go c/o Sky Harbour LLC.",
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "rentable_sf",
+   "want": 652701,
+   "got": 652701,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "term_months",
+   "want": 600,
+   "got": 600,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "year1_base_rent_annual",
+   "want": 685336.05,
+   "got": 685336.05,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "security_deposit_amount",
+   "want": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "renewal_option_count",
+   "want": 0,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "renewal_option_years_each",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "has_early_termination",
+   "want": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "id": "ground-pwk-hangars-wheeling-2023",
+   "field": "holdover_pct",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "landlord",
+   "want": "Prologis Targeted U.S. Logistics Fund, L.P.",
+   "got": "Prologis Targeted U.S. Logistics Fund, L.P., a Delaware limited partnership",
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "tenant",
+   "want": "American Bear Logistics Corp.",
+   "got": "American Bear Logistics Corp., an Illinois S Corporation",
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "rentable_sf",
+   "want": 57143,
+   "got": 57143,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "term_months",
+   "want": 61,
+   "got": 61,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "year1_base_rent_annual",
+   "want": 614287.2,
+   "got": 614287.2,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "security_deposit_amount",
+   "want": 100000,
+   "got": 100000,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "industrial-american-bear-itasca-2021",
+   "field": "holdover_pct",
+   "want": 200,
+   "got": 200,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "landlord",
+   "want": "ProLogis Texas II (2) LLC",
+   "got": "ProLogis Texas II (2) LLC, a Delaware limited liability company",
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "tenant",
+   "want": "Priority Fulfillment Services, Inc.",
+   "got": "Priority Fulfillment Services, Inc., a Delaware corporation",
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "rentable_sf",
+   "want": 57400,
+   "got": 57400,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "term_months",
+   "want": 64,
+   "got": 64,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "year1_base_rent_annual",
+   "want": 373100.04,
+   "got": 373100.04,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "security_deposit_amount",
+   "want": 49000,
+   "got": 49000,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "renewal_option_years_each",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "industrial-priority-fulfillment-irving-2020",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "landlord",
+   "want": "PLDAB LLC",
+   "got": "PLDAB LLC, a Delaware limited liability company (sole member: Prologis, a Maryland real estate investment trust)",
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "tenant",
+   "want": "RayzeBio, Inc.",
+   "got": "RayzeBio, Inc.",
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "rentable_sf",
+   "want": 63000,
+   "got": 63000,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "term_months",
+   "want": 122,
+   "got": 122,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "year1_base_rent_annual",
+   "want": 333900,
+   "got": 333900,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "security_deposit_amount",
+   "want": 150000,
+   "got": 150000,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "industrial-rayzebio-indianapolis-2021",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "landlord",
+   "want": "Eastbank Commerce Center, LLC",
+   "got": "Eastbank Commerce Center, LLC, an Oregon limited liability company (notices c/o Beam Development, Portland, OR).",
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "tenant",
+   "want": "Eastside Distilling Inc",
+   "got": "Eastside Distilling Inc, a Nevada corporation.",
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "rentable_sf",
+   "want": 3050,
+   "got": 3050,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "term_months",
+   "want": 26,
+   "got": 26,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "year1_base_rent_annual",
+   "want": 68625,
+   "got": 68625,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "security_deposit_amount",
+   "want": 6067.02,
+   "got": 6067.02,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "renewal_option_years_each",
+   "want": 3,
+   "got": 3,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "office-eastside-distilling-portland-2019",
+   "field": "holdover_pct",
+   "want": 125,
+   "got": 125,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "landlord",
+   "want": "90 New Montgomery Partners, a California limited partnership",
+   "got": "90 New Montgomery Partners, a California Limited Partnership (a California limited partnership)",
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "tenant",
+   "want": "Ethos Technologies Inc., a Delaware corporation",
+   "got": "Ethos Technologies Inc., a Delaware corporation",
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "rentable_sf",
+   "want": 9079,
+   "got": 9079,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "term_months",
+   "want": 50,
+   "got": 50,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "year1_base_rent_annual",
+   "want": 499345,
+   "got": 499345,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "security_deposit_amount",
+   "want": 140497.53,
+   "got": 140497.53,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "renewal_option_years_each",
+   "want": 3,
+   "got": 3,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "office-ethos-san-francisco-2024",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "landlord",
+   "want": "Cleveland American, LLC and Holdings Cleveland American, LLC (collectively Landlord), each a Delaware limited liability company",
+   "got": "Cleveland American, LLC and Holdings Cleveland American, LLC, both Delaware limited liability companies (collectively, Landlord). Each landlord party is jointly and severally liable.",
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "tenant",
+   "want": "Inogen, Inc., a Delaware corporation",
+   "got": "Inogen, Inc., a Delaware corporation.",
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "rentable_sf",
+   "want": 22100,
+   "got": 22100,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "term_months",
+   "want": 84,
+   "got": 84,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "year1_base_rent_annual",
+   "want": 264095,
+   "got": 264095,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "security_deposit_amount",
+   "want": 24788.83,
+   "got": 24788.83,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "office-inogen-cleveland-2018",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "landlord",
+   "want": "Jaytee Properties II SPE, LLC",
+   "got": "Jaytee Properties II SPE, LLC, 601 W. Market Street, Louisville, Kentucky 40202",
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "tenant",
+   "want": "Republic Bank & Trust Company",
+   "got": "Republic Bank & Trust Company, a Kentucky banking corporation",
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "rentable_sf",
+   "want": 80469,
+   "got": 80469,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "term_months",
+   "want": 120,
+   "got": 120,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "year1_base_rent_annual",
+   "want": 988964.01,
+   "got": 988964.01,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "security_deposit_amount",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "renewal_option_count",
+   "want": 2,
+   "got": 2,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "has_early_termination",
+   "want": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "id": "office-republic-bank-louisville-2020",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "landlord",
+   "want": "Resort Holdings 5, LLC",
+   "got": "Resort Holdings 5, LLC, a Nevada limited liability company",
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "tenant",
+   "want": "Nevada Medical Group, LLC",
+   "got": "Nevada Medical Group, LLC, a Nevada limited liability company",
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "rentable_sf",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "term_months",
+   "want": 123,
+   "got": 123,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "year1_base_rent_annual",
+   "want": 120000,
+   "got": 142500,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "security_deposit_amount",
+   "want": null,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "renewal_option_count",
+   "want": 4,
+   "got": 4,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "retail-body-and-mind-las-vegas-2017",
+   "field": "holdover_pct",
+   "want": 125,
+   "got": 125,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "landlord",
+   "want": "615 – 5th street, corp.",
+   "got": "615 – 5th Street, Corp., a Florida for-profit corporation",
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "tenant",
+   "want": "LMP Finance LLC (DBA LMP Rentals)",
+   "got": "LMP Finance LLC. DBA LMP Rentals. The lease also calls it a Delaware Corporation, which conflicts with the LLC name; confirm the correct legal entity. Signed by Sam Tawfik as G.P.",
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "rentable_sf",
+   "want": 651,
+   "got": 651,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "term_months",
+   "want": 12,
+   "got": 12.6,
+   "ok": false
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "year1_base_rent_annual",
+   "want": 45600,
+   "got": 45600,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "security_deposit_amount",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "renewal_option_count",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "renewal_option_years_each",
+   "want": 1,
+   "got": 1,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "retail-lmp-rentals-miami-beach-2018",
+   "field": "holdover_pct",
+   "want": 200,
+   "got": 200,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "landlord",
+   "want": "LG Tallahassee Market Square, LLC, a Texas limited liability company",
+   "got": "LG Tallahassee Market Square, LLC, a Texas limited liability company",
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "tenant",
+   "want": "Prime Meridian Bank, a Florida banking corporation",
+   "got": "Prime Meridian Bank, a Florida banking corporation",
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "rentable_sf",
+   "want": 14727,
+   "got": 14727,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "term_months",
+   "want": 180,
+   "got": 180,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "year1_base_rent_annual",
+   "want": 294000,
+   "got": 294000,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "security_deposit_amount",
+   "want": null,
+   "got": null,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "renewal_option_count",
+   "want": 4,
+   "got": 4,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "renewal_option_years_each",
+   "want": 5,
+   "got": 5,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "has_early_termination",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "id": "retail-prime-meridian-tallahassee-2018",
+   "field": "holdover_pct",
+   "want": 150,
+   "got": 150,
+   "ok": true
+  }
+ ]
 }

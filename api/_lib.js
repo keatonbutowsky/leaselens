@@ -124,11 +124,11 @@ const fieldSchema = {
   },
 };
 
+// One array of keyed entries (not one object per field): a per-field object schema compiles to a grammar the API rejects as too large.
 function fieldsSchemaFor(call) {
-  const props = {};
-  const req = [];
-  for (const f of ALL_FIELDS.filter((x) => x.call === call)) { props[f.key] = fieldSchema; req.push(f.key); }
-  return { type: "object", additionalProperties: false, required: req, properties: props };
+  const keys = ALL_FIELDS.filter((x) => x.call === call).map((f) => f.key);
+  const item = { ...fieldSchema, required: ["key", ...fieldSchema.required], properties: { key: { type: "string", enum: keys }, ...fieldSchema.properties } };
+  return { type: "object", additionalProperties: false, required: ["fields"], properties: { fields: { type: "array", items: item } } };
 }
 
 const metricsSchema = {
@@ -200,7 +200,7 @@ function callInstruction(call) {
     return `Task: classify the document, write the one-line description and owner summary, fill the numeric metrics (null when not stated or not derivable; annual_escalation_pct is the typical yearly increase in percent; year1 figures are for the first full year of base rent before abatement), and list owner-side red flags under the playbook rules. Return 3 to 10 flags, most severe first. If the document is not a lease, set is_lease=false, keep text fields short, and return no flags.`;
   }
   const keys = ALL_FIELDS.filter((f) => f.call === call).map((f) => `- ${f.key}: ${f.label}. ${f.hint}`).join("\n");
-  return `Task: extract these abstract fields from the lease. Return every field.\n${keys}`;
+  return `Task: extract these abstract fields from the lease. Return exactly one entry in "fields" for every key below, in this order, each key once.\n${keys}`;
 }
 
 function leaseDocBlock(text, title) {
@@ -230,7 +230,9 @@ async function runStructured(call, text, title, effort, onStarted = null) {
   if (msg.stop_reason === "refusal") throw new Error("The model declined to process this document.");
   if (msg.stop_reason === "max_tokens") throw new Error("The abstract was cut off (output limit).");
   const raw = msg.content.filter((b) => b.type === "text").map((b) => b.text).join("");
-  return { data: JSON.parse(raw), usage: msg.usage };
+  let data = JSON.parse(raw);
+  if (call !== "C") data = Object.fromEntries((data.fields || []).map(({ key, ...rest }) => [key, rest]));
+  return { data, usage: msg.usage };
 }
 
 // ---------- quote verification ----------
@@ -495,3 +497,4 @@ export function mapCitationBlocks(content, docMap) {
   }
   return out;
 }
+export { fieldsSchemaFor, metricsSchema };

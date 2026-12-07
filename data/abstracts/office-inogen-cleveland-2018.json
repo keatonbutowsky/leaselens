@@ -1,0 +1,720 @@
+{
+ "is_lease": true,
+ "property_type": "office",
+ "one_line": "7-year base-year (2018) office lease, 22,100 RSF, 1 American Road, Brooklyn (Cleveland) OH, about 2% annual bumps, phased rent abatement equal to about 8 months",
+ "summary": "Inogen leases 22,100 RSF of second-floor office space for 7 lease years starting at $11.95/SF ($264,095/yr), with roughly 2% annual steps to $13.46/SF. Rent is heavily abated in the first 18 months (about $181,500, roughly 8.2 months of rent). The owner also funds up to $442,000 in phased TI, of which about $243,100 is not repaid, and pays a 5% broker commission. Expenses pass through over a 2018 base year with gross-up, but taxes are capped at 10% a year and controllable costs at 5% a year. Key tenant rights include office and warehouse expansion options, a 60-month holdback on expansion space, ROFRs, and one 5-year renewal at a fixed 2.5% bump. Main risks are the low one-month deposit with no guaranty, below-market holdover protection, a broad landlord environmental indemnity, and no recovery of unamortized concessions on default.",
+ "metrics": {
+  "rentable_sf": 22100,
+  "term_months": 84,
+  "year1_base_rent_annual": 264095,
+  "year1_rent_psf_annual": 11.95,
+  "annual_escalation_pct": 2,
+  "free_rent_months": 8.2,
+  "security_deposit_amount": 24788.83,
+  "renewal_option_count": 1,
+  "renewal_option_years_each": 5,
+  "has_early_termination": false,
+  "has_rofr_rofo": true,
+  "has_guaranty": false,
+  "expense_structure": "base_year",
+  "has_expense_cap": true,
+  "holdover_pct": 150
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "Cleveland American, LLC and Holdings Cleveland American, LLC, both Delaware limited liability companies (collectively, Landlord). Each landlord party is jointly and severally liable.",
+   "found": true,
+   "quote": "THIS LEASE AGREEMENT (“Lease”), dated as of May 31, 2017, is made by and among CLEVELAND AMERICAN, LLC, a Delaware limited liability company, and HOLDINGS CLEVELAND AMERICAN, LLC, a Delaware limited liability company (collectively, “Landlord”), and INOGEN, INC., a Delaware corporation (“Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 5713,
+    "end": 6010,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "Inogen, Inc., a Delaware corporation.",
+   "found": true,
+   "quote": "THIS LEASE AGREEMENT (“Lease”), dated as of May 31, 2017, is made by and among CLEVELAND AMERICAN, LLC, a Delaware limited liability company, and HOLDINGS CLEVELAND AMERICAN, LLC, a Delaware limited liability company (collectively, “Landlord”), and INOGEN, INC., a Delaware corporation (“Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 5713,
+    "end": 6010,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "About 22,100 RSF of office space on the 2nd floor of a multi-tenant building at 1 American Road. Paragraph 1.1 says Brooklyn, Ohio; the Lease Summary says Cleveland, Ohio 44144. Tenant has options to add 15,425 RSF of warehouse space and office expansion space.",
+   "found": true,
+   "quote": "Premises means approximately 22,100 rentable square feet of office space on the second floor of the Building, as outlined on the site plan attached as Exhibit A.",
+   "section": "Lease Summary, Item B",
+   "loc": {
+    "start": 2708,
+    "end": 2869,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Premises: 22,100 RSF. Office Rentable Area of the Building: 504,942 SF, giving a Tenant's Office Share of 4.38%. Industrial Rentable Area: 892,800 SF. The optional Warehouse Space is 15,425 RSF.",
+   "found": true,
+   "quote": "Tenant’s Office Share means 4.38%, computed by dividing the Rentable Area of the Premises by the Office Rentable Area of the Building.",
+   "section": "Paragraph 5.1.T",
+   "loc": {
+    "start": 41947,
+    "end": 42081,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "Office purposes and customary related uses only. If Tenant adds the Warehouse Space, it may be used for warehouse purposes only. Landlord will not unreasonably withhold consent to a substantially similar change in use, subject to listed conditions.",
+   "found": true,
+   "quote": "Tenant shall use and occupy the Premises throughout the Term of this Lease for office purposes and uses customarily associated therewith, and for no other purpose.",
+   "section": "Paragraph 7",
+   "loc": {
+    "start": 50743,
+    "end": 50906,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "Dated as of May 31, 2017 (2017-05-31).",
+   "found": true,
+   "quote": "THIS LEASE AGREEMENT (“Lease”), dated as of May 31, 2017, is made by and among CLEVELAND AMERICAN, LLC, a Delaware limited liability company, and HOLDINGS CLEVELAND AMERICAN, LLC, a Delaware limited liability company (collectively, “Landlord”), and INOGEN, INC., a Delaware corporation (“Tenant”).",
+   "section": "Preamble",
+   "loc": {
+    "start": 5713,
+    "end": 6010,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "The term starts on the Occupancy Date, when Landlord's Work is substantially complete. Rent starts on the Commencement Date, which is the later of 90 days after the Occupancy Date or August 1, 2017. There is no outside delivery date, so rent start depends on delivery (PB-TERM-01, medium).",
+   "found": true,
+   "quote": "The term “Commencement Date” as used herein shall mean the later to occur of the following: (i) the day that is ninety (90) days after the Occupancy Date; or (ii) August 1, 2017.",
+   "section": "Paragraph 2.2",
+   "loc": {
+    "start": 22567,
+    "end": 22745,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "The day before the 7th anniversary of the Commencement Date. If that day is not the last day of a month, the term runs to the end of that calendar month.",
+   "found": true,
+   "quote": "The term of this Lease (the “Initial Term”) shall commence on the Occupancy Date and expire on the day immediately preceding the seventh (7th) anniversary of the Commencement Date, unless extended or terminated earlier by law or by any provision of this Lease (as may be extended, the “Term”).",
+   "section": "Paragraph 2.1",
+   "loc": {
+    "start": 21559,
+    "end": 21852,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "About 7 years from the Commencement Date, plus the pre-commencement period from the Occupancy Date (at least about 90 days). Tenant may extend the Initial Term to 5 years after an Office Increment Commencement Date if it expands into office space.",
+   "found": true,
+   "quote": "Term means the period from the Occupancy Date through and including the day immediately preceding the seventh (7th) anniversary of the Commencement Date.",
+   "section": "Lease Summary, Item C",
+   "loc": {
+    "start": 2894,
+    "end": 3047,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "One 5-year option, with notice at least 9 months before expiration. Option rent equals the prior 12 months' Base Rent plus 2.5%, then rises 2.5% a year cumulatively. Tenant must not be in Default and must have had no more than 3 Defaults. The option is personal to Tenant and Permitted Transferees. Landlord must recarpet and repaint.",
+   "found": true,
+   "quote": "Tenant shall give written notice to Landlord, indicating Tenant’s desire to exercise the Option to Extend as set forth in this Paragraph 34.1 (an “Option Exercise Notice”) at least nine (9) months before the then‑scheduled expiration of the Term, time being of the essence.",
+   "section": "Paragraph 34.1",
+   "loc": {
+    "start": 137485,
+    "end": 137758,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "Face rent is $11.95/RSF (LY1) rising to $13.46/RSF (LY7), but reduced monthly amounts apply: LY1 $5,975 (months 1-6) and $11,950 (months 7-12); LY2 $18,285 then $22,449.92; LY3 $22,891.92; LY7 $24,788.83. Total base rent is about $1,781,829 (computed). Concessions likely exceed 20% (PB-RENT-01).",
+   "found": true,
+   "quote": "Tenant shall pay to Landlord as base rent (“Base Rent”) for the Premises, without notice or demand and without abatement, deduction, offset or setoff, the following rent schedule:",
+   "section": "Paragraph 3.1",
+   "loc": {
+    "start": 24521,
+    "end": 24700,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "Fixed annual PSF steps of about 2% a year ($11.95, $12.19, $12.43, $12.68, $12.94, $13.19, $13.46). Some steps fall slightly below 2% (for example, LY6 is about 1.9%), so check PB-ESC-02 (medium). Option term and extended term increase 2.5% a year cumulatively.",
+   "found": true,
+   "quote": "and Base Rent for the Premises for each twelve (12) consecutive month period thereafter shall increase by two and one-half percent (2.5%), on a cumulative basis.",
+   "section": "Paragraph 34.2.A",
+   "loc": {
+    "start": 139150,
+    "end": 139311,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "Partial base rent reduction in LY1 and the first half of LY2, worth about $181,535 versus scheduled rent (computed). There is also no Base Rent or Additional Rent in the temporary space before the Commencement Date. The abatement has no clawback on default (PB-FREE-01, medium).",
+   "found": true,
+   "quote": "Notwithstanding, there shall be a partial reduction in Base Rent as follows:",
+   "section": "Paragraph 3.1",
+   "loc": {
+    "start": 24903,
+    "end": 24979,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "5% late charge on any amount not received by the 5th business day of the month, plus a $50 fee for returned checks. Interest of 15% per annum (or the maximum lawful rate, if less) applies to amounts Landlord advances on Tenant's behalf, in addition to the late charge.",
+   "found": true,
+   "quote": "Accordingly, if any installment of Rent or other payment under this Lease is not received by Landlord on or before the fifth (5th) business day of the month in which such Rent or other payment is due, Tenant shall pay a late charge equal to five percent (5%) of such overdue amounts.",
+   "section": "Paragraph 3.3",
+   "loc": {
+    "start": 26499,
+    "end": 26782,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Base year (modified gross) lease with a 2018 calendar-year base. Tenant pays its share of increases in operating expenses, insurance and taxes over the base year, with a gross-up to 100% occupancy. Tenant also pays its own utilities and janitorial directly.",
+   "found": true,
+   "quote": "Additional Rent means (i) Tenant’s Office Share of the increase in Office Project Expenses (calculated as increases over the Base Year) and (ii) Tenant’s Industrial Share of the increase in Industrial Project Expenses (calculated as increases over the Base Year), payable monthly in advance together with Base Rent.",
+   "section": "Lease Summary, Item H",
+   "loc": {
+    "start": 3925,
+    "end": 4240,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "Tenant pays 4.38% of increases over 2018 in Office Common, Insurance and Tax Expenses, plus an Industrial Share if it takes warehouse space. Payments are monthly estimates starting after the Base Year, with a year-end statement but no fixed deadline. Management fee is capped at 5%. Audit window is 24 months; Landlord pays audit costs if overcharge exceeds $6,000.",
+   "found": true,
+   "quote": "In addition to Base Rent, beginning on the first day of the first month after the Base Year, Tenant shall pay to Landlord, monthly, in advance, one-twelfth (1/12) of the Additional Rent due for each Computation Year, in an amount estimated by Landlord and billed by Landlord to Tenant (the “Estimated Expenses”).",
+   "section": "Paragraph 5.2",
+   "loc": {
+    "start": 43317,
+    "end": 43629,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Controllable Expenses are capped at 5% growth over the prior year; taxes, insurance, snow removal and common-area utilities are excluded from the cap. Taxes are separately capped at 10% a year (PB-TAX-01). Exhibit F exclusions include reserves, hazardous materials and most capital items, except code-required, cost-saving or repeat replacements, amortized.",
+   "found": true,
+   "quote": "In addition, for purposes of computing Tenant’s Office Share of Office Project Expenses for any calendar year, in no event shall \"Controllable Expenses\" for any calendar year increase by more than five percent (5%) over the Controllable Expenses from the immediately preceding calendar year.",
+   "section": "Paragraph 5.1.T",
+   "loc": {
+    "start": 42460,
+    "end": 42751,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "Tenant pays its Office Share (4.38%) of increases in Office Tax Expenses over the 2018 base year. Taxes include reassessment on change of ownership. However, tax increases are capped at 10% a year, so Landlord absorbs any excess (PB-TAX-01, high). Tenant pays its own personal property taxes.",
+   "found": true,
+   "quote": "Notwithstanding the foregoing, for purposes of computing Tenant’s Office Share of Office Tax Expenses for any calendar year, in no event shall Office Tax Expenses for any calendar year increase by more than ten percent (10%), calculated on a cumulative and compounded basis, over the Office Tax Expenses from the immediately preceding calendar year.",
+   "section": "Paragraph 5.1.T",
+   "loc": {
+    "start": 42952,
+    "end": 43301,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "Tenant must carry: special-form property at 100% replacement cost; CGL of at least $3,000,000 per occurrence; workers' comp with $1M employer liability; and $1M auto. Insurers must be rated A-VII. Landlord and its manager are additional insureds, certificates are required, and there is a mutual waiver of subrogation. Landlord's insurance costs pass through above the base year.",
+   "found": true,
+   "quote": "All such insurance policies shall be on an occurrence basis and not a claims-made basis, contain a standard separation-of-insureds provision, and shall name Landlord, its property manager IRG Realty Advisors, LLC (or such other property manager designated by Landlord), any on-site manager, and their respective agents, employees, and representatives as additional insureds on a primary and non‑contributory basis.",
+   "section": "Paragraph 14.2",
+   "loc": {
+    "start": 88912,
+    "end": 89326,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant pays all utilities, plus janitorial and pest control, in addition to Rent. Landlord may separately meter at its own cost or bill Tenant's share by submeter or survey. Business-hours HVAC is included in Office Common Expenses. After-hours HVAC is at Landlord's actual cost, capped at $20 per hour.",
+   "found": true,
+   "quote": "Tenant shall pay all service charges and utility deposits and fees for water, electricity, sewage, janitorial, gas, telephone, pest control and any other utility services furnished to the Premises (“Utilities”) during the entire Term of this Lease.",
+   "section": "Paragraph 9",
+   "loc": {
+    "start": 67614,
+    "end": 67862,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "$24,788.83 cash (one month's Base Rent), topped up within 10 days of each rent increase, non-interest bearing, refunded 30 days after expiration/vacating. No burn-down. Flag PB-SEC-01 (high) if tenant is unrated or small: under 2 months' rent. Flag PB-SEC-03 (low): no successor-landlord deposit language.",
+   "found": true,
+   "quote": "Upon execution of this Lease, Tenant shall pay to Landlord a security deposit for the faithful performance of Tenant’s obligations under this Lease in the amount of $24,788.83, based on one month’s Base Rent (the “Security Deposit”).",
+   "section": "Section 4",
+   "loc": {
+    "start": 27953,
+    "end": 28186,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Consent not unreasonably withheld, with no objective grounds listed; $1,000 cap on landlord legal fees. Affiliate/successor transfers allowed without consent if assumption is delivered and net worth test is met. Tenant stays liable. 50% profit share after costs. No recapture. Flags: PB-ASSIGN-01 (high), PB-ASSIGN-03 (medium).",
+   "found": true,
+   "quote": "In the event of any Assignment or Sublease, including without limitation, a Permitted Transfer, if Tenant receives any payment from any assignee or sublessee in excess of the monthly Rent payable by Tenant under this Lease (after Tenant is first reimbursed for out-of-pocket, direct and reasonable sublease costs such as commissions, free rent, TI Allowances), then Tenant shall pay to Landlord, on a monthly basis, fifty percent (50%) of any such excess amount.",
+   "section": "Section 28.2",
+   "loc": {
+    "start": 126523,
+    "end": 126985,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No exclusive or radius clause. Use limited to office (warehouse/assembly use if Warehouse Space is added), 'for no other purpose'. Change of use requires landlord consent subject to listed conditions. No uses that raise insurance rates.",
+   "found": true,
+   "quote": "Tenant shall use and occupy the Premises throughout the Term of this Lease for office purposes and uses customarily associated therewith, and for no other purpose.",
+   "section": "Section 7",
+   "loc": {
+    "start": 50743,
+    "end": 50906,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Office expansion option (min 5,000 RSF increments), first 60 months; space held off-market 60 months. Warehouse option (15,425 RSF) in Year 1. Warehouse expansion right. Office and warehouse ROFRs (match rights). All conditioned on no default. No purchase right. Flag PB-EXP-01 (medium): ROFR rather than ROFO.",
+   "found": true,
+   "quote": "Landlord agrees that it will not lease any portion of the Potential Office Expansion Space to a third party until the date that is sixty (60) months after the Occupancy Date, without obtaining Tenant’s prior written consent, which shall not be unreasonably withheld, conditioned or delayed.",
+   "section": "Section 1.3.A",
+   "loc": {
+    "start": 10305,
+    "end": 10595,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "Free parking, initially at least 10 spaces/1,000 RSF (221 spaces, computed). If Landlord relocates parking, the minimum is 6/1,000 nonexclusive (about 132 spaces, computed). Optional preferred spaces up to 1/1,000 (about 22, computed); tenant pays signage. Manual review against site plan.",
+   "found": true,
+   "quote": "The Parking Facilities shall initially contain at least ten (10) surface spaces per one thousand (1,000) rentable square feet of the Premises in the parking area(s) located adjacent to the Premises free of charge during the Term or any extension thereof.",
+   "section": "Section 6",
+   "loc": {
+    "start": 48531,
+    "end": 48785,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "Landlord's Work at Landlord's cost, plus four allowances: $120,000 + flooring/paint, $120,000, $120,000, $82,000 = $442,000 (~$20.00/RSF, computed). Amounts over $66,000 ($45,100 for Phase 4) are repaid at 8% over the term. Rent offset if allowance paid late. Office Increment allowance $20/RSF, amortized. Flag PB-FREE-02 (high): no recovery of unrepaid allowance on default.",
+   "found": true,
+   "quote": "Any portion of the Phase 1 Allowance in excess of $66,000.00 shall be amortized over the Initial Term at an interest rate equal to eight percent (8%) per annum commencing upon the date that Landlord pays such portion of the Phase 1 Allowance to Tenant and such amortized amount shall be paid by Tenant to Landlord on a monthly basis during the Initial Term, in the same manner of payment provided in this Lease for Rent.",
+   "section": "Section 13.B",
+   "loc": {
+    "start": 78325,
+    "end": 78745,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Landlord maintains, repairs and replaces structure, roof, foundation, exterior walls, windows, shared building systems (HVAC, electrical, plumbing), common areas, parking and grounds. Costs are passed through as common expenses unless excluded. Landlord supplies business-hours HVAC; after-hours capped at $20/hour. Capital-item wording in Exhibit F item 8 is internally inconsistent; manual review (PB-MAINT-01).",
+   "found": true,
+   "quote": "The costs of all of the foregoing items shall be included in the Office Common Expenses and/or the Industrial Common Expenses unless such item is expressly excluded on Exhibit F.",
+   "section": "Section 10.A",
+   "loc": {
+    "start": 69914,
+    "end": 70092,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Tenant accepts the Premises as-is (except latent defects). Tenant repairs and replaces interior items: fixtures, ceilings, floors, non-load-bearing walls, interior glass/doors, lighting, and plumbing/electrical within the Premises. Also pest control, damage it causes, janitorial and security. Shared HVAC is the landlord's; tenant handles VAVs in the Premises (Exhibit D-3).",
+   "found": true,
+   "quote": "Tenant’s obligations shall include restorations, replacements or renewals when necessary to keep the Premises and all improvements thereon or a part thereof in good order, condition and state of repair.",
+   "section": "Section 11",
+   "loc": {
+    "start": 72840,
+    "end": 73042,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Consent (not unreasonably withheld) for work over $15,000. Structural or building-system changes need consent at landlord's sole discretion. Initial TI pre-approved and never removed. Landlord may require removal of unconsented work (30 days' notice) or of consented work if designated at consent. Lien bond 150%. 10 days' notice before work.",
+   "found": true,
+   "quote": "All alterations, improvements or changes shall remain a part of and be surrendered with the Premises, (A) unless Landlord directs their removal under Paragraph 23, or (B) unless Landlord and Tenant agree otherwise prior to installation of such alterations, improvements or changes.",
+   "section": "Section 13.A",
+   "loc": {
+    "start": 75558,
+    "end": 75839,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Landlord must repair partial damage fixable within 180 days, with no insurance-proceeds limit. Landlord may terminate within 60 days if repair exceeds 180 days or 33⅓% of cost. Over 75% damage ends the lease. Proportional rent abatement; no tenant termination. Either party may terminate on an unsuitable partial taking; tenant may claim its leasehold estate. Flags: PB-CAS-01 (high), PB-CAS-03 (low).",
+   "found": true,
+   "quote": "In the event of a partial destruction of the Building during the Term of this Lease from any cause, Landlord shall forthwith repair the same, so long as such repair can reasonably be made within one hundred eighty (180) days after the happening of such destruction under applicable laws and regulations.",
+   "section": "Section 19.1",
+   "loc": {
+    "start": 108560,
+    "end": 108863,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary default: 3 days after written notice (notice needed each time). Non-monetary: 10 business days, extendable up to 90 days. Remedies: continue the lease, terminate and recover rent less avoidable loss, or eviction. 15% interest; 5% late charge after the 5th business day; no punitive damages. Flag PB-DEF-01 (medium): notice required before every late payment.",
+   "found": true,
+   "quote": "Continue this Lease in effect by not terminating Tenant’s right to possession of the Premises, and thereby be entitled to enforce all Landlord’s rights and remedies under this Lease, including the right to recover the Rent specified in this Lease as it becomes due under this Lease; or",
+   "section": "Section 22.A",
+   "loc": {
+    "start": 116124,
+    "end": 116409,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Month-to-month. Base Rent at 150% of the last month's Base Rent, but the first 30 days at 100%. No holdover damages or indemnity stated. Flag PB-HOLD-01 (high): first 30 days at the same rent.",
+   "found": true,
+   "quote": "Unless Landlord agrees otherwise in writing, Base Rent during the hold-over period shall be equal to one hundred fifty percent (150%) of the Base Rent for the last month of the Term until Tenant vacates the Premises. The foregoing notwithstanding, the first thirty (30) days shall be at one hundred percent (100%).",
+   "section": "Section 24",
+   "loc": {
+    "start": 120753,
+    "end": 121067,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Subordination is self-operative but conditioned on mortgagee non-disturbance. Tenant signs an SNDA within 10 business days; the form may include provisions reasonably requested by Tenant. Estoppel due within 10 business days. Landlord is attorney-in-fact on failure, plus damages. Financial statements up to twice a year. Attornment to successor landlord.",
+   "found": true,
+   "quote": "The provisions of this Paragraph 32 shall be self‑operative, and no further instrument of subordination shall be necessary.",
+   "section": "Section 32.2",
+   "loc": {
+    "start": 132221,
+    "end": 132344,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "No hazardous materials without consent, except ordinary cleaning and office supplies. Tenant remediates and indemnifies for its contamination (conditioned on landlord sharing reports and Phase I access). Landlord indemnifies for pre-existing or Occupancy Date contamination, including injury, limited to its own affirmative acts. No baseline report. Survives. Flag PB-ENV-01 (high).",
+   "found": true,
+   "quote": "Landlord’s obligations under this Paragraph 8.6 shall be specifically limited to affirmative acts of Landlord, and shall not include the acts or omissions of any other tenants of the Property or other persons.",
+   "section": "Section 8.6",
+   "loc": {
+    "start": 65384,
+    "end": 65593,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-TAX-01",
+   "title": "Tax pass-through capped at 10% a year",
+   "severity": "high",
+   "finding": "Tenant's share of tax increases is capped at 10% a year, compounded. Any reassessment after a sale or improvement that raises taxes faster than that is absorbed by the owner. The same cap applies to industrial taxes.",
+   "quote": "Notwithstanding the foregoing, for purposes of computing Tenant’s Office Share of Office Tax Expenses for any calendar year, in no event shall Office Tax Expenses for any calendar year increase by more than ten percent (10%), calculated on a cumulative and compounded basis, over the Office Tax Expenses from the immediately preceding calendar year.",
+   "section": "Section 5.1.T",
+   "loc": {
+    "start": 42952,
+    "end": 43301,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-HOLD-01",
+   "title": "Weak holdover rent",
+   "severity": "high",
+   "finding": "Holdover is month-to-month. The first 30 days are at 100% of the last rent, then 150%. There is no recovery of consequential damages (for example, a lost replacement tenant), so the tenant faces little cost for overstaying.",
+   "quote": "Unless Landlord agrees otherwise in writing, Base Rent during the hold-over period shall be equal to one hundred fifty percent (150%) of the Base Rent for the last month of the Term until Tenant vacates the Premises. The foregoing notwithstanding, the first thirty (30) days shall be at one hundred percent (100%).",
+   "section": "Section 24",
+   "loc": {
+    "start": 120753,
+    "end": 121067,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-FREE-02",
+   "title": "Unamortized TI not recoverable on default",
+   "severity": "high",
+   "finding": "Four allowances total up to $442,000. Only amounts above $66,000 per phase ($45,100 for Phase 4) are repaid, so about $243,100 (computed) plus Landlord's Work is unrecovered. The lease has no express repayment on default, and the tenant may offset unpaid allowances against rent.",
+   "quote": "Landlord shall provide an allowance (the “Phase 2 Allowance”) in the aggregate amount not to exceed $120,000.00 for Approved Costs, provided, however, in no event shall FF&E Costs exceed twenty percent (20%) of the Phase 2 Allowance.",
+   "section": "Section 13.C",
+   "loc": {
+    "start": 79072,
+    "end": 79305,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ENV-01",
+   "title": "Broad landlord environmental indemnity, no baseline",
+   "severity": "high",
+   "finding": "The owner indemnifies the tenant for any prior or pre-existing contamination, including death or injury claims. No baseline report defines what existed at delivery, so the owner bears open-ended legacy risk.",
+   "quote": "Landlord shall indemnify, defend (by counsel reasonably acceptable to Tenant), protect, and hold Tenant, each of Tenant’s directors, managers, officers, shareholders, members, partners, employees, representatives, agents, and attorneys, and the respective successors and assigns of all of the foregoing persons free and harmless from and against any and all claims, actions, causes of action",
+   "section": "Section 8.6",
+   "loc": {
+    "start": 63859,
+    "end": 64250,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-CAS-01",
+   "title": "Restoration not limited to insurance proceeds",
+   "severity": "high",
+   "finding": "For partial damage repairable within 180 days and under 33⅓% of replacement cost, the owner must repair. There is no termination right if insurance proceeds are short or the lender keeps them. The total-destruction threshold is 75%.",
+   "quote": "In the event of a partial destruction of the Building during the Term of this Lease from any cause, Landlord shall forthwith repair the same, so long as such repair can reasonably be made within one hundred eighty (180) days after the happening of such destruction under applicable laws and regulations.",
+   "section": "Section 19.1",
+   "loc": {
+    "start": 108560,
+    "end": 108863,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "One-month deposit, no guaranty",
+   "severity": "high",
+   "finding": "Security is a cash deposit of one month's rent ($24,788.83), against about $680,000+ (computed) of upfront concessions and TI. There is no letter of credit and no guaranty.",
+   "quote": "Upon execution of this Lease, Tenant shall pay to Landlord a security deposit for the faithful performance of Tenant’s obligations under this Lease in the amount of $24,788.83, based on one month’s Base Rent (the “Security Deposit”).",
+   "section": "Section 4",
+   "loc": {
+    "start": 27953,
+    "end": 28186,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-01",
+   "title": "Reasonableness consent standard with no objective grounds",
+   "severity": "high",
+   "finding": "Consent to assignment or sublease cannot be unreasonably withheld, and no credit, experience or use criteria are listed. Change of control is not expressly treated as a transfer, and affiliate or successor transfers need only notice, assumption and a net worth test.",
+   "quote": "without Landlord’s prior written consent in each instance, which consent may not be unreasonably withheld, conditioned or delayed by Landlord.",
+   "section": "Section 28.1",
+   "loc": {
+    "start": 124568,
+    "end": 124710,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RENT-01",
+   "title": "Concessions exceed about 20% of face rent",
+   "severity": "medium",
+   "finding": "Abatement of about $181,500 plus about $243,100 of non-repaid TI equals about 21.6% (computed) of the roughly $1.96M face base rent. That is before Landlord's Work and the 5% broker commission, so net effective rent is well below face.",
+   "quote": "Months 1-6 of Lease Year 1: $5,975.00 per month",
+   "section": "Section 3.1",
+   "loc": {
+    "start": 24981,
+    "end": 25028,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-OPEX-02",
+   "title": "Controllable expense cap is non-cumulative",
+   "severity": "medium",
+   "finding": "Controllable expenses are capped at 5% over the prior year's actual costs. Unused cap room in low-growth years cannot be carried forward, so spikes after flat years are partly absorbed by the owner.",
+   "quote": "In addition, for purposes of computing Tenant’s Office Share of Office Project Expenses for any calendar year, in no event shall \"Controllable Expenses\" for any calendar year increase by more than five percent (5%) over the Controllable Expenses from the immediately preceding calendar year.",
+   "section": "Section 5.1.T",
+   "loc": {
+    "start": 42460,
+    "end": 42751,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-EXP-01",
+   "title": "Tenant ROFR (match right) on space plus expansion holdback",
+   "severity": "medium",
+   "finding": "The tenant holds ROFRs on contiguous office space and adjacent warehouse space, which can chill third-party deals. Separately, the owner cannot lease the office expansion space to others for 60 months without tenant consent.",
+   "quote": "Tenant shall have a right of first refusal to lease the ROFR Space set forth in the Space Offer Notice on the same terms, conditions, and rental rate described in the Space Offer Notice",
+   "section": "Section 35.A",
+   "loc": {
+    "start": 141543,
+    "end": 141728,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 44,
+  "verified": 44,
+  "verified_pct": 100,
+  "fields_found": 34,
+  "fields_total": 41,
+  "seconds": 82.5,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 27791,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 188337
+  }
+ },
+ "generated_at": "2026-12-07T01:16:19.844Z"
+}

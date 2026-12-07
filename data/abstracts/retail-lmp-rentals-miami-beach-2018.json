@@ -1,0 +1,720 @@
+{
+ "is_lease": true,
+ "property_type": "retail",
+ "one_line": "~12.6-month modified gross retail lease, 651 SF, 506 Washington Ave, Miami Beach FL, $3,800/mo, one 1-year renewal at $4,000/mo",
+ "summary": "Short-term shopping center lease of 651 SF to a luxury car rental operator. Base rent is $3,800/month ($45,600/yr computed, about $70.05/SF), starting May 1, 2018 through April 30, 2019, with one 1-year renewal at $4,000/month. The lease does not pass through property taxes, CAM or landlord insurance (tenant pays only utilities and its own costs), while the landlord keeps roof, structure and common areas. There is no stated security deposit amount or guaranty, a contradictory assignment consent standard, a soft estoppel duty, a waived landlord lien, and no prevailing-party attorney fee recovery (Section 17.05).",
+ "metrics": {
+  "rentable_sf": 651,
+  "term_months": 12.6,
+  "year1_base_rent_annual": 45600,
+  "year1_rent_psf_annual": 70.05,
+  "annual_escalation_pct": 5.26,
+  "free_rent_months": 0.6,
+  "security_deposit_amount": null,
+  "renewal_option_count": 1,
+  "renewal_option_years_each": 1,
+  "has_early_termination": false,
+  "has_rofr_rofo": false,
+  "has_guaranty": false,
+  "expense_structure": "modified_gross",
+  "has_expense_cap": null,
+  "holdover_pct": 200
+ },
+ "fields": [
+  {
+   "key": "landlord",
+   "label": "Landlord",
+   "group": "Parties and premises",
+   "value": "615 – 5th Street, Corp., a Florida for-profit corporation",
+   "found": true,
+   "quote": "This LEASE AGREEMENT (“Lease”) is made as of the 12th day of April 2018 (“Effective Date”), by and between 615 – 5th street, corp., a Florida for-profit corporation (“Landlord”), and LMP Finance LLC. DBA LMP Rentals Delaware Corporation (“Tenant”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 62,
+    "end": 309,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant",
+   "label": "Tenant",
+   "group": "Parties and premises",
+   "value": "LMP Finance LLC. DBA LMP Rentals. The lease also calls it a Delaware Corporation, which conflicts with the LLC name; confirm the correct legal entity. Signed by Sam Tawfik as G.P.",
+   "found": true,
+   "quote": "This LEASE AGREEMENT (“Lease”) is made as of the 12th day of April 2018 (“Effective Date”), by and between 615 – 5th street, corp., a Florida for-profit corporation (“Landlord”), and LMP Finance LLC. DBA LMP Rentals Delaware Corporation (“Tenant”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 62,
+    "end": 309,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "guarantor",
+   "label": "Guarantor",
+   "group": "Parties and premises",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "premises",
+   "label": "Premises and address",
+   "group": "Parties and premises",
+   "value": "Store number 506 Washington Avenue, Miami Beach, FL 33139, in a Shopping Center in Miami-Dade County, Florida. The site plan (Exhibit A) and legal description (Exhibit B) are blank in this copy.",
+   "found": true,
+   "quote": "which premises is identified as store number 506 Washington Avenue (the “Leased Premises”), containing approximately 651 square feet, which amount shall be deemed conclusive for all purposes under this Lease.",
+   "section": "Section 1.01",
+   "loc": {
+    "start": 1966,
+    "end": 2174,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "rentable_sf",
+   "label": "Rentable square feet",
+   "group": "Parties and premises",
+   "value": "Approximately 651 sf, stated as gross useable area and deemed conclusive. The Shopping Center totals approximately 14,000 sf.",
+   "found": true,
+   "quote": "which premises is identified as store number 506 Washington Avenue (the “Leased Premises”), containing approximately 651 square feet, which amount shall be deemed conclusive for all purposes under this Lease.",
+   "section": "Section 1.01; Lease Summary (j)",
+   "loc": {
+    "start": 1966,
+    "end": 2174,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "permitted_use",
+   "label": "Permitted use",
+   "group": "Parties and premises",
+   "value": "Luxury car rental store only, with no other use without Landlord's written approval. No exclusive parking, customer parking only, no employee parking and no storing rental cars in the lot. Leftover template text (medical waste in 7.02(d), primary care services in 23.22) does not fit this use.",
+   "found": true,
+   "quote": "For the operation of a luxury car rental store. No exclusive parking rights are granted. Parking is for customers only.",
+   "section": "Lease Summary (m); Section 4.01",
+   "loc": {
+    "start": 1224,
+    "end": 1343,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_date",
+   "label": "Lease date",
+   "group": "Term",
+   "value": "April 12, 2018 (2018-04-12), the Effective Date",
+   "found": true,
+   "quote": "This LEASE AGREEMENT (“Lease”) is made as of the 12th day of April 2018 (“Effective Date”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 62,
+    "end": 152,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "commencement",
+   "label": "Commencement date",
+   "group": "Term",
+   "value": "Lease Commencement Date: April 12, 2018 (2018-04-12). Rent Commencement Date: May 1, 2018 (2018-05-01). Both are fixed calendar dates.",
+   "found": true,
+   "quote": "The term of this Lease shall commence on the date set forth in Section (f) of the Lease Summary and shall continue until the Lease Expiration Date as set forth in section (g) of the Lease Summary.",
+   "section": "Section 1.03; Lease Summary (f), (h)",
+   "loc": {
+    "start": 3297,
+    "end": 3493,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expiration",
+   "label": "Expiration date",
+   "group": "Term",
+   "value": "April 30, 2019 (2019-04-30)",
+   "found": true,
+   "quote": "Lease Expiration Date: April 30, 2019",
+   "section": "Lease Summary (g)",
+   "loc": {
+    "start": 719,
+    "end": 756,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "initial_term",
+   "label": "Initial term",
+   "group": "Term",
+   "value": "About 12.6 months, April 12, 2018 to April 30, 2019, including 12 rent-paying months from May 1, 2018 (computed).",
+   "found": true,
+   "quote": "The term of this Lease shall commence on the date set forth in Section (f) of the Lease Summary and shall continue until the Lease Expiration Date as set forth in section (g) of the Lease Summary.",
+   "section": "Section 1.03",
+   "loc": {
+    "start": 3297,
+    "end": 3493,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "renewal_options",
+   "label": "Renewal options",
+   "group": "Term",
+   "value": "One 1-year renewal option at $4,000.00 per month. No notice window or no-default condition is stated. Article XXII begins with a stray 'None' before granting the option; clarify this.",
+   "found": true,
+   "quote": "One (1) year. Rent during the renewal period shall be $4,000.00 per month.",
+   "section": "Lease Summary (i); Article XXII",
+   "loc": {
+    "start": 820,
+    "end": 894,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "termination_option",
+   "label": "Early termination right",
+   "group": "Term",
+   "value": "No general early termination right for either party. Termination is allowed only in specific cases: Landlord after casualty (Sections 15.01, 15.02), Tenant if Center repairs exceed 270 days (Section 15.02), and either party on condemnation (Article XVI).",
+   "found": true,
+   "quote": "This Lease shall be effective as of the Effective Date and thereafter neither Landlord nor Tenant shall have the right to terminate this Lease except as specifically set forth in this Lease.",
+   "section": "Section 1.07",
+   "loc": {
+    "start": 4851,
+    "end": 5041,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "base_rent",
+   "label": "Base rent",
+   "group": "Rent",
+   "value": "$3,800.00 per month, about $45,600 per year or $70.05 per sf per year (computed). Payable monthly in advance on the 1st, without deduction or set-off.",
+   "found": true,
+   "quote": "Initial Term: Lease Year 1: 2018 - 2019: $3,800.00 per month",
+   "section": "Lease Summary (l); Section 2.01",
+   "loc": {
+    "start": 1083,
+    "end": 1143,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "escalations",
+   "label": "Rent escalations",
+   "group": "Rent",
+   "value": "No increase during the 1-year initial term. Rent rises to $4,000.00 per month for the renewal year (2019-2020), about a 5.3% increase (computed).",
+   "found": true,
+   "quote": "Renewal Term: Lease Year 2: 2019-2020: $4,000.00 per month",
+   "section": "Lease Summary (l)",
+   "loc": {
+    "start": 1145,
+    "end": 1203,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "free_rent",
+   "label": "Free rent or abatement",
+   "group": "Rent",
+   "value": "No free rent is stated. Base rent starts May 1, 2018, so April 12–30, 2018 (19 days, computed) is effectively rent-free. Separately, base rent abates after casualty under Section 15.01.",
+   "found": true,
+   "quote": "From and after the Rent Commencement Date, Tenant shall also be responsible for the payment of Base Rent.",
+   "section": "Section 1.07; Lease Summary (h)",
+   "loc": {
+    "start": 5042,
+    "end": 5147,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "percentage_rent",
+   "label": "Percentage rent",
+   "group": "Rent",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "late_charges",
+   "label": "Late charges and interest",
+   "group": "Rent",
+   "value": "If a payment is more than 5 days late: late charge equal to the lesser of the legal maximum or 7%. $75 fee for dishonored checks. No default interest on overdue rent; 12% interest plus 15% overhead applies only to repairs Landlord performs for Tenant (Section 7.02(e)).",
+   "found": true,
+   "quote": "Accordingly, in the event any rents, Additional Rents or any other payment due under this Lease should not be paid within five (5) days of the due date, Tenant shall pay to Landlord a late charge equal to the lesser of (a) the maximum amount permitted by law; or (b) seven (7%) percent.",
+   "section": "Section 17.04",
+   "loc": {
+    "start": 62271,
+    "end": 62557,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "lease_structure",
+   "label": "Lease structure",
+   "group": "Expenses",
+   "value": "Not expressly defined. Works as a gross lease: no clause passes through CAM, real estate taxes or Landlord's insurance (Section 2.06 deleted). Tenant pays utilities, its own insurance and sales tax.",
+   "found": true,
+   "quote": "Intentionally Deleted",
+   "section": "Section 2.06",
+   "loc": {
+    "start": 10412,
+    "end": 10433,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "operating_expenses",
+   "label": "Operating expenses and CAM",
+   "group": "Expenses",
+   "value": "No CAM or operating expense recovery and no pro rata share. Landlord keeps Common Areas clean and repaired at its own cost. Tenant pays its own janitorial, pest control and excess trash costs. Operating costs are charged only during holdover (Section 20.01). Flag PB-OPEX-01 (high): no recovery of expense increases.",
+   "found": true,
+   "quote": "Landlord shall keep said Common Areas clean and in good repair and available for the purposes for which they are intended.",
+   "section": "Section 2.04",
+   "loc": {
+    "start": 9498,
+    "end": 9620,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expense_caps",
+   "label": "Expense caps and exclusions",
+   "group": "Expenses",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "taxes",
+   "label": "Real estate taxes",
+   "group": "Expenses",
+   "value": "No real estate tax pass-through; Landlord effectively bears property taxes. Tenant pays sales or use tax on rent and taxes on its leasehold and personal property (Section 19.01). Flag PB-TAX-01 (high): Tenant does not bear tax increases.",
+   "found": true,
+   "quote": "Tenant shall pay, as Additional Rent under this Lease, all sales or use or excise tax imposed, levied or assessed against the Base Rent or any other charge or payment required herein by any governmental authority having jurisdiction thereover, even though the taxing statute or ordinance may purport to impose such sales tax against the Landlord.",
+   "section": "Section 2.03",
+   "loc": {
+    "start": 6690,
+    "end": 7036,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance requirements",
+   "group": "Expenses",
+   "value": "CGL of $2,000,000 combined single limit per occurrence, with Landlord as additional insured; certificate due before commencement. Property cover on fixtures and inventory at 80% of cash value, plus HVAC and business interruption. Waiver of subrogation applies. Tenant pays premium increases caused by its use.",
+   "found": true,
+   "quote": "The policy shall name Tenant as insured and Landlord, and any other person, firms or corporations designated by Landlord, as additional insured.",
+   "section": "Section 8.01; Sections 8.02, 8.03, 8.05",
+   "loc": {
+    "start": 26314,
+    "end": 26458,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "utilities",
+   "label": "Utilities",
+   "group": "Expenses",
+   "value": "Tenant pays all utilities directly: water, gas, electricity, sewer and trash. If Landlord supplies a utility, Tenant pays at filed rates as Additional Rent. Tenant also pays any water or sewer connection or meter charges. Metering method is not stated.",
+   "found": true,
+   "quote": "Tenant shall be solely responsible for and promptly pay all charges for water, gas, electricity, sewer charges or trash removal or any other utility used or consumed in the Leased Premises.",
+   "section": "Article IX",
+   "loc": {
+    "start": 33138,
+    "end": 33327,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "security_deposit",
+   "label": "Security deposit",
+   "group": "Security and credit",
+   "value": "Lease refers to a 'full Security Deposit' as a condition of effectiveness, but no amount is stated. Deposit transfers to a buyer on sale. Manual review: amount unknown, so PB-SEC-01 (high) cannot be confirmed.",
+   "found": true,
+   "quote": "The submission of this Lease for examination does not constitute a reservation of or option for the Leased Premises and this Lease becomes effective as a lease only upon execution and delivery thereof by Landlord to Tenant, and the receipt of the full Security Deposit, and if paid by check, subject to clearance.",
+   "section": "Section 23.10",
+   "loc": {
+    "start": 77376,
+    "end": 77689,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "letter_of_credit",
+   "label": "Letter of credit",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "guaranty_terms",
+   "label": "Guaranty terms",
+   "group": "Security and credit",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "assignment_sublet",
+   "label": "Assignment and subletting",
+   "group": "Rights and restrictions",
+   "value": "Landlord's prior written consent required. The text is contradictory: Landlord may refuse 'arbitrarily' but consent 'shall not be unreasonably withheld', with no objective grounds listed. Tenant stays fully liable. $15,000 admin fee. No recapture, no profit share, change of control not addressed. Flags PB-ASSIGN-01 (high), PB-ASSIGN-02 (high), PB-ASSIGN-03 (medium), PB-ASSIGN-04 (low).",
+   "found": true,
+   "quote": "It is understood that Landlord may refuse to grant consent to any assignment or subletting by Tenant with or without cause and without stating in its refusal to grant such consent the reasons for which it refuses to grant such consent arbitrarily and may not, under any circumstances, be required or compelled to grant such consent, however such consent shall not be unreasonably withheld.",
+   "section": "Section 11.01(a)",
+   "loc": {
+    "start": 37047,
+    "end": 37436,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "exclusive_use",
+   "label": "Exclusive use and use restrictions",
+   "group": "Rights and restrictions",
+   "value": "No tenant exclusive and no radius clause. Use limited to a luxury car rental store, with no other use without Landlord approval. Odd carryover in Section 23.22: Landlord may not agree to anything that bars Tenant from 'primary care services'. Recommend review.",
+   "found": true,
+   "quote": "Tenant will not use or permit, or suffer the use of the Leased Premises for any business other than that stated above.",
+   "section": "Section 4.01",
+   "loc": {
+    "start": 13311,
+    "end": 13429,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "expansion_rofr",
+   "label": "Expansion, ROFR, ROFO",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "co_tenancy",
+   "label": "Co-tenancy and go-dark",
+   "group": "Rights and restrictions",
+   "value": "No co-tenancy. Tenant must open on the Commencement Date and operate continuously during regular hours. Vacating or ceasing continuous operation is an Event of Default (Section 17.01(e)). No go-dark right.",
+   "found": true,
+   "quote": "Tenant shall occupy the Leased Premises without delay upon the Lease Commencement Date and shall conduct continuously in the Leased Premises the business, in a safe and sanitary fashion, in compliance with all applicable laws.",
+   "section": "Section 4.01",
+   "loc": {
+    "start": 13084,
+    "end": 13310,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "relocation",
+   "label": "Landlord relocation right",
+   "group": "Rights and restrictions",
+   "value": "Not stated in lease",
+   "found": false,
+   "quote": "",
+   "section": "",
+   "loc": null
+  },
+  {
+   "key": "parking",
+   "label": "Parking",
+   "group": "Rights and restrictions",
+   "value": "Non-exclusive parking in common areas. Customer parking only: no employee parking and no storing of rental cars in the lot. No set number of spaces or ratio. Landlord may change parking areas and charge parking fees (Section 2.04).",
+   "found": true,
+   "quote": "No exclusive parking rights are granted. Parking is for customers only. No employee parking is permitted.",
+   "section": "Lease Summary (m)",
+   "loc": {
+    "start": 1272,
+    "end": 1377,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "ti_allowance",
+   "label": "Tenant improvement allowance",
+   "group": "Risk allocation",
+   "value": "None. Premises are delivered 'as is' with no landlord work.",
+   "found": true,
+   "quote": "Landlord will deliver the premises to Tenant “as is”",
+   "section": "Section 3.01",
+   "loc": {
+    "start": 11209,
+    "end": 11261,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "landlord_repairs",
+   "label": "Landlord repair obligations",
+   "group": "Risk allocation",
+   "value": "Landlord maintains the roof, roof drains, outside walls, foundations, structural portions and common areas. Window and roof replacement is optional and at Landlord's cost. No pass-through or amortization of these costs and no repair vs capital definition. Flag PB-MAINT-01 (high).",
+   "found": true,
+   "quote": "Landlord agrees to repair and maintain in good order and condition the roof, roof drains, outside walls, foundations and structural portions of the Leased Premises.",
+   "section": "Section 7.01(a)",
+   "loc": {
+    "start": 19238,
+    "end": 19402,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "tenant_repairs",
+   "label": "Tenant repair obligations",
+   "group": "Risk allocation",
+   "value": "Tenant maintains all nonstructural interior items: storefront, doors, windows, glass, floors, plumbing, heating, electrical, sewage and air conditioning units, plus janitorial. If Tenant fails to repair, Landlord may do the work and bill cost plus 15% overhead plus 12% interest.",
+   "found": true,
+   "quote": "Tenant agrees to repair and maintain in good order and condition the nonstructural interior portions of the Leased Premises, including the store fronts, show windows, doors, windows, plate and window glass, and floor covering, plumbing, heating, electrical and sewage system, facilities and appliances.",
+   "section": "Section 7.02(a)",
+   "loc": {
+    "start": 22454,
+    "end": 22756,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "alterations",
+   "label": "Alterations and restoration",
+   "group": "Risk allocation",
+   "value": "Landlord's written consent required (not unreasonably withheld), with plans and code compliance shown. Improvements become Landlord's property at lease end. Landlord has no election to require removal. Tenant removes trade fixtures and restores delivery condition. Mechanic's liens must be cleared within 10 days. Flag PB-ALT-01 (medium).",
+   "found": true,
+   "quote": "All alterations, decorations, additions and improvements made by the Tenant, or made by the Landlord on the Tenant’s behalf by agreement under this Lease, shall become property of the Landlord upon expiration or early termination of the Lease.",
+   "section": "Section 6.02",
+   "loc": {
+    "start": 16011,
+    "end": 16254,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "casualty",
+   "label": "Casualty and condemnation",
+   "group": "Risk allocation",
+   "value": "Casualty: Landlord repairs at its own expense (limited to the 'as is' original obligation), not tied to insurance proceeds. Base rent abates proportionately. Landlord may terminate if damage occurs in the last 2 years, on total destruction, or if 50%+ of the center is damaged. Tenant may terminate if center repair exceeds 270 days. Condemnation: award belongs to Landlord. Flag PB-CAS-01 (high).",
+   "found": true,
+   "quote": "Whenever the Monthly Base Rent shall be abated pursuant to this Section 15.01, such abatement shall continue until the date which shall be the sooner to occur of (i) fifteen (15) days after notice by Landlord to Tenant that the Leased Premises have been substantially repaired and restored, or (ii) the date Tenant’s business operations are restored in the entire Leased Premises.",
+   "section": "Section 15.01",
+   "loc": {
+    "start": 47369,
+    "end": 47749,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "default_remedies",
+   "label": "Default and cure periods",
+   "group": "Risk allocation",
+   "value": "Monetary default: 3 days after due date, no notice required. Non-monetary: 15 days after notice, extendable without cap if diligently pursued. Remedies: termination, reletting, acceleration of remaining rent. Late fee 7% after 5 days; $75 NSF charge. No attorney fees for prevailing party. Landlord lien waived. Flags PB-DEF-01 (medium), PB-DEF-02 (medium).",
+   "found": true,
+   "quote": "In the event Tenant should fail to pay any monthly installment of rent or any other sums required to be paid hereunder, including attorneys’ fees and costs Landlord incurs enforcing this Lease, both prior to and subsequent to legal process, as and when the same become due where such failure shall continue for a period of three (3) days after its due date.",
+   "section": "Section 17.01(a)",
+   "loc": {
+    "start": 54366,
+    "end": 54723,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "holdover",
+   "label": "Holdover",
+   "group": "Risk allocation",
+   "value": "Month-to-month at Landlord's option. Rent is the lesser of 200% of last month's Base Rent or the maximum allowed by law, plus monthly operating costs. Consequential damages not addressed.",
+   "found": true,
+   "quote": "at a monthly rent equal to the lesser of (a) two hundred percent (200%) of the Monthly Base Rent payable during the last month of the Lease term; or (b) the maximum holdover rent allowed by law, for each month occupying the Leased Premises.",
+   "section": "Section 20.01",
+   "loc": {
+    "start": 69732,
+    "end": 69972,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "snda_estoppel",
+   "label": "SNDA and estoppel",
+   "group": "Risk allocation",
+   "value": "Lease is automatically subordinate. Tenant must sign confirmation within 30 days, in a form 'reasonably acceptable to Tenant'. Landlord to use best efforts to get non-disturbance. Tenant attorns on foreclosure if requested. Estoppel up to 5 times a year, with no fixed deadline and no deemed certification. Flags PB-SNDA-01 (high), PB-SNDA-02 (high).",
+   "found": true,
+   "quote": "Tenant shall endeavor to deliver such estoppel certificate to Landlord as promptly as possible, without unnecessary delay.",
+   "section": "Section 23.14",
+   "loc": {
+    "start": 80729,
+    "end": 80851,
+    "match": "exact"
+   }
+  },
+  {
+   "key": "environmental",
+   "label": "Environmental",
+   "group": "Risk allocation",
+   "value": "No Hazardous Substances may be used or stored on the Premises. Tenant complies with Environmental Laws and indemnifies Landlord, including CERCLA claims. No landlord indemnity, no ordinary-supplies carve-out, no baseline for pre-existing conditions. Radon disclosure in Section 23.24; medical waste rules in Section 7.02(d). Flag PB-ENV-01 (high, no baseline).",
+   "found": true,
+   "quote": "Tenant agrees that no Hazardous Substances (as defined hereinafter) shall be used, located, stored or processed on the Leased Premises or be brought onto any other portion of the Property by Tenant or any of its agents, employees, contractors, assigns, subtenants, guests or invitees, and no Hazardous Substances shall be released or discharged from the Leased Premises (including, but not limited to, ground water contamination).",
+   "section": "Exhibit D",
+   "loc": {
+    "start": 85062,
+    "end": 85492,
+    "match": "exact"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "rule_id": "PB-OPEX-01",
+   "title": "No recovery of operating expenses",
+   "severity": "high",
+   "finding": "The additional rent pass-through section is deleted; landlord must maintain common areas but the lease has no CAM or insurance recovery mechanism, so all cost increases stay with the owner.",
+   "quote": "Landlord shall keep said Common Areas clean and in good repair and available for the purposes for which they are intended.",
+   "section": "Section 2.04",
+   "loc": {
+    "start": 9498,
+    "end": 9620,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-TAX-01",
+   "title": "No real estate tax pass-through",
+   "severity": "high",
+   "finding": "Tenant pays only taxes on its leasehold and personal property. No share of property taxes or reassessment increases is recoverable from tenant.",
+   "quote": "Unless otherwise exempt, Tenant shall be responsible for and shall pay before delinquent all municipal, county or state taxes assessed during the Term of this Lease against any leasehold interest or personal property of any kind, owned by or placed in, upon or about the Leased Premises by the Tenant.",
+   "section": "Section 19.01",
+   "loc": {
+    "start": 66958,
+    "end": 67259,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-MAINT-01",
+   "title": "Landlord bears roof and structure with no pass-through",
+   "severity": "high",
+   "finding": "Landlord must repair roof, walls, foundations and structure at its cost with no recovery or amortization; repair vs replacement is not defined. Tenant does handle HVAC.",
+   "quote": "Landlord agrees to repair and maintain in good order and condition the roof, roof drains, outside walls, foundations and structural portions of the Leased Premises.",
+   "section": "Section 7.01(a)",
+   "loc": {
+    "start": 19238,
+    "end": 19402,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SEC-01",
+   "title": "Security deposit amount not stated",
+   "severity": "high",
+   "finding": "The lease refers to a 'full Security Deposit' but never states an amount. Confirm what was actually collected; if none, owner has no cash security from a small tenant.",
+   "quote": "The submission of this Lease for examination does not constitute a reservation of or option for the Leased Premises and this Lease becomes effective as a lease only upon execution and delivery thereof by Landlord to Tenant, and the receipt of the full Security Deposit, and if paid by check, subject to clearance.",
+   "section": "Section 23.10",
+   "loc": {
+    "start": 77376,
+    "end": 77689,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-GUAR-01",
+   "title": "Small LLC tenant with no guaranty",
+   "severity": "high",
+   "finding": "Tenant is a small LLC (described inconsistently as an LLC and a Delaware corporation) with no personal or corporate guaranty or letter of credit.",
+   "quote": "and LMP Finance LLC. DBA LMP Rentals Delaware Corporation (“Tenant”)",
+   "section": "Preamble",
+   "loc": {
+    "start": 241,
+    "end": 309,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-ASSIGN-01",
+   "title": "Contradictory assignment consent standard",
+   "severity": "high",
+   "finding": "Clause says landlord may refuse arbitrarily yet also that consent shall not be unreasonably withheld, with no objective grounds listed. The reasonableness language likely controls, weakening owner control.",
+   "quote": "It is understood that Landlord may refuse to grant consent to any assignment or subletting by Tenant with or without cause and without stating in its refusal to grant such consent the reasons for which it refuses to grant such consent arbitrarily and may not, under any circumstances, be required or compelled to grant such consent, however such consent shall not be unreasonably withheld.",
+   "section": "Section 11.01(a)",
+   "loc": {
+    "start": 37047,
+    "end": 37436,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SNDA-01",
+   "title": "Estoppel has no deadline or deemed certification",
+   "severity": "high",
+   "finding": "Tenant only must 'endeavor' to deliver estoppels promptly, on a form reasonably satisfactory to tenant; no fixed response period or consequence for failure, which can delay a sale or financing.",
+   "quote": "Tenant shall endeavor to deliver such estoppel certificate to Landlord as promptly as possible, without unnecessary delay.",
+   "section": "Section 23.14",
+   "loc": {
+    "start": 80729,
+    "end": 80851,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-SNDA-02",
+   "title": "Subordination documents subject to tenant approval",
+   "severity": "medium",
+   "finding": "Subordination is self-operative, but confirming documents must be reasonably acceptable to tenant and are due within 30 days, letting tenant push back on lender forms; landlord also owes best efforts to obtain non-disturbance.",
+   "quote": "then Tenant shall execute, and deliver, within 30 days of Landlord’s written request therefor, without charge, any and all documents (in form acceptable to Landlord and such ground or underlying Lessors or mortgagees and reasonably acceptable to Tenant) subordinating this Lease and the Tenant’s rights hereunder.",
+   "section": "Section 10.02",
+   "loc": {
+    "start": 36023,
+    "end": 36336,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-DEF-02",
+   "title": "Landlord lien waived",
+   "severity": "medium",
+   "finding": "The landlord's lien section is deleted and landlord agrees never to seek a lien on tenant property removed after default, giving up a Florida statutory remedy.",
+   "quote": "Notwithstanding the foregoing, Landlord’s action pursuant to this paragraph shall be for purposes of clearing the Leased Premises, it being understood that Landlord shall at no time have, and further agrees not to seek, any lien on any property removed.",
+   "section": "Section 17.02(c)",
+   "loc": {
+    "start": 59653,
+    "end": 59906,
+    "match": "exact"
+   }
+  },
+  {
+   "rule_id": "PB-RENEW-02",
+   "title": "Renewal has no notice deadline or no-default condition",
+   "severity": "medium",
+   "finding": "The renewal option sets no exercise notice period and is not conditioned on tenant being free of default, leaving the owner uncertain until expiry.",
+   "quote": "Tenant shall have one (1) renewal option for a period of one (1) year.",
+   "section": "Article XXII",
+   "loc": {
+    "start": 71751,
+    "end": 71821,
+    "match": "exact"
+   }
+  }
+ ],
+ "stats": {
+  "quotes": 44,
+  "verified": 44,
+  "verified_pct": 100,
+  "fields_found": 34,
+  "fields_total": 41,
+  "seconds": 58.7,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "usage": {
+   "input_tokens": 1625,
+   "output_tokens": 19721,
+   "cache_read_input_tokens": 26032,
+   "cache_creation_input_tokens": 91488
+  }
+ },
+ "generated_at": "2026-12-07T01:18:22.107Z"
+}
