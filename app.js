@@ -648,6 +648,52 @@ async function copyMemo(meta, abstract) {
 }
 
 // ---------- upload ----------
+// One in-flight load of mammoth's browser bundle. The jsDelivr "+esm" build
+// fails in browsers; the prebuilt bundle assigns window.mammoth.
+let mammothLoad;
+function loadMammoth() {
+  if (window.mammoth?.extractRawText) return Promise.resolve(window.mammoth);
+  if (!mammothLoad) {
+    mammothLoad = loadScript("https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js")
+      .then(() => {
+        if (!window.mammoth?.extractRawText) throw new Error("loader");
+        return window.mammoth;
+      })
+      .catch((err) => {
+        mammothLoad = null;
+        if (err instanceof Error && err.message !== "loader") throw err;
+        throw new Error("Could not load the Word reader. Check your connection and try again.");
+      });
+  }
+  return mammothLoad;
+}
+
+async function extractDocx(file) {
+  const mammoth = await loadMammoth();
+  let result;
+  try {
+    result = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
+  } catch {
+    throw new Error("LeaseLens could not read this Word file. Save it as .docx (legacy .doc is not supported), or upload a PDF or plain text file, or paste the lease text below.");
+  }
+  const text = String(result?.value || "").replace(/\u0000/g, "").trim();
+  if (!text) throw new Error("LeaseLens could not read any text from this Word file. It may be empty or image-only. Upload a text-based PDF or .docx, or paste the lease text below.");
+  return text;
+}
+
+// True when a file was decoded as text but is still a zip/OLE/binary blob.
+function looksBinary(text) {
+  const sample = String(text || "").slice(0, 8000);
+  if (!sample) return false;
+  if (/^\uFEFF?PK[\u0003\u0005\u0007]/.test(sample)) return true;
+  let bad = 0;
+  for (const ch of sample) {
+    const c = ch.codePointAt(0);
+    if (c === 0xfffd || c === 0 || (c < 32 && c !== 9 && c !== 10 && c !== 12 && c !== 13)) bad++;
+  }
+  return bad / sample.length > 0.05;
+}
+
 async function extractPdf(file, onPage) {
   const pdfjs = await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs");
   pdfjs.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs";
@@ -675,7 +721,7 @@ function renderUpload(app) {
   const err = h("div", {});
   const titleIn = h("input", { class: "text", placeholder: "Lease name (for example: 123 Main St, Suite 200, Acme Corp)" });
   const paste = h("textarea", { class: "paste", placeholder: "...or paste the full lease text here" });
-  const fileIn = h("input", { type: "file", accept: ".pdf,.txt,.text,.md", class: "hidden" });
+  const fileIn = h("input", { type: "file", accept: ".pdf,.docx,.txt,.text,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown", class: "hidden" });
   const go = h("button", { class: "btn primary", disabled: true }, "Abstract this lease");
   const stepDefs = [["read", "Reading the document"], ["A", "Extracting parties, term, rent, and expenses"], ["B", "Extracting rights, security, and risk terms"], ["C", "Checking terms against the 44-rule owner playbook"], ["verify", "Verifying every quote word for word against the text"]];
   const steps = h("ol", { class: "steps" }, stepDefs.map(([k, l]) => h("li", { dataset: { k } }, h("span", { class: "dot" }), l)));
@@ -693,27 +739,45 @@ function renderUpload(app) {
     err.innerHTML = "";
     title = titleIn.value || f.name.replace(/\.[^.]+$/, "");
     titleIn.value = title;
+    const name = f.name || "";
+    const type = f.type || "";
     try {
-      if (/\.pdf$/i.test(f.name) || f.type === "application/pdf") {
+      let extracted;
+      if (/\.pdf$/i.test(name) || type === "application/pdf") {
         status.textContent = "Reading PDF...";
-        text = await extractPdf(f, (p, n) => (status.textContent = `Reading PDF page ${p} of ${n}...`));
-        if (text.replace(/\[Page \d+\]/g, "").trim().length < 1500) throw new Error("This PDF has little or no selectable text (it may be a scan). OCR is on the roadmap; for now please use a text-based PDF or paste the text.");
+        extracted = await extractPdf(f, (p, n) => (status.textContent = `Reading PDF page ${p} of ${n}...`));
+        if (extracted.replace(/\[Page \d+\]/g, "").trim().length < 1500) throw new Error("This PDF has little or no selectable text (it may be a scan). OCR is on the roadmap; for now please use a text-based PDF, a Word .docx, or paste the text.");
+      } else if (/\.docx$/i.test(name) || type === "application/vnd.openxmlformats-officedocument.wordprocessingml.document") {
+        status.textContent = "Reading Word document...";
+        extracted = await extractDocx(f);
+      } else if (/\.doc$/i.test(name) || type === "application/msword") {
+        throw new Error("Legacy Word .doc files are not supported. Save the lease as .docx, or upload a PDF or plain text file, or paste the lease text below.");
+      } else if (/\.(txt|text|md)$/i.test(name) || (type.startsWith("text/") && type !== "text/html")) {
+        extracted = await f.text();
+        if (/^\uFEFF?%PDF-/.test(extracted)) throw new Error("This file is a PDF. Upload it with a .pdf name so LeaseLens can extract the text, or paste the lease text below.");
       } else {
-        text = await f.text();
+        throw new Error("Unsupported file type. Please upload a PDF, a Word .docx, or a plain text file, or paste the lease text below.");
       }
+      if (looksBinary(extracted)) throw new Error("LeaseLens could not read this file as text. Please upload a PDF, a Word .docx, or a plain text file, or paste the lease text below.");
+      text = extracted.trim();
       paste.value = text;
       ready();
     } catch (e) {
       text = "";
+      paste.value = "";
       ready();
-      err.append(h("div", { class: "notice err" }, e.message));
+      err.append(h("div", { class: "notice err" }, e.message || "Could not read that file."));
     }
   };
-  fileIn.addEventListener("change", () => handleFile(fileIn.files[0]));
+  fileIn.addEventListener("change", () => {
+    const chosen = fileIn.files && fileIn.files[0];
+    fileIn.value = "";
+    handleFile(chosen);
+  });
   const drop = h("div", { class: "drop", onclick: () => fileIn.click() },
     h("div", { style: "font-size:34px" }, "⇧"),
-    h("h3", {}, "Drop a lease PDF or text file here"),
-    h("div", { class: "muted" }, "or click to choose a file. Text-based PDFs up to about 150 pages."),
+    h("h3", {}, "Drop a lease PDF, Word (.docx), or text file here"),
+    h("div", { class: "muted" }, "or click to choose a file. Word .docx, plain text, or text-based PDFs up to about 150 pages."),
   );
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
@@ -768,7 +832,7 @@ function renderUpload(app) {
         h("div", { class: "cta-row", style: "margin-top:12px" }, go, sampleBtn), err),
       h("div", { class: "card" }, h("h3", { style: "margin-top:0" }, "What happens"), steps,
         h("div", { class: "notice info" }, "Privacy: the text is sent to the AI model only to build your abstract. LeaseLens does not save uploads; the result lives in this browser tab. Do not upload documents you are not permitted to share."),
-        h("div", { class: "notice info" }, "Pilot limits: text-based PDFs or plain text, up to 400,000 characters, 6 uploads per hour. Scanned PDFs need OCR, which is on the roadmap."),
+        h("div", { class: "notice info" }, "Pilot limits: text-based PDFs, Word .docx, or plain text, up to 400,000 characters, 25 analyses per hour. Scanned PDFs need OCR, which is on the roadmap."),
       ),
     ),
   );
@@ -854,7 +918,7 @@ async function exportPortfolio(rows) {
 // ---------- about ----------
 const ARCH_SVG = `<svg class="arch" viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="12">
 <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6b7a"/></marker></defs>
-<rect x="10" y="20" width="150" height="56" rx="10" fill="#e8eefb" stroke="#9fb3dd"/><text x="85" y="44" text-anchor="middle" font-weight="700">Lease PDF or text</text><text x="85" y="62" text-anchor="middle" fill="#44515e">browser extracts text</text>
+<rect x="10" y="20" width="150" height="56" rx="10" fill="#e8eefb" stroke="#9fb3dd"/><text x="85" y="44" text-anchor="middle" font-weight="700">PDF, Word, or text</text><text x="85" y="62" text-anchor="middle" fill="#44515e">browser extracts text</text>
 <rect x="200" y="20" width="160" height="56" rx="10" fill="#0b2540"/><text x="280" y="44" text-anchor="middle" fill="#fff" font-weight="700">LeaseLens API</text><text x="280" y="62" text-anchor="middle" fill="#cfdbe6">Vercel serverless</text>
 <rect x="400" y="8" width="170" height="30" rx="8" fill="#e6f6f4" stroke="#7fd0c6"/><text x="485" y="28" text-anchor="middle">Call A: parties, term, rent</text>
 <rect x="400" y="44" width="170" height="30" rx="8" fill="#e6f6f4" stroke="#7fd0c6"/><text x="485" y="64" text-anchor="middle">Call B: rights, risk terms</text>
@@ -931,7 +995,7 @@ async function renderAbout(app) {
       evalCard,
       h("div", { class: "card" }, h("h3", {}, "Limits (what the pilot cannot do yet)"),
         h("ul", {},
-          h("li", {}, "Scanned PDFs need OCR first; the pilot reads text-based PDFs and plain text"),
+          h("li", {}, "Scanned PDFs need OCR first; the pilot reads text-based PDFs, Word .docx, and plain text"),
           h("li", {}, "Amendments are read as separate documents; it does not merge an amendment chain into one current-state abstract"),
           h("li", {}, "Numeric metrics are extracted by the model and can be wrong when the lease states rent in unusual ways; the cited quote is the source of truth"),
           h("li", {}, "Portfolio retrieval is keyword based; a question phrased very differently from the lease wording can miss a clause (semantic embeddings are on the roadmap)"),
